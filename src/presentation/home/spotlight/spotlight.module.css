@@ -240,7 +240,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px;
 }
-.gallery a {
+.gallery button {
   position: relative;
   display: block;
   aspect-ratio: 16 / 10;
@@ -248,11 +248,11 @@
   border: 1px solid #644281;
   border-radius: 4px;
 }
-.gallery a:first-child {
+.gallery button:first-child {
   grid-column: span 2;
   aspect-ratio: 2 / 1;
 }
-.gallery a:hover {
+.gallery button:hover {
   border-color: #d68cff;
 }
 .gallery img {
@@ -390,8 +390,8 @@
     overflow-x: auto;
     scroll-snap-type: x proximity;
   }
-  .gallery a,
-  .gallery a:first-child {
+  .gallery button,
+  .gallery button:first-child {
     flex: 0 0 clamp(115px, 42vw, 240px);
     aspect-ratio: 16 / 10;
     scroll-snap-align: start;

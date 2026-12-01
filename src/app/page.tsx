@@ -138,6 +138,7 @@ export default function Home() {
             title="Videojuegos populares, selección editorial"
             slideLabels={popular.map((product) => product.title)}
             auto
+            autoplayDelay={1900}
           >
             {popular.map((product) => (
               <ProductCard key={product.slug} product={product} />

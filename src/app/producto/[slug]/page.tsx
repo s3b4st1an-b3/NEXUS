@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
@@ -9,6 +8,7 @@ import { catalog } from "@/infrastructure/data/catalog-repository";
 import { Actions, Buy, Prices } from "@/presentation/commerce/components";
 import { Artwork } from "@/presentation/products/artwork";
 import { ProductCard } from "@/presentation/products/product-card";
+import { CaptureGallery } from "@/presentation/products/capture-gallery";
 
 type PageProps = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -87,19 +87,12 @@ export default async function ProductPage(props: PageProps) {
           {product.gallery.length > 0 && (
             <section>
               <h2>Galería</h2>
-              <div className="gallery">
-                {product.gallery.map(({ path }, index) => (
-                  <a key={path} href={path} target="_blank" rel="noreferrer">
-                    <Image
-                      src={path}
-                      width={650}
-                      height={366}
-                      alt={`Captura ${index + 1} de ${product.title}`}
-                      loading="lazy"
-                    />
-                  </a>
-                ))}
-              </div>
+              <CaptureGallery
+                title={product.title}
+                captures={product.gallery}
+                className="gallery"
+                sizes="(max-width: 700px) 29vw, 290px"
+              />
             </section>
           )}
           {product.requirements && (

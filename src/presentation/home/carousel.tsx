@@ -9,20 +9,20 @@ import { Buy, Prices } from "@/presentation/commerce/components";
 import { Artwork } from "@/presentation/products/artwork";
 import { useCommerce } from "@/presentation/store";
 
-const interval = 3800;
-
 export function Carousel({
   title,
   slideLabels,
   children,
   single = false,
   auto = false,
+  autoplayDelay = 3800,
 }: {
   title: string;
   slideLabels: string[];
   children: ReactNode[];
   single?: boolean;
   auto?: boolean;
+  autoplayDelay?: number;
 }) {
   const [view, embla] = useEmblaCarousel({
     align: "start",
@@ -91,9 +91,9 @@ export function Carousel({
     const timer = setTimeout(() => {
       if (embla.canScrollNext()) embla.scrollNext();
       else embla.scrollTo(0);
-    }, interval);
+    }, autoplayDelay);
     return () => clearTimeout(timer);
-  }, [autoplay, embla, selected]);
+  }, [autoplay, autoplayDelay, embla, selected]);
 
   return (
     <section
@@ -192,7 +192,12 @@ export function Carousel({
       </div>
       {single && (
         <div className="carousel-progress" aria-hidden="true">
-          {autoplay && <i key={selected} />}
+          {autoplay && (
+            <i
+              key={selected}
+              style={{ animationDuration: `${autoplayDelay}ms` }}
+            />
+          )}
         </div>
       )}
     </section>

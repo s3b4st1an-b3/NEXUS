@@ -1035,11 +1035,6 @@ legend {
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
 }
-.gallery img {
-  aspect-ratio: 16/9;
-  border: 1px solid var(--border);
-  object-fit: cover;
-}
 .requirements {
   margin-bottom: 25px;
 }

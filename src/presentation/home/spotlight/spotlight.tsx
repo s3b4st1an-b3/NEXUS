@@ -20,6 +20,7 @@ import {
   type CSSProperties,
 } from "react";
 import { Actions, Prices } from "@/presentation/commerce/components";
+import { CaptureGallery } from "@/presentation/products/capture-gallery";
 import { useCommerce } from "@/presentation/store";
 import { spotlightGames } from "./selection";
 import styles from "./spotlight.module.css";
@@ -241,24 +242,12 @@ export function NexusSpotlight() {
             <p className={styles.priceNote}>Precio de demostración en COP</p>
             <Actions product={product} detail />
             <h4>Capturas del juego</h4>
-            <div className={styles.gallery}>
-              {product.gallery.slice(0, 3).map(({ path }, index) => (
-                <a
-                  key={path}
-                  href={path}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`Ampliar captura ${index + 1} de ${product.title}`}
-                >
-                  <Image
-                    src={path}
-                    alt=""
-                    fill
-                    sizes="(max-width: 700px) 36vw, 290px"
-                  />
-                </a>
-              ))}
-            </div>
+            <CaptureGallery
+              title={product.title}
+              captures={product.gallery.slice(0, 3)}
+              className={styles.gallery}
+              sizes="(max-width: 700px) 36vw, 290px"
+            />
           </div>
           <nav
             className={styles.controls}

@@ -204,9 +204,9 @@ test("Spotlight follows the welcome and connects its selection to the cart", asy
   await expect(
     spot.getByRole("heading", { name: "Cyberpunk 2077" }),
   ).toBeVisible();
-  await expect(spot.getByRole("link", { name: /Ampliar captura/ })).toHaveCount(
-    3,
-  );
+  await expect(
+    spot.getByRole("button", { name: /Ampliar captura/ }),
+  ).toHaveCount(3);
   await spot.getByRole("button", { name: "Favorito: Cyberpunk 2077" }).click();
   await expect(
     spot.getByRole("button", { name: "Favorito: Cyberpunk 2077" }),
@@ -243,4 +243,62 @@ test("Spotlight retains images and controls without WebGL", async ({
     spot.getByRole("button", { name: "Pausar Spotlight" }),
   ).toHaveCount(0);
   await expect(spot.locator("canvas")).toHaveCount(0);
+});
+test("capture galleries open an in-page viewer with keyboard zoom", async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(65_000);
+  for (const path of ["/", "/producto/cyberpunk-2077/"]) {
+    await page.goto(path);
+    const thumbnail = page.getByRole("button", {
+      name: "Ampliar captura 1 de Cyberpunk 2077",
+    });
+    await thumbnail.click();
+    const viewer = page.getByRole("dialog", {
+      name: /Cyberpunk 2077.*Captura 1/,
+    });
+    await expect(
+      viewer.getByRole("img", { name: "Captura 1 de Cyberpunk 2077" }),
+    ).toBeVisible();
+    expect(context.pages()).toHaveLength(1);
+    await viewer.getByRole("button", { name: "Aumentar zoom" }).click();
+    await expect(viewer.getByText("150%", { exact: true })).toBeVisible();
+    const imageArea = viewer.getByRole("region", { name: /Imagen ampliada/ });
+    expect(
+      await imageArea.evaluate((node) => node.scrollWidth > node.clientWidth),
+    ).toBe(true);
+    await page.keyboard.press("-");
+    await expect(viewer.getByText("100%", { exact: true })).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(viewer).toBeHidden();
+    await expect(thumbnail).toBeFocused();
+  }
+});
+
+test("the popular games carousel schedules an advance every 1900 milliseconds", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    window.setTimeout = new Proxy(window.setTimeout, {
+      apply(schedule, receiver, args) {
+        if (args[1] === 1900) performance.mark("popular-advance");
+        return Reflect.apply(schedule, receiver, args);
+      },
+    });
+  });
+  await page.goto("/");
+  const carousel = page.getByRole("region", { name: /Videojuegos populares/ });
+  await carousel.scrollIntoViewIfNeeded();
+  await expect
+    .poll(() =>
+      page.evaluate(
+        () => performance.getEntriesByName("popular-advance").length,
+      ),
+    )
+    .toBeGreaterThan(0);
+  await expect(carousel.locator(".carousel-controls .caption")).not.toHaveText(
+    /^1\s*\//,
+    { timeout: 7000 },
+  );
 });
