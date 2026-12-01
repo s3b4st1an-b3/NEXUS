@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+dist
+skills
+video header*
+src/infrastructure/data/catalog.json

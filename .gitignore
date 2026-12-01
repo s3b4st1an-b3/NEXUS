@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+__pycache__/
+.env*
+.sites-checkout*/
+video header.htm
+video header_files/
+inspiracion.png

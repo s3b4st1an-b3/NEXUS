@@ -1,0 +1,2714 @@
+[
+  {
+    "slug": "grand-theft-auto-v",
+    "title": "Grand Theft Auto V",
+    "kind": "game",
+    "summary": "Tres delincuentes cruzan sus caminos en Los Santos.",
+    "description": "Los golpes de Michael, Franklin y Trevor enlazan la ciudad, el desierto y las montañas de San Andreas en una campaña de mundo abierto.",
+    "genres": [
+      "Acción",
+      "Mundo abierto"
+    ],
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "released": "2025-03-04",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Enhanced para PC",
+    "source": "https://store.steampowered.com/app/3240220/",
+    "cover": "/images/grand-theft-auto-v/cover.webp",
+    "banner": "/images/grand-theft-auto-v/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/grand-theft-auto-v/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782"
+      },
+      {
+        "path": "/images/grand-theft-auto-v/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782"
+      },
+      {
+        "path": "/images/grand-theft-auto-v/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1781187782"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 (latest service pack) Processor: Intel® Core™ i7-4770 | AMD FX™-9590 Memory: 8 GB RAM Graphics: NVIDIA GeForce® GTX 1630 (4GB VRAM) | AMD Radeon™ RX 6400 (4GB VRAM) Storage: 105 GB available space Sound Card: DirectX 10 Compatible Additional Notes: SSD Required | Over time downloadable content and programming changes will change the system requirements for this game. Please refer to your hardware manufacturer and for current compatibility information. Some system components such as mobile chipsets, integrated, and AGP graphics cards may be incompatible. Unlisted specifications may not be supported by publisher. Other requirements: Installation and online play requires log-in to Rockstar Games account (minimum age varies) network; internet connection required for activation, online play, and periodic entitlement verification; software installations required including Rockstar Games Launcher, DirectX, Chromium, and Microsoft Visual C++ 2008 sp1 Redistributable Package, and authentication and verification software that recognizes certain hardware attributes for entitlement, digital rights management, anti-cheat and moderation software, system, and other support purposes. *Compatible PC and/or device required. 3D Audio via Windows Spatial Sound compatible audio systems",
+    "rating": null,
+    "price": 119900,
+    "previousPrice": 179900,
+    "featured": true,
+    "id": "game:3240220",
+    "tags": [
+      "Acción",
+      "Mundo abierto",
+      "Enhanced para PC"
+    ]
+  },
+  {
+    "slug": "red-dead-redemption-2",
+    "title": "Red Dead Redemption 2",
+    "kind": "game",
+    "summary": "Un forajido busca su lugar en un Oeste que desaparece.",
+    "description": "Arthur Morgan acompaña a la banda de Van der Linde mientras la presión de la ley convierte cada huida en un dilema de lealtad.",
+    "genres": [
+      "Aventura",
+      "Mundo abierto"
+    ],
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "released": "2019-12-05",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1174180/",
+    "cover": "/images/red-dead-redemption-2/cover.webp",
+    "banner": "/images/red-dead-redemption-2/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/red-dead-redemption-2/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961"
+      },
+      {
+        "path": "/images/red-dead-redemption-2/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961"
+      },
+      {
+        "path": "/images/red-dead-redemption-2/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 - 64-bit Processor: Intel® Core™ i5-2500K / AMD FX-6300 Memory: 8 GB RAM Graphics: Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB Network: Broadband Internet connection Storage: 150 GB available space Sound Card: Direct X Compatible",
+    "rating": null,
+    "price": 109900,
+    "previousPrice": 239900,
+    "featured": true,
+    "id": "game:1174180",
+    "tags": [
+      "Aventura",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "title": "Cyberpunk 2077",
+    "kind": "game",
+    "summary": "Sobrevive a Night City con un implante que amenaza tu identidad.",
+    "description": "V recorre barrios controlados por corporaciones y bandas. Tus mejoras, conversaciones y alianzas abren distintas rutas para resolver cada encargo.",
+    "genres": [
+      "Rol",
+      "Ciencia ficción"
+    ],
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "released": "2020-12-09",
+    "platforms": [
+      "PC (Windows)",
+      "macOS"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1091500/",
+    "cover": "/images/cyberpunk-2077/cover.webp",
+    "banner": "/images/cyberpunk-2077/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/cyberpunk-2077/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878"
+      },
+      {
+        "path": "/images/cyberpunk-2077/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.1920x1080.jpg?t=1794474878"
+      },
+      {
+        "path": "/images/cyberpunk-2077/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.1920x1080.jpg?t=1794474878"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: 64-bit Windows 10 Processor: Core i7-6700 or Ryzen 5 1600 Memory: 12 GB RAM Graphics: GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380 DirectX: Version 12 Storage: 70 GB available space Additional Notes: SSD required. Attention: In this game you will encounter a variety of visual effects that may provide seizures or loss of consciousness in a minority of people. If you or someone you know experiences any of the above symptoms while playing, stop and seek medical attention immediately.",
+    "rating": null,
+    "price": 89900,
+    "previousPrice": 179900,
+    "featured": true,
+    "id": "game:1091500",
+    "tags": [
+      "Rol",
+      "Ciencia ficción",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "elden-ring",
+    "title": "Elden Ring",
+    "kind": "game",
+    "summary": "Recorre las Tierras Intermedias en busca de los fragmentos del Círculo.",
+    "description": "Elige tu forma de combatir y explora un mundo de castillos, ruinas y caminos ocultos. Cada encuentro invita a observar, experimentar y volver mejor preparado.",
+    "genres": [
+      "Rol",
+      "Fantasía"
+    ],
+    "developer": "FromSoftware, Inc.",
+    "publisher": "FromSoftware, Inc., Bandai Namco Entertainment",
+    "released": "2022-02-24",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1245620/",
+    "cover": "/images/elden-ring/cover.webp",
+    "banner": "/images/elden-ring/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/elden-ring/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1790290043"
+      },
+      {
+        "path": "/images/elden-ring/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg?t=1790290043"
+      },
+      {
+        "path": "/images/elden-ring/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg?t=1790290043"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1790290043",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 Processor: INTEL CORE I5-8400 or AMD RYZEN 3 3300X Memory: 12 GB RAM Graphics: NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB DirectX: Version 12 Storage: 60 GB available space Sound Card: Windows Compatible Audio Device Additional Notes:",
+    "rating": null,
+    "price": 199900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "game:1245620",
+    "tags": [
+      "Rol",
+      "Fantasía",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "god-of-war",
+    "title": "God of War",
+    "kind": "game",
+    "summary": "Kratos y Atreus emprenden un viaje por tierras nórdicas.",
+    "description": "Un encargo familiar lleva a padre e hijo por los reinos de la mitología nórdica, entre enfrentamientos cercanos, puzles y criaturas legendarias.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "developer": "Santa Monica Studio, Jetpack Interactive",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2022-01-14",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1593500/",
+    "cover": "/images/god-of-war/cover.webp",
+    "banner": "/images/god-of-war/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/god-of-war/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412"
+      },
+      {
+        "path": "/images/god-of-war/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.1920x1080.jpg?t=1763059412"
+      },
+      {
+        "path": "/images/god-of-war/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.1920x1080.jpg?t=1763059412"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 Processor: Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz) Memory: 8 GB RAM Graphics: NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB) DirectX: Version 11 Storage: 70 GB available space Additional Notes: DirectX feature level 11_1 required",
+    "rating": null,
+    "price": 139900,
+    "previousPrice": 199900,
+    "featured": false,
+    "id": "game:1593500",
+    "tags": [
+      "Acción",
+      "Aventura",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "god-of-war-ragnarok",
+    "title": "God of War Ragnarök",
+    "kind": "game",
+    "summary": "Padre e hijo afrontan la amenaza del fin de los nueve reinos.",
+    "description": "Atreus sigue las pistas sobre su destino mientras Kratos intenta proteger a su familia. El combate combina habilidades, armas y exploración de los reinos.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "developer": "Santa Monica Studio, Jetpack Interactive",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2024-09-19",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2322010/",
+    "cover": "/images/god-of-war-ragnarok/cover.webp",
+    "banner": "/images/god-of-war-ragnarok/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/god-of-war-ragnarok/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233"
+      },
+      {
+        "path": "/images/god-of-war-ragnarok/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_05f27139b15c5410d07cd59b7b52adbdf73e13da.1920x1080.jpg?t=1776465233"
+      },
+      {
+        "path": "/images/god-of-war-ragnarok/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_974a7b998c0c14da7fe52a342cf36c98850a57ac.1920x1080.jpg?t=1776465233"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 20H1 Processor: Intel i5-4670k or AMD Ryzen 3 1200 Memory: 8 GB RAM Graphics: NVIDIA GTX 1060 (6GB) or AMD RX 5500 XT (8GB) or Intel Arc A750 DirectX: Version 12 Storage: 190 GB available space",
+    "rating": null,
+    "price": 169900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "game:2322010",
+    "tags": [
+      "Acción",
+      "Aventura",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "marvels-spider-man-remastered",
+    "title": "Marvel’s Spider-Man Remastered",
+    "kind": "game",
+    "summary": "Balancea a un Peter Parker veterano entre los rascacielos de Nueva York.",
+    "description": "La ciudad funciona como escenario para perseguir criminales, resolver pequeñas historias de barrio y enfrentarse a enemigos que ponen a prueba la doble vida de Peter.",
+    "genres": [
+      "Acción",
+      "Mundo abierto"
+    ],
+    "developer": "Insomniac Games, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2022-08-12",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1817070/",
+    "cover": "/images/marvels-spider-man-remastered/cover.webp",
+    "banner": "/images/marvels-spider-man-remastered/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/marvels-spider-man-remastered/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689"
+      },
+      {
+        "path": "/images/marvels-spider-man-remastered/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_427677cf78195df94702f0a963cd9eaeb9d8935a.1920x1080.jpg?t=1787838689"
+      },
+      {
+        "path": "/images/marvels-spider-man-remastered/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfba6f2477bfa42be69ddfdffbd421d3943d20bf.1920x1080.jpg?t=1787838689"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1817070/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-bit Processor: Intel Core i3-4160, 3.6 GHz or AMD equivalent Memory: 8 GB RAM Graphics: NVIDIA GTX 950 or AMD Radeon RX 470 DirectX: Version 12 Storage: 75 GB available space",
+    "rating": null,
+    "price": 129900,
+    "previousPrice": 189900,
+    "featured": false,
+    "id": "game:1817070",
+    "tags": [
+      "Acción",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "marvels-spider-man-2",
+    "title": "Marvel’s Spider-Man 2",
+    "kind": "game",
+    "summary": "Peter y Miles comparten una ciudad bajo la amenaza del simbionte.",
+    "description": "Alterna entre dos héroes, atraviesa Nueva York con telarañas y alas y descubre cómo el poder del simbionte altera la relación entre ambos.",
+    "genres": [
+      "Acción",
+      "Mundo abierto"
+    ],
+    "developer": "Insomniac Games, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2025-01-30",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2651280/",
+    "cover": "/images/marvels-spider-man-2/cover.webp",
+    "banner": "/images/marvels-spider-man-2/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/marvels-spider-man-2/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811"
+      },
+      {
+        "path": "/images/marvels-spider-man-2/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg?t=1763569811"
+      },
+      {
+        "path": "/images/marvels-spider-man-2/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.1920x1080.jpg?t=1763569811"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2651280/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10/11 (version 1909 or higher) Processor: Intel Core i3-8100 or AMD Ryzen 3 3100 Memory: 16 GB RAM Graphics: NVIDIA GeForce GTX 1650 or AMD Radeon RX 5500 XT Storage: 140 GB available space Additional Notes: SSD Required",
+    "rating": null,
+    "price": 179900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:2651280",
+    "tags": [
+      "Acción",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "the-last-of-us-part-i",
+    "title": "The Last of Us Part I",
+    "kind": "game",
+    "summary": "Joel y Ellie cruzan un país quebrado por una infección.",
+    "description": "El viaje combina sigilo, combate tenso y exploración, con recursos escasos y una relación que cambia a medida que ambos aprenden a confiar.",
+    "genres": [
+      "Aventura",
+      "Supervivencia"
+    ],
+    "developer": "Naughty Dog LLC, Iron Galaxy Studios",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2023-03-28",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1888930/",
+    "cover": "/images/the-last-of-us-part-i/cover.webp",
+    "banner": "/images/the-last-of-us-part-i/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/the-last-of-us-part-i/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031"
+      },
+      {
+        "path": "/images/the-last-of-us-part-i/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.1920x1080.jpg?t=1750959031"
+      },
+      {
+        "path": "/images/the-last-of-us-part-i/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.1920x1080.jpg?t=1750959031"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1888930/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 (Version 1909 or Newer) Processor: AMD Ryzen 5 1500X, Intel Core i7-4770K Memory: 16 GB RAM Graphics: AMD Radeon RX 470 (4 GB), AMD Radeon RX 6500 XT (4 GB), NVIDIA GeForce GTX 970 (4 GB), NVIDIA GeForce GTX 1050 Ti (4 GB) Storage: 100 GB available space Additional Notes: SSD Recommended",
+    "rating": null,
+    "price": 99900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1888930",
+    "tags": [
+      "Aventura",
+      "Supervivencia",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "the-last-of-us-part-ii-remastered",
+    "title": "The Last of Us Part II Remastered",
+    "kind": "game",
+    "summary": "La búsqueda de justicia de Ellie la conduce hasta Seattle.",
+    "description": "Una historia de consecuencias que alterna perspectivas y exige adaptarse al terreno, improvisar con recursos y sobrevivir a grupos enfrentados.",
+    "genres": [
+      "Aventura",
+      "Supervivencia"
+    ],
+    "developer": "Naughty Dog LLC, Nixxes Software, Iron Galaxy Studios",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2025-04-03",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Remastered",
+    "source": "https://store.steampowered.com/app/2531310/",
+    "cover": "/images/the-last-of-us-part-ii-remastered/cover.webp",
+    "banner": "/images/the-last-of-us-part-ii-remastered/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/the-last-of-us-part-ii-remastered/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/0597b93e5e3d50cf6bd64bc8814386cd65f03410/ss_0597b93e5e3d50cf6bd64bc8814386cd65f03410.1920x1080.jpg?t=1750959180"
+      },
+      {
+        "path": "/images/the-last-of-us-part-ii-remastered/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/aa4fa649806500d3403afb0612f03ec1a6283463/ss_aa4fa649806500d3403afb0612f03ec1a6283463.1920x1080.jpg?t=1750959180"
+      },
+      {
+        "path": "/images/the-last-of-us-part-ii-remastered/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/ebd2126cf786cea9a0c245fe386b7343e368be53/ss_ebd2126cf786cea9a0c245fe386b7343e368be53.1920x1080.jpg?t=1750959180"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/0597b93e5e3d50cf6bd64bc8814386cd65f03410/ss_0597b93e5e3d50cf6bd64bc8814386cd65f03410.1920x1080.jpg?t=1750959180",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2531310/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10/11 64-bit (version 1909 or higher) Processor: Intel Core i3-8100, AMD Ryzen 3 1300X Memory: 16 GB RAM Graphics: NVIDIA GeForce GTX 1650, AMD Radeon RX 5500XT Storage: 150 GB available space Additional Notes: SSD Required",
+    "rating": null,
+    "price": 149900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:2531310",
+    "tags": [
+      "Aventura",
+      "Supervivencia",
+      "Remastered"
+    ]
+  },
+  {
+    "slug": "ghost-of-tsushima-directors-cut",
+    "title": "Ghost of Tsushima Director’s Cut",
+    "kind": "game",
+    "summary": "Un samurái cambia sus métodos para defender su isla.",
+    "description": "Jin Sakai atraviesa campos, fortalezas y bosques para resistir la invasión mongola. El recorrido combina duelos, sigilo y la expansión de la isla de Iki.",
+    "genres": [
+      "Acción",
+      "Mundo abierto"
+    ],
+    "developer": "Sucker Punch Productions, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "released": "2024-05-16",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Director’s Cut",
+    "source": "https://store.steampowered.com/app/2215430/",
+    "cover": "/images/ghost-of-tsushima-directors-cut/cover.webp",
+    "banner": "/images/ghost-of-tsushima-directors-cut/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/ghost-of-tsushima-directors-cut/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398"
+      },
+      {
+        "path": "/images/ghost-of-tsushima-directors-cut/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.1920x1080.jpg?t=1763409398"
+      },
+      {
+        "path": "/images/ghost-of-tsushima-directors-cut/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_11409331d57966ef193d66ffcded569d02a4e034.1920x1080.jpg?t=1763409398"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2215430/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 Processor: Intel Core i3-7100 or AMD Ryzen 3 1200 Memory: 8 GB RAM Graphics: NVIDIA GeForce GTX 960 or AMD Radeon RX 5500 XT Storage: 75 GB available space Additional Notes: SSD Recommended",
+    "rating": null,
+    "price": 119900,
+    "previousPrice": 179900,
+    "featured": true,
+    "id": "game:2215430",
+    "tags": [
+      "Acción",
+      "Mundo abierto",
+      "Director’s Cut"
+    ]
+  },
+  {
+    "slug": "hogwarts-legacy",
+    "title": "Hogwarts Legacy",
+    "kind": "game",
+    "summary": "Forja tu historia como estudiante de magia en el siglo XIX.",
+    "description": "Explora Hogwarts y sus alrededores, aprende hechizos y descubre qué hay detrás de una forma de magia que pocos pueden comprender.",
+    "genres": [
+      "Rol",
+      "Fantasía"
+    ],
+    "developer": "Avalanche Software",
+    "publisher": "Warner Bros. Games",
+    "released": "2023-02-10",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/990080/",
+    "cover": "/images/hogwarts-legacy/cover.webp",
+    "banner": "/images/hogwarts-legacy/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/hogwarts-legacy/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992"
+      },
+      {
+        "path": "/images/hogwarts-legacy/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_df93b5e8a183f7232d68be94ae78920a90de1443.1920x1080.jpg?t=1790708992"
+      },
+      {
+        "path": "/images/hogwarts-legacy/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_94058497bf0f8fabdde17ee8d59bece609a60663.1920x1080.jpg?t=1790708992"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/990080/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: 64-bit Windows 10 Processor: Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz) Memory: 16 GB RAM Graphics: NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB DirectX: Version 12 Storage: 85 GB available space Additional Notes: SSD (Preferred), HDD (Supported), 720p/30 fps, Low Quality Settings",
+    "rating": null,
+    "price": 109900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:990080",
+    "tags": [
+      "Rol",
+      "Fantasía",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt",
+    "title": "The Witcher 3: Wild Hunt",
+    "kind": "game",
+    "summary": "Geralt persigue el rastro de Ciri en un continente en guerra.",
+    "description": "Los contratos de monstruos y las decisiones de los habitantes dan forma a un viaje que pasa por aldeas, ciudades y las islas de Skellige.",
+    "genres": [
+      "Rol",
+      "Fantasía"
+    ],
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "released": "2015-05-18",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/292030/",
+    "cover": "/images/the-witcher-3-wild-hunt/cover.webp",
+    "banner": "/images/the-witcher-3-wild-hunt/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/the-witcher-3-wild-hunt/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434"
+      },
+      {
+        "path": "/images/the-witcher-3-wild-hunt/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.1920x1080.jpg?t=1793900434"
+      },
+      {
+        "path": "/images/the-witcher-3-wild-hunt/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.1920x1080.jpg?t=1793900434"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/292030/library_600x900.jpg"
+    },
+    "requirements": "OS: 64-bit Windows 11 Processor: Core i5-8400 / Ryzen 5 2600 Memory: 12 GB RAM Graphics: GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580 Storage: 60 SSD GB available space Additional Notes: VRAM 6 GB",
+    "rating": null,
+    "price": 89900,
+    "previousPrice": 179900,
+    "featured": false,
+    "id": "game:292030",
+    "tags": [
+      "Rol",
+      "Fantasía",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "baldurs-gate-3",
+    "title": "Baldur’s Gate 3",
+    "kind": "game",
+    "summary": "Reúne un grupo de aventureros para desafiar la influencia de un parásito.",
+    "description": "Clases, dados y decisiones cambian cómo se resuelven las batallas y conversaciones de esta campaña basada en Dungeons & Dragons.",
+    "genres": [
+      "Rol",
+      "Fantasía"
+    ],
+    "developer": "Larian Studios",
+    "publisher": "Larian Studios",
+    "released": "2023-08-03",
+    "platforms": [
+      "PC (Windows)",
+      "macOS"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1086940/",
+    "cover": "/images/baldurs-gate-3/cover.webp",
+    "banner": "/images/baldurs-gate-3/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/baldurs-gate-3/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg?t=1777363040"
+      },
+      {
+        "path": "/images/baldurs-gate-3/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_73d93bea842b93914d966622104dcb8c0f42972b.1920x1080.jpg?t=1777363040"
+      },
+      {
+        "path": "/images/baldurs-gate-3/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_cf936d31061b58e98e0c646aee00e6030c410cda.1920x1080.jpg?t=1777363040"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg?t=1777363040",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-bit Processor: Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite Memory: 8 GB RAM Graphics: Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM) DirectX: Version 11 Storage: 150 GB available space Additional Notes: SSD required",
+    "rating": null,
+    "price": 199900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1086940",
+    "tags": [
+      "Rol",
+      "Fantasía",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "black-myth-wukong",
+    "title": "Black Myth: Wukong",
+    "kind": "game",
+    "summary": "Un viajero recoge las huellas de una antigua leyenda china.",
+    "description": "Inspirada en Viaje al Oeste, la aventura combina combates cuerpo a cuerpo, transformaciones y enfrentamientos con criaturas de la mitología china.",
+    "genres": [
+      "Acción",
+      "Fantasía"
+    ],
+    "developer": "Game Science",
+    "publisher": "Game Science",
+    "released": "2024-08-19",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2358720/",
+    "cover": "/images/black-myth-wukong/cover.webp",
+    "banner": "/images/black-myth-wukong/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/black-myth-wukong/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_86c4b7462bba219a0d0b89931a35812b9f188976.1920x1080.jpg?t=1760601605"
+      },
+      {
+        "path": "/images/black-myth-wukong/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_d9391ab31a4d15dddf7ba4949bfa44f5d9170580.1920x1080.jpg?t=1760601605"
+      },
+      {
+        "path": "/images/black-myth-wukong/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_524a39da392ee83dde091033562bc719d46b5838.1920x1080.jpg?t=1760601605"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_86c4b7462bba219a0d0b89931a35812b9f188976.1920x1080.jpg?t=1760601605",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2358720/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-bit Processor: Intel Core i5-8400 / AMD Ryzen 5 1600 Memory: 16 GB RAM Graphics: NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB DirectX: Version 11 Storage: 130 GB available space Sound Card: Windows Compatible Audio Device Additional Notes: HDD Supported, SSD Recommended. The above specifications were tested with DLSS/FSR/XeSS enabled.",
+    "rating": null,
+    "price": 139900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "game:2358720",
+    "tags": [
+      "Acción",
+      "Fantasía",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "assassins-creed-valhalla",
+    "title": "Assassin’s Creed Valhalla",
+    "kind": "game",
+    "summary": "Eivor guía a su clan hacia Inglaterra.",
+    "description": "Navega, asalta y negocia alianzas mientras construyes un asentamiento. Los conflictos regionales se enlazan con el pasado y las visiones de Eivor.",
+    "genres": [
+      "Rol",
+      "Mundo abierto"
+    ],
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "released": "2022-12-06",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2208920/",
+    "cover": "/images/assassins-creed-valhalla/cover.webp",
+    "banner": "/images/assassins-creed-valhalla/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/assassins-creed-valhalla/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_103481084a59b34837113daf27c04679caf743f3.1920x1080.jpg?t=1795528347"
+      },
+      {
+        "path": "/images/assassins-creed-valhalla/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_e7310b36689ec722d2ea4643efc15bd8fa720c67.1920x1080.jpg?t=1795528347"
+      },
+      {
+        "path": "/images/assassins-creed-valhalla/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_c3bff917ead50268eb7708ef3bf30e07b58929e9.1920x1080.jpg?t=1795528347"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_103481084a59b34837113daf27c04679caf743f3.1920x1080.jpg?t=1795528347",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 (versions 64 bits uniquement) Processor: AMD Ryzen 3 1200 3.1 GHz / Intel Core i5-4460 3.2 GHz Memory: 8 GB RAM Graphics: AMD R9 380 /NVIDIA GeForce GTX 960 DirectX: Version 12 Storage: 160 GB available space",
+    "rating": null,
+    "price": 169900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:2208920",
+    "tags": [
+      "Rol",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "assassins-creed-mirage",
+    "title": "Assassin’s Creed Mirage",
+    "kind": "game",
+    "summary": "Basim comienza su vida entre los Ocultos de Bagdad.",
+    "description": "La aventura se concentra en el sigilo, el parkour y los asesinatos planificados a través de barrios densos y rutas por los tejados.",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "developer": "Ubisoft Bordeaux",
+    "publisher": "Ubisoft",
+    "released": "2024-10-17",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/3035570/",
+    "cover": "/images/assassins-creed-mirage/cover.webp",
+    "banner": "/images/assassins-creed-mirage/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/assassins-creed-mirage/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/7333a21ec2f874f5b5a09064b1770852bb269b86/ss_7333a21ec2f874f5b5a09064b1770852bb269b86.1920x1080.jpg?t=1792777978"
+      },
+      {
+        "path": "/images/assassins-creed-mirage/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/c57033e45330656cda1316de6dbd67bec7a8bcdd/ss_c57033e45330656cda1316de6dbd67bec7a8bcdd.1920x1080.jpg?t=1792777978"
+      },
+      {
+        "path": "/images/assassins-creed-mirage/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/94c88c2c51d78930b4f1a9307eb92c3687e2eda8/ss_94c88c2c51d78930b4f1a9307eb92c3687e2eda8.1920x1080.jpg?t=1792777978"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/7333a21ec2f874f5b5a09064b1770852bb269b86/ss_7333a21ec2f874f5b5a09064b1770852bb269b86.1920x1080.jpg?t=1792777978",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3035570/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10/11 Processor: INTEL® Core™ i7-4790K (INTEL® Core™ i5-8400 for Intel® ARC™ with Rebar) / Ryzen™ 5 1600 Memory: 8 GB RAM Graphics: Intel® Arc™ A380 (6 GB) / NVIDIA® GeForce® GTX 1060 (6 GB) / AMD Radeon™ RX 570 (4 GB) DirectX: Version 12 Storage: 40 GB available space VR Support: N/A Additional Notes: Video Preset: Low / Target: 30 fps",
+    "rating": null,
+    "price": 129900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:3035570",
+    "tags": [
+      "Acción",
+      "Aventura",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "assassins-creed-shadows",
+    "title": "Assassin’s Creed Shadows",
+    "kind": "game",
+    "summary": "Dos protagonistas recorren el Japón del período Sengoku.",
+    "description": "Naoe se mueve entre sombras y Yasuke destaca en combate frontal. Sus habilidades ofrecen aproximaciones distintas a fortalezas y objetivos.",
+    "genres": [
+      "Rol",
+      "Mundo abierto"
+    ],
+    "developer": "Ubisoft Quebec, Ubisoft Belgrade, Ubisoft Bordeaux, Ubisoft Bucharest & Craiova, Ubisoft Chengdu, Ubisoft Montpellier, Ubisoft Montreal, Ubisoft Osaka, Ubisoft Philippines, Ubisoft Shanghai, Ubisoft Singapore, Ubisoft Sofia, Ubisoft Ukraine",
+    "publisher": "Ubisoft",
+    "released": "2025-03-19",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/3159330/",
+    "cover": "/images/assassins-creed-shadows/cover.webp",
+    "banner": "/images/assassins-creed-shadows/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/assassins-creed-shadows/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/7257f31bb96b01f5b596ae5e0fa714319e43d64a/ss_7257f31bb96b01f5b596ae5e0fa714319e43d64a.1920x1080.jpg?t=1792778493"
+      },
+      {
+        "path": "/images/assassins-creed-shadows/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/86653e3e54574cb65155452fa6657b7214a8d877/ss_86653e3e54574cb65155452fa6657b7214a8d877.1920x1080.jpg?t=1792778493"
+      },
+      {
+        "path": "/images/assassins-creed-shadows/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/dbadf23ede7af4684012bab610ffb52f33fdb9e2/ss_dbadf23ede7af4684012bab610ffb52f33fdb9e2.1920x1080.jpg?t=1792778493"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/7257f31bb96b01f5b596ae5e0fa714319e43d64a/ss_7257f31bb96b01f5b596ae5e0fa714319e43d64a.1920x1080.jpg?t=1792778493",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3159330/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10/11 Processor: INTEL® Core TM i7 8700K AMD RYZEN 5 3600 Memory: 16 GB RAM Graphics: NVIDIA® GEFORCE GTX 1650 4GB / AMD RX-5500 XT 8GB / INTEL® ARC TM A380 6GB (REBAR ON)\" DirectX: Version 12 Storage: 115 GB available space Additional Notes: The game must be installed on a SSD.",
+    "rating": null,
+    "price": 179900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:3159330",
+    "tags": [
+      "Rol",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "resident-evil-4",
+    "title": "Resident Evil 4",
+    "kind": "game",
+    "summary": "Leon Kennedy busca a la hija del presidente en un pueblo aislado.",
+    "description": "La misión pasa de rescate a supervivencia frente a una comunidad hostil. Administra munición y espacio de inventario mientras cambian las amenazas.",
+    "genres": [
+      "Terror",
+      "Supervivencia"
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "released": "2023-03-23",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2050650/",
+    "cover": "/images/resident-evil-4/cover.webp",
+    "banner": "/images/resident-evil-4/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/resident-evil-4/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_59d1b19964cc532213df92c8287b75a0bffeb33c.1920x1080.jpg?t=1772502922"
+      },
+      {
+        "path": "/images/resident-evil-4/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_ab807f8ad9e968a620777caf483cb6020367b9ee.1920x1080.jpg?t=1772502922"
+      },
+      {
+        "path": "/images/resident-evil-4/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0442f7fb4327d79802c2db8ea8d23d228a28d896.1920x1080.jpg?t=1772502922"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_59d1b19964cc532213df92c8287b75a0bffeb33c.1920x1080.jpg?t=1772502922",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 (64 bit) Processor: AMD Ryzen 3 1200 / Intel Core i5-7500 Memory: 8 GB RAM Graphics: AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM DirectX: Version 12 Network: Broadband Internet connection Additional Notes: Estimated performance (when set to Prioritize Performance): 1080p/45fps. ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2060 required to support ray tracing.",
+    "rating": null,
+    "price": 99900,
+    "previousPrice": 179900,
+    "featured": false,
+    "id": "game:2050650",
+    "tags": [
+      "Terror",
+      "Supervivencia",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "resident-evil-village",
+    "title": "Resident Evil Village",
+    "kind": "game",
+    "summary": "Ethan Winters sigue el rastro de su hija en una aldea remota.",
+    "description": "Un pueblo rodeado de dominios hostiles sirve de centro para explorar castillos, fábricas y casas donde la escasez amplifica el terror.",
+    "genres": [
+      "Terror",
+      "Supervivencia"
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "released": "2021-05-06",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1196590/",
+    "cover": "/images/resident-evil-village/cover.webp",
+    "banner": "/images/resident-evil-village/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/resident-evil-village/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.1920x1080.jpg?t=1776927117"
+      },
+      {
+        "path": "/images/resident-evil-village/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_8113ec993ec474055c4cdce5ee86f91f7cf6663f.1920x1080.jpg?t=1776927117"
+      },
+      {
+        "path": "/images/resident-evil-village/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_50283e6df9d2f3f24ff4a1a36a94ae307e21cee8.1920x1080.jpg?t=1776927117"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.1920x1080.jpg?t=1776927117",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1196590/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 (64 bit) Processor: AMD Ryzen 3 1200 ／ Intel Core i5-7500 Memory: 8 GB RAM Graphics: AMD Radeon RX 560 with 4GB VRAM ／ NVIDIA GeForce GTX 1050 Ti with 4GB VRAM DirectX: Version 12 Additional Notes: Estimated performance (when set to Prioritize Performance): 1080p/60fps. ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2060 required to support ray tracing.",
+    "rating": null,
+    "price": 149900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1196590",
+    "tags": [
+      "Terror",
+      "Supervivencia",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "silent-hill-2",
+    "title": "Silent Hill 2",
+    "kind": "game",
+    "summary": "Una carta imposible lleva a James Sunderland de vuelta a Silent Hill.",
+    "description": "La niebla, los interiores abandonados y los recuerdos de James forman un relato de terror psicológico centrado en exploración y puzles.",
+    "genres": [
+      "Terror",
+      "Supervivencia"
+    ],
+    "developer": "Bloober Team SA",
+    "publisher": "KONAMI",
+    "released": "2024-10-07",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2124490/",
+    "cover": "/images/silent-hill-2/cover.webp",
+    "banner": "/images/silent-hill-2/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/silent-hill-2/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_1fdda21610fa23d0ce20b5c44fab8aebd509c5cb.1920x1080.jpg?t=1744248682"
+      },
+      {
+        "path": "/images/silent-hill-2/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_b20363454a190d737e5ff8e6410d66f0034bd807.1920x1080.jpg?t=1744248682"
+      },
+      {
+        "path": "/images/silent-hill-2/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_7ba4f2993853179e3049a7f56d7b690b892f33bf.1920x1080.jpg?t=1744248682"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_1fdda21610fa23d0ce20b5c44fab8aebd509c5cb.1920x1080.jpg?t=1744248682",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2124490/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 x64 Processor: Intel Core i7-6700K | AMD Ryzen 5 3600 Memory: 16 GB RAM Graphics: NVIDIA® GeForce® GTX 1070 Ti or AMD Radeon™ RX 5700 or Intel® Arc™ A750 DirectX: Version 12 Storage: 50 GB available space Sound Card: Windows Compatible Audio Device. Additional Notes: Playing on minimum requirements should enable to play on Low/Medium quality settings in FullHD (1080p) in stable 30 FPS. SSD is recommended.",
+    "rating": null,
+    "price": 119900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:2124490",
+    "tags": [
+      "Terror",
+      "Supervivencia",
+      "Edición digital"
+    ]
+  },
+  {
+    "id": "game:alan-wake-2",
+    "slug": "alan-wake-2",
+    "title": "Alan Wake 2",
+    "kind": "game",
+    "summary": "Una agente del FBI y un escritor siguen pistas en realidades distintas.",
+    "description": "Saga Anderson investiga crímenes rituales en el Pacífico Noroeste. Alan intenta escribir una salida del Lugar Oscuro, donde la ficción altera los escenarios.",
+    "genres": [
+      "Terror",
+      "Supervivencia"
+    ],
+    "tags": [
+      "Terror",
+      "Supervivencia",
+      "Edición estándar"
+    ],
+    "developer": "Remedy Entertainment",
+    "publisher": "Epic Games Publishing",
+    "released": "2023-10-27",
+    "platforms": [
+      "PC (Windows)",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "edition": "Edición estándar",
+    "source": "https://www.remedygames.com/games/alan-wake-2",
+    "cover": "/images/alan-wake-2/cover.webp",
+    "banner": "/images/alan-wake-2/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/alan-wake-2/screen-1.webp",
+        "source": "https://cdn.prod.website-files.com/64630b03551142e3347ae3da/6492b74f53eef670a1c040af_AlanWake2_00051.webp"
+      },
+      {
+        "path": "/images/alan-wake-2/screen-2.webp",
+        "source": "https://cdn.prod.website-files.com/64630b03551142e3347ae3da/6492b74f34d50b30b53369c7_AlanWake2_DET_4K_020.webp"
+      },
+      {
+        "path": "/images/alan-wake-2/screen-3.webp",
+        "source": "https://cdn.prod.website-files.com/64630b03551142e3347ae3da/6492b74fdac5954a759dda23_AlanWake2_DET_4K_026.webp"
+      }
+    ],
+    "artSources": {
+      "banner": "https://store-images.s-microsoft.com/image/apps.7759.14335040691238971.69596c0b-00e0-49eb-a6ce-2535ef602b5e.d8780f81-4399-46f1-bd6d-4027f002304d",
+      "cover": "https://store-images.s-microsoft.com/image/apps.53207.14335040691238971.69596c0b-00e0-49eb-a6ce-2535ef602b5e.610aeb08-6b0a-45d5-86cc-107b90e66c80"
+    },
+    "requirements": null,
+    "rating": null,
+    "price": 109900,
+    "previousPrice": null,
+    "featured": false
+  },
+  {
+    "slug": "doom-eternal",
+    "title": "DOOM Eternal",
+    "kind": "game",
+    "summary": "Frena la invasión demoníaca con un arsenal para el combate en movimiento.",
+    "description": "Encadena ejecuciones, fuego y ataques con motosierra para recuperar recursos mientras controlas arenas que premian la movilidad.",
+    "genres": [
+      "Acción",
+      "Shooter"
+    ],
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "released": "2020-03-19",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/782330/",
+    "cover": "/images/doom-eternal/cover.webp",
+    "banner": "/images/doom-eternal/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/doom-eternal/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_4f93a7c5003d49cb32f6c0c6e547452b284580a0.1920x1080.jpg?t=1783432602"
+      },
+      {
+        "path": "/images/doom-eternal/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_7e6a2148321c8024285e3924903d8897cac95358.1920x1080.jpg?t=1783432602"
+      },
+      {
+        "path": "/images/doom-eternal/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_af3b43c4be0029b52ceefaf55ebe1918e2cb3471.1920x1080.jpg?t=1783432602"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_4f93a7c5003d49cb32f6c0c6e547452b284580a0.1920x1080.jpg?t=1783432602",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/782330/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS *: 64-bit Windows 7 / 64-Bit Windows 10 Processor: Intel Core i5 @ 3.3 GHz or better, or AMD Ryzen 3 @ 3.1 GHz or better Memory: 8 GB RAM Graphics: NVIDIA GeForce GTX 1050Ti (4GB), GTX 1060 (3GB), GTX 1650 (4GB) or AMD Radeon R9 280(3GB), AMD Radeon R9 290 (4GB), RX 470 (4GB) Network: Broadband Internet connection Storage: 80 GB available space Additional Notes: ( 1080p / 60 FPS / Low Quality Settings )",
+    "rating": null,
+    "price": 89900,
+    "previousPrice": 179900,
+    "featured": false,
+    "id": "game:782330",
+    "tags": [
+      "Acción",
+      "Shooter",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "doom-the-dark-ages",
+    "title": "DOOM: The Dark Ages",
+    "kind": "game",
+    "summary": "Lleva la guerra contra los demonios a un escenario de fantasía oscura.",
+    "description": "El pasado del Slayer se cuenta con armas pesadas, un escudo y combates que enfatizan la posición y la respuesta a cada ataque.",
+    "genres": [
+      "Acción",
+      "Shooter"
+    ],
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "released": "2025-05-14",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/3017860/",
+    "cover": "/images/doom-the-dark-ages/cover.webp",
+    "banner": "/images/doom-the-dark-ages/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/doom-the-dark-ages/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_ba66d42e3d1ea78e5b085682484210b390eb9ccc.1920x1080.jpg?t=1793834110"
+      },
+      {
+        "path": "/images/doom-the-dark-ages/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_bbb5ead71b9321c6ba9bfc8941917136f9961fdb.1920x1080.jpg?t=1793834110"
+      },
+      {
+        "path": "/images/doom-the-dark-ages/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_3c894cfd44c1c12a539d2dbcb93cbecfbdbbb383.1920x1080.jpg?t=1793834110"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_ba66d42e3d1ea78e5b085682484210b390eb9ccc.1920x1080.jpg?t=1793834110",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3017860/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-Bit / Windows 11 64-Bit Processor: AMD Zen 2 or Intel 10th Generation CPU @3.2Ghz with 8 cores / 16 threads or better (examples: AMD Ryzen 7 3700X or better, or Intel Core i7 10700K or better) Memory: 16 GB RAM Graphics: NVIDIA or AMD hardware Raytracing-capable GPU with 8GB dedicated VRAM or better (examples: NVIDIA RTX 2060 SUPER or better, AMD RX 6600 or better) Storage: 100 GB available space Additional Notes: 1080p / 60 FPS / Low Quality Settings, NVME SSD storage required",
+    "rating": null,
+    "price": 199900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:3017860",
+    "tags": [
+      "Acción",
+      "Shooter",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "call-of-duty-modern-warfare-iii",
+    "title": "Call of Duty: Modern Warfare III",
+    "kind": "game",
+    "summary": "La Fuerza Operativa 141 vuelve tras la pista de Makarov.",
+    "description": "La edición combina una campaña militar, partidas multijugador y una experiencia de zombies en mapa abierto.",
+    "genres": [
+      "Acción",
+      "Shooter"
+    ],
+    "developer": "Sledgehammer Games, Treyarch, Infinity Ward, Beenox, Raven Software, High Moon Studios, Demonware",
+    "publisher": "Activision",
+    "released": "2023-11-10",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2519060/",
+    "cover": "/images/call-of-duty-modern-warfare-iii/cover.webp",
+    "banner": "/images/call-of-duty-modern-warfare-iii/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/call-of-duty-modern-warfare-iii/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3595270/8694e5cb8262343c867d8f8edb70526b19b49cf8/ss_8694e5cb8262343c867d8f8edb70526b19b49cf8.1920x1080.jpg?t=1778886604"
+      },
+      {
+        "path": "/images/call-of-duty-modern-warfare-iii/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3595270/757e49ee3ff2b6ebf60e479731d983cec47faa41/ss_757e49ee3ff2b6ebf60e479731d983cec47faa41.1920x1080.jpg?t=1778886604"
+      },
+      {
+        "path": "/images/call-of-duty-modern-warfare-iii/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3595270/f713211188a2a872d638089b2d959a337639e91a/ss_f713211188a2a872d638089b2d959a337639e91a.1920x1080.jpg?t=1778886604"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3595270/8694e5cb8262343c867d8f8edb70526b19b49cf8/ss_8694e5cb8262343c867d8f8edb70526b19b49cf8.1920x1080.jpg?t=1778886604",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2519060/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows® 10 64 Bit (latest update) Processor: Intel® Core™ i5-6600 or AMD Ryzen™ 5 1400 Memory: 8 GB RAM Graphics: NVIDIA® GeForce® GTX 960 / GTX 1650 or AMD Radeon™ RX 470 DirectX: Version 12 Network: Broadband Internet connection Additional Notes: SSD with 102 GB available space at launch",
+    "rating": null,
+    "price": 139900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:2519060",
+    "tags": [
+      "Acción",
+      "Shooter",
+      "Edición digital"
+    ]
+  },
+  {
+    "id": "game:2933620",
+    "slug": "call-of-duty-black-ops-6",
+    "title": "Call of Duty: Black Ops 6",
+    "kind": "game",
+    "summary": "Una operación encubierta amenaza la confianza entre antiguos aliados.",
+    "description": "La campaña de espionaje transcurre tras la Guerra Fría. El multijugador y el modo Zombies por rondas amplían las opciones de la edición.",
+    "genres": [
+      "Acción",
+      "Shooter"
+    ],
+    "tags": [
+      "Acción",
+      "Shooter",
+      "Edición digital"
+    ],
+    "developer": "Treyarch, Raven Software, Beenox, High Moon Studios, Sledgehammer Games, Infinity Ward, Activision Shanghai, Demonware",
+    "publisher": "Activision",
+    "released": "2022-10-27",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/2933620/",
+    "cover": "/images/call-of-duty-black-ops-6/cover.webp",
+    "banner": "/images/call-of-duty-black-ops-6/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/call-of-duty-black-ops-6/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1794591176"
+      },
+      {
+        "path": "/images/call-of-duty-black-ops-6/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1794591176"
+      },
+      {
+        "path": "/images/call-of-duty-black-ops-6/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1794591176"
+      }
+    ],
+    "artSources": {
+      "banner": "https://store-images.s-microsoft.com/image/apps.5449.14346543607136639.d932bf87-6edc-4da6-bbd5-c944ad33bc0d.13679419-d921-4346-9597-8a6e1a1cae81",
+      "cover": "https://store-images.s-microsoft.com/image/apps.10491.14346543607136639.d932bf87-6edc-4da6-bbd5-c944ad33bc0d.f78757c0-6542-410f-a0cc-52fc592d79f1"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows® 10 64 Bit (latest update)* Processor: AMD Ryzen™ 5 1400 or Intel® Core™ i5-6600 Memory: 8 GB RAM Graphics: AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 970 / 1060 or Intel® Arc™ A580 Network: Broadband Internet connection Storage: 115 GB available space Sound Card: DirectX compatible Additional Notes: *Trial, Beta or Insider versions of compatible Windows® operating systems may not be supported. SSD with 115 GB available space at launch.",
+    "rating": null,
+    "price": 169900,
+    "previousPrice": null,
+    "featured": false
+  },
+  {
+    "slug": "battlefield-2042",
+    "title": "Battlefield 2042",
+    "kind": "game",
+    "summary": "Participa en enfrentamientos a gran escala con vehículos y especialistas.",
+    "description": "El clima y el terreno modifican los combates. Battlefield Portal reúne herramientas y experiencias de distintas entregas de la serie.",
+    "genres": [
+      "Acción",
+      "Shooter"
+    ],
+    "developer": "DICE",
+    "publisher": "Electronic Arts",
+    "released": "2021-11-19",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1517290/",
+    "cover": "/images/battlefield-2042/cover.webp",
+    "banner": "/images/battlefield-2042/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/battlefield-2042/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/4443207b9a21def316907bda32c5f32c7d42fcb6/ss_4443207b9a21def316907bda32c5f32c7d42fcb6.1920x1080.jpg?t=1777324359"
+      },
+      {
+        "path": "/images/battlefield-2042/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/931142c4907822f144340f34cc51c64b523669ff/ss_931142c4907822f144340f34cc51c64b523669ff.1920x1080.jpg?t=1777324359"
+      },
+      {
+        "path": "/images/battlefield-2042/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/cf954bff997292185b157a6024a59350544f8147/ss_cf954bff997292185b157a6024a59350544f8147.1920x1080.jpg?t=1777324359"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/4443207b9a21def316907bda32c5f32c7d42fcb6/ss_4443207b9a21def316907bda32c5f32c7d42fcb6.1920x1080.jpg?t=1777324359",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1517290/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: 64-bit Windows 10 Processor: AMD Ryzen 5 1600, Core i5 6600K Memory: 8 GB RAM Graphics: AMD Radeon RX 560,Nvidia GeForce GTX 1050 Ti DirectX: Version 12 Network: Broadband Internet connection Storage: 100 GB available space Sound Card: No recommendation",
+    "rating": null,
+    "price": 129900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1517290",
+    "tags": [
+      "Acción",
+      "Shooter",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "forza-horizon-5",
+    "title": "Forza Horizon 5",
+    "kind": "game",
+    "summary": "Conduce por una versión abierta de México.",
+    "description": "El festival Horizon reúne carreras, desafíos y exploración en volcanes, pueblos, desiertos y paisajes costeros que cambian con las estaciones.",
+    "genres": [
+      "Carreras",
+      "Mundo abierto"
+    ],
+    "developer": "Playground Games",
+    "publisher": "Xbox Game Studios",
+    "released": "2021-11-08",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1551360/",
+    "cover": "/images/forza-horizon-5/cover.webp",
+    "banner": "/images/forza-horizon-5/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/forza-horizon-5/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.1920x1080.jpg?t=1788546569"
+      },
+      {
+        "path": "/images/forza-horizon-5/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_00f0090174380eeaf8753bd3d1028b6772c3aebf.1920x1080.jpg?t=1788546569"
+      },
+      {
+        "path": "/images/forza-horizon-5/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_b65236b365315ebb6da6114ce42cd74b59cab3c8.1920x1080.jpg?t=1788546569"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.1920x1080.jpg?t=1788546569",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1551360/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 version 18362.0 or higher Processor: Intel i5-4460 or AMD Ryzen 3 1200 Memory: 8 GB RAM Graphics: NVidia GTX 970, AMD RX 470, OR Intel Arc A380 DirectX: Version 12 Network: Broadband Internet connection Storage: 110 GB available space",
+    "rating": null,
+    "price": 179900,
+    "previousPrice": 219900,
+    "featured": false,
+    "id": "game:1551360",
+    "tags": [
+      "Carreras",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "need-for-speed-unbound",
+    "title": "Need for Speed Unbound",
+    "kind": "game",
+    "summary": "Construye tu reputación en las carreras callejeras de Lakeshore.",
+    "description": "Arriesga tus ganancias en carreras, escapa de la policía y personaliza los autos para ascender en una competición con trazos de arte urbano.",
+    "genres": [
+      "Carreras",
+      "Mundo abierto"
+    ],
+    "developer": "Criterion Games",
+    "publisher": "Electronic Arts",
+    "released": "2022-12-01",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1846380/",
+    "cover": "/images/need-for-speed-unbound/cover.webp",
+    "banner": "/images/need-for-speed-unbound/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/need-for-speed-unbound/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846380/ss_e588ffa6c4a219f7d45e359d838075329fb75e93.1920x1080.jpg?t=1777394467"
+      },
+      {
+        "path": "/images/need-for-speed-unbound/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846380/ss_9363c669c80fec75684c22a2203d6490a176bf6c.1920x1080.jpg?t=1777394467"
+      },
+      {
+        "path": "/images/need-for-speed-unbound/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846380/ss_62104cb0a8f10f467f14976d3f042f7a97a1c1f9.1920x1080.jpg?t=1777394467"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846380/ss_e588ffa6c4a219f7d45e359d838075329fb75e93.1920x1080.jpg?t=1777394467",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1846380/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-bit Processor: Ryzen 5 2600, Core i5-8600 Memory: 8 GB RAM Graphics: RX 570, GTX 1050 Ti DirectX: Version 12 Network: Broadband Internet connection Storage: 50 GB available space",
+    "rating": null,
+    "price": 99900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1846380",
+    "tags": [
+      "Carreras",
+      "Mundo abierto",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "mortal-kombat-1",
+    "title": "Mortal Kombat 1",
+    "kind": "game",
+    "summary": "Liu Kang reinventa el universo y abre una nueva etapa del torneo.",
+    "description": "Elige luchadores y compañeros Kameo para combinar asistencias, contragolpes y secuencias en los enfrentamientos.",
+    "genres": [
+      "Lucha",
+      "Acción"
+    ],
+    "developer": "NetherRealm Studios, QLOC",
+    "publisher": "Warner Bros. Games",
+    "released": "2023-09-19",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1971870/",
+    "cover": "/images/mortal-kombat-1/cover.webp",
+    "banner": "/images/mortal-kombat-1/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/mortal-kombat-1/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_7eb14734a264570367c607698371e492415f48a4.1920x1080.jpg?t=1778795130"
+      },
+      {
+        "path": "/images/mortal-kombat-1/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_29b0a9e87d5a4981d7403994b661c43117a87d84.1920x1080.jpg?t=1778795130"
+      },
+      {
+        "path": "/images/mortal-kombat-1/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_18eadd6859ed15531d25cd67fe1d2402e9bf75b3.1920x1080.jpg?t=1778795130"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_7eb14734a264570367c607698371e492415f48a4.1920x1080.jpg?t=1778795130",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1971870/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-bit Processor: Intel® Core™ i5-6600 | AMD Ryzen™ 3 3100 or Ryzen™ 5 2600 Memory: 8 GB RAM Graphics: Nvidia GeForce® GTX 1660 or AMD Radeon™ RX 590 or Intel® Arc™ A750 DirectX: Version 12 Storage: 140 GB available space Additional Notes: SSD (Preferred for full online cross-play capabilities), HDD (Supported), 1080p/Low",
+    "rating": null,
+    "price": 149900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1971870",
+    "tags": [
+      "Lucha",
+      "Acción",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "tekken-8",
+    "title": "Tekken 8",
+    "kind": "game",
+    "summary": "La familia Mishima vuelve a enfrentarse en el centro de una guerra.",
+    "description": "El sistema Heat favorece la presión ofensiva y los combates alternan la historia de Jin con modos de entrenamiento y partidas competitivas.",
+    "genres": [
+      "Lucha",
+      "Acción"
+    ],
+    "developer": "Bandai Namco Studios Inc.",
+    "publisher": "Bandai Namco Entertainment",
+    "released": "2024-01-25",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1778820/",
+    "cover": "/images/tekken-8/cover.webp",
+    "banner": "/images/tekken-8/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/tekken-8/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_62e6ec252bc1a641e8e42dba07f23631d5da85e6.1920x1080.jpg?t=1794438159"
+      },
+      {
+        "path": "/images/tekken-8/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_99dabe34abc0f92adc39d7099908c9540be7eb3f.1920x1080.jpg?t=1794438159"
+      },
+      {
+        "path": "/images/tekken-8/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_bbd38a5fe748ec966cbc85ffcd4931f0f2da8ffd.1920x1080.jpg?t=1794438159"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_62e6ec252bc1a641e8e42dba07f23631d5da85e6.1920x1080.jpg?t=1794438159",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1778820/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-Bit Processor: Intel Core i5-6600K/AMD Ryzen 5 1600 Memory: 8 GB RAM Graphics: Nvidia GeForce GTX 1050Ti/AMD Radeon R9 380X DirectX: Version 12 Network: Broadband Internet connection Storage: 100 GB available space Sound Card: DirectX compatible soundcard/Onboard chipset Additional Notes: *\"FPS (frame rate/second): Stable over 60\" is guaranteed and selected under the graphic settings by default when the game is launched for the first time.*Frame rate may drop when other applications are running in the background.*Please note that minimum and recommended specifications are subjected to changes without notice.",
+    "rating": null,
+    "price": 119900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1778820",
+    "tags": [
+      "Lucha",
+      "Acción",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "street-fighter-6",
+    "title": "Street Fighter 6",
+    "kind": "game",
+    "summary": "Aprende y compite en una ciudad construida alrededor de la lucha.",
+    "description": "World Tour permite crear un personaje. Fighting Ground y Battle Hub reúnen combates clásicos, entrenamiento y encuentros en línea.",
+    "genres": [
+      "Lucha",
+      "Acción"
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "released": "2023-06-01",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1364780/",
+    "cover": "/images/street-fighter-6/cover.webp",
+    "banner": "/images/street-fighter-6/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/street-fighter-6/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_387137f8cccb048c35a8685634372e97785d40aa.1920x1080.jpg?t=1791866175"
+      },
+      {
+        "path": "/images/street-fighter-6/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_a381f1b3b450c18900d47b991ce8e7456e9cdba5.1920x1080.jpg?t=1791866175"
+      },
+      {
+        "path": "/images/street-fighter-6/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_f62ce93269a6d8e0027853358af4d6368e2c4b93.1920x1080.jpg?t=1791866175"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_387137f8cccb048c35a8685634372e97785d40aa.1920x1080.jpg?t=1791866175",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1364780/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 (64 bit required) Processor: Intel Core i5-7500 / AMD Ryzen 3 1200 Memory: 8 GB RAM Graphics: GTX1060 (VRAM 6GB) / Radeon RX 580 (VRAM 4GB) DirectX: Version 12 Storage: 60 GB available space Additional Notes: - The framerate may drop during graphic-intensive scenes. - Additional storage is required for each subsequent update.",
+    "rating": null,
+    "price": 109900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1364780",
+    "tags": [
+      "Lucha",
+      "Acción",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "sekiro-shadows-die-twice",
+    "title": "Sekiro: Shadows Die Twice",
+    "kind": "game",
+    "summary": "Un shinobi busca recuperar al joven señor que juró proteger.",
+    "description": "La postura, los desvíos y una prótesis con herramientas guían el combate en una recreación fantástica del Japón Sengoku.",
+    "genres": [
+      "Acción",
+      "Fantasía"
+    ],
+    "developer": "FromSoftware, Inc.",
+    "publisher": "Activision (Excluding Japan and Asia), FromSoftware, Inc. (Japan), 方块游戏 (Asia)",
+    "released": "2019-03-21",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "GOTY",
+    "source": "https://store.steampowered.com/app/814380/",
+    "cover": "/images/sekiro-shadows-die-twice/cover.webp",
+    "banner": "/images/sekiro-shadows-die-twice/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/sekiro-shadows-die-twice/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662"
+      },
+      {
+        "path": "/images/sekiro-shadows-die-twice/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662"
+      },
+      {
+        "path": "/images/sekiro-shadows-die-twice/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg?t=1762888662"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/814380/library_600x900.jpg"
+    },
+    "requirements": "OS *: Windows 7 64-bit | Windows 8 64-bit | Windows 10 64-bit Processor: Intel Core i3-2100 | AMD FX-6300 Memory: 4 GB RAM Graphics: NVIDIA GeForce GTX 760 | AMD Radeon HD 7950 DirectX: Version 11 Network: Broadband Internet connection Storage: 25 GB available space Sound Card: DirectX 11 Compatible",
+    "rating": null,
+    "price": 89900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:814380",
+    "tags": [
+      "Acción",
+      "Fantasía",
+      "GOTY"
+    ]
+  },
+  {
+    "slug": "dark-souls-iii",
+    "title": "Dark Souls III",
+    "kind": "game",
+    "summary": "Un no muerto recorre un reino que agoniza junto al fuego.",
+    "description": "Las ruinas interconectadas y los jefes exigen aprender tiempos, elegir equipo y decidir cuándo gastar las almas acumuladas.",
+    "genres": [
+      "Rol",
+      "Fantasía"
+    ],
+    "developer": "FromSoftware, Inc.",
+    "publisher": "FromSoftware, Inc., Bandai Namco Entertainment",
+    "released": "2016-04-11",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/374320/",
+    "cover": "/images/dark-souls-iii/cover.webp",
+    "banner": "/images/dark-souls-iii/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/dark-souls-iii/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784"
+      },
+      {
+        "path": "/images/dark-souls-iii/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1c0fa39091901496d77cf4cecfea4ffb056d6452.1920x1080.jpg?t=1748630784"
+      },
+      {
+        "path": "/images/dark-souls-iii/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg?t=1748630784"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/374320/library_600x900.jpg"
+    },
+    "requirements": "OS *: Windows 7 SP1 64bit, Windows 8.1 64bit Windows 10 64bit Processor: Intel Core i3-2100 / AMD® FX-6300 Memory: 4 GB RAM Graphics: NVIDIA® GeForce GTX 750 Ti / ATI Radeon HD 7950 DirectX: Version 11 Network: Broadband Internet connection Storage: 25 GB available space Sound Card: DirectX 11 sound device Additional Notes: Internet connection required for online play and product activation",
+    "rating": null,
+    "price": 199900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:374320",
+    "tags": [
+      "Rol",
+      "Fantasía",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "hollow-knight",
+    "title": "Hollow Knight",
+    "kind": "game",
+    "summary": "Desciende a Hallownest para descubrir qué destruyó su reino.",
+    "description": "Cruza cavernas y ciudades enterradas, encuentra nuevas habilidades y vuelve sobre tus pasos para abrir rutas que antes parecían inaccesibles.",
+    "genres": [
+      "Indie",
+      "Metroidvania"
+    ],
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "released": "2017-02-24",
+    "platforms": [
+      "PC (Windows)",
+      "macOS",
+      "Linux"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/367520/",
+    "cover": "/images/hollow-knight/cover.webp",
+    "banner": "/images/hollow-knight/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/hollow-knight/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg?t=1776125684"
+      },
+      {
+        "path": "/images/hollow-knight/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_d5b6edd94e77ba6db31c44d8a3c09d807ab27751.1920x1080.jpg?t=1776125684"
+      },
+      {
+        "path": "/images/hollow-knight/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_a81e4231cc8d55f58b51a4a938898af46503cae5.1920x1080.jpg?t=1776125684"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg?t=1776125684",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/367520/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 version 21H1 (build 19043) or newer Processor: Intel Core i3-3240, AMD FX-4300 Memory: 4 GB RAM Graphics: GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB) DirectX: Version 10 Storage: 9 GB available space",
+    "rating": null,
+    "price": 39900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:367520",
+    "tags": [
+      "Indie",
+      "Metroidvania",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "hades",
+    "title": "Hades",
+    "kind": "game",
+    "summary": "Zagreo desafía al inframundo para escabullirse del reino de su padre.",
+    "description": "Cada intento abre nuevas conversaciones y combinaciones de dones olímpicos. El regreso al palacio forma parte de la historia.",
+    "genres": [
+      "Indie",
+      "Roguelike"
+    ],
+    "developer": "Supergiant Games",
+    "publisher": "Supergiant Games",
+    "released": "2020-09-17",
+    "platforms": [
+      "PC (Windows)",
+      "macOS"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1145360/",
+    "cover": "/images/hades/cover.webp",
+    "banner": "/images/hades/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/hades/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023"
+      },
+      {
+        "path": "/images/hades/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.1920x1080.jpg?t=1758127023"
+      },
+      {
+        "path": "/images/hades/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.1920x1080.jpg?t=1758127023"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/library_600x900.jpg"
+    },
+    "requirements": "OS *: Windows 7 SP1 Processor: Dual Core 2.4 GHz Memory: 4 GB RAM Graphics: 1GB VRAM / DirectX 10+ support Storage: 15 GB available space",
+    "rating": null,
+    "price": 49900,
+    "previousPrice": 89900,
+    "featured": false,
+    "id": "game:1145360",
+    "tags": [
+      "Indie",
+      "Roguelike",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "hades-ii",
+    "title": "Hades II",
+    "kind": "game",
+    "summary": "Melínoe practica la brujería para enfrentarse al Titán del Tiempo.",
+    "description": "Armas nocturnas, recursos recolectables y dones divinos dan forma a expediciones que se abren en diferentes direcciones.",
+    "genres": [
+      "Indie",
+      "Roguelike"
+    ],
+    "developer": "Supergiant Games",
+    "publisher": "Supergiant Games",
+    "released": "2025-09-25",
+    "platforms": [
+      "PC (Windows)",
+      "macOS"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/1145350/",
+    "cover": "/images/hades-ii/cover.webp",
+    "banner": "/images/hades-ii/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/hades-ii/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg?t=1779901265"
+      },
+      {
+        "path": "/images/hades-ii/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_f28befd916e59b8bf0a8a801b8a498b8adaa01eb.1920x1080.jpg?t=1779901265"
+      },
+      {
+        "path": "/images/hades-ii/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_b88cb7b48a86f07a7288bf37141f6558279f9bfc.1920x1080.jpg?t=1779901265"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg?t=1779901265",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1145350/library_600x900.jpg"
+    },
+    "requirements": "Requires a 64-bit processor and operating system OS: Windows 10 64-bit Processor: Dual Core 2.4 GHz Memory: 8 GB RAM Graphics: GeForce GTX 950, Radeon R7 360, or Intel HD Graphics 630 Storage: 11 GB available space",
+    "rating": null,
+    "price": 76900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:1145350",
+    "tags": [
+      "Indie",
+      "Roguelike",
+      "Edición digital"
+    ]
+  },
+  {
+    "id": "game:minecraft",
+    "slug": "minecraft",
+    "title": "Minecraft",
+    "kind": "game",
+    "summary": "Construye, explora y sobrevive en un mundo de bloques.",
+    "description": "El modo creativo ofrece libertad para construir. La supervivencia convierte la exploración, la recolección y el refugio en objetivos que tú marcas.",
+    "genres": [
+      "Aventura",
+      "Mundo abierto"
+    ],
+    "tags": [
+      "Aventura",
+      "Mundo abierto",
+      "Java & Bedrock Edition para PC"
+    ],
+    "developer": "Mojang Studios",
+    "publisher": "Xbox Game Studios",
+    "released": "2022-06-07",
+    "platforms": [
+      "PC (Windows)"
+    ],
+    "edition": "Java & Bedrock Edition para PC",
+    "source": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
+    "cover": "/images/minecraft/cover.webp",
+    "banner": "/images/minecraft/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/minecraft/screen-1.webp",
+        "source": "https://store-images.s-microsoft.com/image/apps.63804.14492077886571533.28b7d282-6a14-44b0-bed0-cecfc2543cea.38a3002f-7d5e-447b-887d-d25be07416d9"
+      },
+      {
+        "path": "/images/minecraft/screen-2.webp",
+        "source": "https://store-images.s-microsoft.com/image/apps.26021.14492077886571533.be42f4bd-887b-4430-8ed0-622341b4d2b0.5c128930-e363-462f-8e67-ae3ca9b520d5"
+      },
+      {
+        "path": "/images/minecraft/screen-3.webp",
+        "source": "https://store-images.s-microsoft.com/image/apps.47244.14492077886571533.be42f4bd-887b-4430-8ed0-622341b4d2b0.1307c24a-a2fb-4cb4-9fb8-d1e81ebf75d0"
+      }
+    ],
+    "artSources": {
+      "banner": "https://store-images.s-microsoft.com/image/apps.58378.14492077886571533.338a563a-86e7-47b1-b9dc-41cf411f5dcd.dc840f22-6e8f-4a59-b7bc-57958a0740fd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.808.14492077886571533.be42f4bd-887b-4430-8ed0-622341b4d2b0.c8274c53-105e-478b-9f4b-41b8088210a3"
+    },
+    "requirements": null,
+    "rating": null,
+    "price": 89900,
+    "previousPrice": null,
+    "featured": false
+  },
+  {
+    "slug": "terraria",
+    "title": "Terraria",
+    "kind": "game",
+    "summary": "Excava, construye y encuentra desafíos bajo la superficie.",
+    "description": "Los biomas, materiales y jefes cambian lo que puedes fabricar. La aventura mezcla exploración lateral con la construcción de una base propia.",
+    "genres": [
+      "Indie",
+      "Supervivencia"
+    ],
+    "developer": "Re-Logic",
+    "publisher": "Re-Logic",
+    "released": "2011-05-16",
+    "platforms": [
+      "PC (Windows)",
+      "macOS",
+      "Linux"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/105600/",
+    "cover": "/images/terraria/cover.webp",
+    "banner": "/images/terraria/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/terraria/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/ss_8c03886f214d2108cafca13845533eaa3d87d83f.1920x1080.jpg?t=1792530636"
+      },
+      {
+        "path": "/images/terraria/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/ss_ae168a00ab08104ba266dc30232654d4b3c919e5.1920x1080.jpg?t=1792530636"
+      },
+      {
+        "path": "/images/terraria/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/ss_9edd98caaf9357c2f40758f354475a56e356e8b0.1920x1080.jpg?t=1792530636"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/ss_8c03886f214d2108cafca13845533eaa3d87d83f.1920x1080.jpg?t=1792530636",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/105600/library_600x900.jpg"
+    },
+    "requirements": "REQUIRED OS: Windows Xp, Vista, 7, 8/8.1, 10 Processor: 2.0 Ghz Memory: 2.5GB Hard Disk Space: 200MB Video Card: 128mb Video Memory, capable of Shader Model 2.0+ DirectX®: 9.0c or Greater",
+    "rating": null,
+    "price": 21900,
+    "previousPrice": 39900,
+    "featured": false,
+    "id": "game:105600",
+    "tags": [
+      "Indie",
+      "Supervivencia",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "stardew-valley",
+    "title": "Stardew Valley",
+    "kind": "game",
+    "summary": "Recupera una granja y encuentra tu lugar en el valle.",
+    "description": "Decide cómo pasar cada estación entre cosechas, pesca, muelles, minas y relaciones con los habitantes del pueblo.",
+    "genres": [
+      "Indie",
+      "Simulación"
+    ],
+    "developer": "ConcernedApe",
+    "publisher": "ConcernedApe",
+    "released": "2016-02-26",
+    "platforms": [
+      "PC (Windows)",
+      "macOS",
+      "Linux"
+    ],
+    "edition": "Edición digital",
+    "source": "https://store.steampowered.com/app/413150/",
+    "cover": "/images/stardew-valley/cover.webp",
+    "banner": "/images/stardew-valley/banner.webp",
+    "gallery": [
+      {
+        "path": "/images/stardew-valley/screen-1.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg?t=1786554168"
+      },
+      {
+        "path": "/images/stardew-valley/screen-2.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_9ac899fe2cda15d48b0549bba77ef8c4a090a71c.1920x1080.jpg?t=1786554168"
+      },
+      {
+        "path": "/images/stardew-valley/screen-3.webp",
+        "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_4fa0866709ede3753fdf2745349b528d5e8c4054.1920x1080.jpg?t=1786554168"
+      }
+    ],
+    "artSources": {
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg?t=1786554168",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/413150/library_600x900.jpg"
+    },
+    "requirements": "OS *: Windows Vista or greater Processor: 2 Ghz Memory: 2 GB RAM Graphics: 256 mb video memory, shader model 3.0+ DirectX: Version 10 Storage: 500 MB available space",
+    "rating": null,
+    "price": 36900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "game:413150",
+    "tags": [
+      "Indie",
+      "Simulación",
+      "Edición digital"
+    ]
+  },
+  {
+    "slug": "interstellar",
+    "title": "Interstellar",
+    "kind": "movie",
+    "summary": "Un piloto abandona la Tierra para buscar un hogar habitable mientras la distancia cambia su relación con su hija.",
+    "description": "Un piloto abandona la Tierra para buscar un hogar habitable mientras la distancia cambia su relación con su hija.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Christopher Nolan",
+    "released": "2014",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 169,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3",
+    "cover": "/images/interstellar/cover.webp",
+    "banner": "/images/interstellar/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video5/v4/94/0b/4e/940b4e58-6628-dfb4-2565-5521c11dcdd4/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/b7/12/48/b712487a-aa8c-09bd-4353-433b2da80aa0/PAR_INTERSTELLAR_WW_ARTWORK_EN_3840x2160_1MDPJX000000CH.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 39900,
+    "previousPrice": 59900,
+    "featured": true,
+    "id": "movie:umc.cmc.1vrwat5k1ucm5k42q97ioqyq3",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2014"
+    ]
+  },
+  {
+    "slug": "inception",
+    "title": "Inception",
+    "kind": "movie",
+    "summary": "Un extractor de secretos acepta implantar una idea dentro de un sueño que puede deshacerse en cualquier momento.",
+    "description": "Un extractor de secretos acepta implantar una idea dentro de un sueño que puede deshacerse en cualquier momento.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Christopher Nolan",
+    "released": "2010",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 148,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/inception/umc.cmc.6loas01ow0w4lkatxxloz7a6e",
+    "cover": "/images/inception/cover.webp",
+    "banner": "/images/inception/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video4/v4/86/ac/14/86ac14f2-8c9b-2a5a-80be-49b8ee402228/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e7/82/10/e78210ee-606a-14f2-8a04-d568c4e6368e/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 34900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "movie:umc.cmc.6loas01ow0w4lkatxxloz7a6e",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2010"
+    ]
+  },
+  {
+    "slug": "the-dark-knight",
+    "title": "The Dark Knight",
+    "kind": "movie",
+    "summary": "Batman y Harvey Dent intentan contener a un criminal que quiere probar hasta dónde llega la moral de Gotham.",
+    "description": "Batman y Harvey Dent intentan contener a un criminal que quiere probar hasta dónde llega la moral de Gotham.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "Christopher Nolan",
+    "released": "2008",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 152,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/the-dark-knight/umc.cmc.1uf4c3neuc9yxhnjv7t4rd5wa",
+    "cover": "/images/the-dark-knight/cover.webp",
+    "banner": "/images/the-dark-knight/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/3e/54/c8/3e54c80d-7d7d-5786-0ac9-aca4bafadfda/contsched.jsirdfmq.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/01/ce/b2/01ceb282-ed54-4158-9081-64cc9a660e86/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 29900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.1uf4c3neuc9yxhnjv7t4rd5wa",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2008"
+    ]
+  },
+  {
+    "slug": "dune",
+    "title": "Dune",
+    "kind": "movie",
+    "summary": "Paul Atreides llega a Arrakis con una familia atrapada entre el control de un recurso y el futuro del planeta.",
+    "description": "Paul Atreides llega a Arrakis con una familia atrapada entre el control de un recurso y el futuro del planeta.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Denis Villeneuve",
+    "released": "2021",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 155,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/dune/umc.cmc.2l7qj9p33t3jww1roxi8cgiw5",
+    "cover": "/images/dune/cover.webp",
+    "banner": "/images/dune/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b0/a4/8d/b0a48d98-9362-dabc-50ca-d75cd0b6ff2f/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 44900,
+    "previousPrice": 59900,
+    "featured": true,
+    "id": "movie:umc.cmc.2l7qj9p33t3jww1roxi8cgiw5",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2021"
+    ]
+  },
+  {
+    "slug": "dune-part-two",
+    "title": "Dune: Part Two",
+    "kind": "movie",
+    "summary": "Paul aprende a vivir entre los fremen mientras el deseo de venganza acelera un conflicto de escala imperial.",
+    "description": "Paul aprende a vivir entre los fremen mientras el deseo de venganza acelera un conflicto de escala imperial.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Denis Villeneuve",
+    "released": "2024",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 166,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/dune-part-two/umc.cmc.363aycnv6vy9qgekvew6fveb9",
+    "cover": "/images/dune-part-two/cover.webp",
+    "banner": "/images/dune-part-two/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/78/b1/52/78b15200-df9f-624c-75b9-d586d9801c9c/cd6db9a4-7489-4ea3-a5c6-012d3512a3e0_DUNE_PART2_H_DD_KA_TT_CVRART_3840x2160_300dpi_EN-p3.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 49900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "movie:umc.cmc.363aycnv6vy9qgekvew6fveb9",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2024"
+    ]
+  },
+  {
+    "slug": "blade-runner-2049",
+    "title": "Blade Runner 2049",
+    "kind": "movie",
+    "summary": "Una investigación lleva al agente K hacia un secreto enterrado y hacia las huellas de un antiguo blade runner.",
+    "description": "Una investigación lleva al agente K hacia un secreto enterrado y hacia las huellas de un antiguo blade runner.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Denis Villeneuve",
+    "released": "2017",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 164,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/blade-runner-2049/umc.cmc.6i5xn1k0lcpoj80xsfmqmthy1",
+    "cover": "/images/blade-runner-2049/cover.webp",
+    "banner": "/images/blade-runner-2049/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/47/5f/eb/475feb12-9a15-aa1b-c19f-65b2b18bb03b/contsched.qhfucrbz.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/K_eocWIGYMIAREa8wP3NbQ/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 32900,
+    "previousPrice": 59900,
+    "featured": true,
+    "id": "movie:umc.cmc.6i5xn1k0lcpoj80xsfmqmthy1",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2017"
+    ]
+  },
+  {
+    "slug": "the-matrix",
+    "title": "The Matrix",
+    "kind": "movie",
+    "summary": "Un programador descubre que la realidad tiene reglas manipulables y debe decidir si acepta la vida que conoce.",
+    "description": "Un programador descubre que la realidad tiene reglas manipulables y debe decidir si acepta la vida que conoce.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Lana Wachowski y Lilly Wachowski",
+    "released": "1999",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 136,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/the-matrix/umc.cmc.af8k9kcq9r1s1qmmdxpq4itn",
+    "cover": "/images/the-matrix/cover.webp",
+    "banner": "/images/the-matrix/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/a2/ff/49/a2ff498c-2567-39f3-578f-4f023d414fbd/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/22/b6/98/22b698e1-0dca-8d9f-a607-d78c9e8b55e3/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 27900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.af8k9kcq9r1s1qmmdxpq4itn",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "1999"
+    ]
+  },
+  {
+    "slug": "avatar",
+    "title": "Avatar",
+    "kind": "movie",
+    "summary": "Un exmarine se infiltra en Pandora mediante un cuerpo na’vi y empieza a cuestionar la misión que lo llevó allí.",
+    "description": "Un exmarine se infiltra en Pandora mediante un cuerpo na’vi y empieza a cuestionar la misión que lo llevó allí.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "James Cameron",
+    "released": "2009",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 162,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/avatar/umc.cmc.1hmaf5hccvdvn71dc5hr7mgcj",
+    "cover": "/images/avatar/cover.webp",
+    "banner": "/images/avatar/banner.webp",
+    "artSources": {
+      "cover": "https://lumiere-a.akamaihd.net/v1/images/avatar_800x1200_208c9665.jpeg?region=0%2C0%2C800%2C1200",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/dd/49/19/dd491941-f103-0d83-a070-54f135b78342/FOX_AVATAR_TH_ITUNES_WW_ARTWORK_EN-US_3840x2160_3T16AQ000001RU.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 39900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.1hmaf5hccvdvn71dc5hr7mgcj",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2009"
+    ]
+  },
+  {
+    "slug": "avatar-the-way-of-water",
+    "title": "Avatar: The Way of Water",
+    "kind": "movie",
+    "summary": "La familia Sully busca refugio entre los clanes del océano mientras reaparece una amenaza de su pasado.",
+    "description": "La familia Sully busca refugio entre los clanes del océano mientras reaparece una amenaza de su pasado.",
+    "genres": [
+      "Aventura"
+    ],
+    "director": "James Cameron",
+    "released": "2022",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 192,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/avatar-the-way-of-water/umc.cmc.5k5xo2espahvd6kcswi2b5oe9",
+    "cover": "/images/avatar-the-way-of-water/cover.webp",
+    "banner": "/images/avatar-the-way-of-water/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/2d/b3/86/2db38653-d5aa-279f-20a6-2beaed6b7100/FOX_AVATAR_TWOW_ITUNES_WW_ARTWORK_EN_2000x3000_3Q03R500000FPF-R1.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/9c/3b/3b/9c3b3bae-718e-4409-be00-e7d81d50a92b/FOX_AVATAR_TWOW_ITUNES_WW_ARTWORK_EN_3840x2160_3Q03R500000E7V.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 34900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.5k5xo2espahvd6kcswi2b5oe9",
+    "tags": [
+      "Aventura",
+      "HD digital",
+      "2022"
+    ]
+  },
+  {
+    "slug": "oppenheimer",
+    "title": "Oppenheimer",
+    "kind": "movie",
+    "summary": "El físico que dirige el Proyecto Manhattan afronta el peso intelectual y político de su trabajo.",
+    "description": "El físico que dirige el Proyecto Manhattan afronta el peso intelectual y político de su trabajo.",
+    "genres": [
+      "Drama"
+    ],
+    "director": "Christopher Nolan",
+    "released": "2023",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 180,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/oppenheimer/umc.cmc.5gylew9icuhfiifdv3oxwxen8",
+    "cover": "/images/oppenheimer/cover.webp",
+    "banner": "/images/oppenheimer/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/e6/58/f1/e658f197-14b0-89e5-461c-2b688464bcdd/UNI_OPPENHEIMER_TH_ITUNES_MLNA_WW_ARTWORK_EN_2000x3000_41H6TS000000WS.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b2/b1/fa/b2b1fae3-d240-c528-e2ce-8b8bfbfa7806/UNI_OPPENHEIMER_TH_ITUNES_MLNA_WW_ARTWORK_EN_3840x2160_41H6TS000000WR.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 29900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "movie:umc.cmc.5gylew9icuhfiifdv3oxwxen8",
+    "tags": [
+      "Drama",
+      "HD digital",
+      "2023"
+    ]
+  },
+  {
+    "slug": "gladiator",
+    "title": "Gladiator",
+    "kind": "movie",
+    "summary": "Traicionado por un nuevo emperador, un general romano se abre camino en la arena para desafiarlo.",
+    "description": "Traicionado por un nuevo emperador, un general romano se abre camino en la arena para desafiarlo.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "Ridley Scott",
+    "released": "2000",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 154,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2",
+    "cover": "/images/gladiator/cover.webp",
+    "banner": "/images/gladiator/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/ee/d3/03eed3df-d07c-9dba-1be8-5141aff17240/d2f0a5e1-9040-42f7-82ec-e175b7096454_Gladiator_EN_2000x3000.jpg/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4a/4c/0d/4a4c0d60-2972-021d-d635-22eff6c2828c/eb8a55f9-3a24-46ec-a786-d05cd5961dd5_Gladiator_EN_2560x1440.jpg/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 44900,
+    "previousPrice": 59900,
+    "featured": false,
+    "id": "movie:umc.cmc.50lk1pxm803ym8vizumxitxd2",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2000"
+    ]
+  },
+  {
+    "slug": "john-wick",
+    "title": "John Wick",
+    "kind": "movie",
+    "summary": "Una pérdida devuelve a un asesino retirado a las reglas y deudas del submundo que había dejado.",
+    "description": "Una pérdida devuelve a un asesino retirado a las reglas y deudas del submundo que había dejado.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "Chad Stahelski",
+    "released": "2014",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 101,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/john-wick/umc.cmc.7bztxfm8c2y0g5888tox6ed3u",
+    "cover": "/images/john-wick/cover.webp",
+    "banner": "/images/john-wick/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/7c/b9/d27cb93f-1027-5ae1-4445-0a90a1bbf1e4/JohnWick_2000x3000.png/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/f0/97/94/f09794ef-2592-f7c4-d6d0-2ec3fbddb1c1/John_Wick_en-US_3840x2160_Cover-Art_928911988.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 49900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.7bztxfm8c2y0g5888tox6ed3u",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2014"
+    ]
+  },
+  {
+    "slug": "john-wick-chapter-4",
+    "title": "John Wick: Chapter 4",
+    "kind": "movie",
+    "summary": "John busca una salida de la Alta Mesa mientras sus adversarios convierten ciudades enteras en campos de duelo.",
+    "description": "John busca una salida de la Alta Mesa mientras sus adversarios convierten ciudades enteras en campos de duelo.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "Chad Stahelski",
+    "released": "2023",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 169,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/john-wick-chapter-4/umc.cmc.5qacjvwsjrto1bqr8bweu81r4",
+    "cover": "/images/john-wick-chapter-4/cover.webp",
+    "banner": "/images/john-wick-chapter-4/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/12/cd/b4/12cdb45b-702a-0236-dc41-357b67415960/JW4_2000x3000.jpg/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ee/5b/dc/ee5bdc10-8e8a-90ac-51d4-554d405f5e57/JW4_3840x2160.jpg/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 32900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.5qacjvwsjrto1bqr8bweu81r4",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2023"
+    ]
+  },
+  {
+    "slug": "the-batman",
+    "title": "The Batman",
+    "kind": "movie",
+    "summary": "Un joven Batman sigue acertijos que conectan una cadena de asesinatos con la corrupción de Gotham.",
+    "description": "Un joven Batman sigue acertijos que conectan una cadena de asesinatos con la corrupción de Gotham.",
+    "genres": [
+      "Suspenso"
+    ],
+    "director": "Matt Reeves",
+    "released": "2022",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 176,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/the-batman/umc.cmc.75o96q32hcm2kzx4ilop1ylmx",
+    "cover": "/images/the-batman/cover.webp",
+    "banner": "/images/the-batman/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/f6/7f/d8/f67fd824-b916-253c-61e7-5cbc659b8412/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ef/39/c3/ef39c312-2ab2-f244-1fe4-400140928ad1/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 27900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.75o96q32hcm2kzx4ilop1ylmx",
+    "tags": [
+      "Suspenso",
+      "HD digital",
+      "2022"
+    ]
+  },
+  {
+    "slug": "spider-man-into-the-spider-verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "kind": "movie",
+    "summary": "Miles Morales descubre sus poderes al tiempo que viajeros de otras dimensiones llegan a Brooklyn.",
+    "description": "Miles Morales descubre sus poderes al tiempo que viajeros de otras dimensiones llegan a Brooklyn.",
+    "genres": [
+      "Animación"
+    ],
+    "director": "Bob Persichetti, Peter Ramsey y Rodney Rothman",
+    "released": "2018",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 117,
+    "rating": "PG",
+    "source": "https://tv.apple.com/us/movie/spider-man-into-the-spider-verse/umc.cmc.4a2ypxddplsdsahwxrc5fkz4x",
+    "cover": "/images/spider-man-into-the-spider-verse/cover.webp",
+    "banner": "/images/spider-man-into-the-spider-verse/banner.webp",
+    "artSources": {
+      "cover": "https://www.sonypictures.com/sites/default/files/title-key-art/spidermanintothespiderverse_onesheet_1400x2100_2026.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/50/ad/4d/50ad4d6c-833b-1f7a-56c2-838b2d070fb5/DP_10231527_SPIDER-MANINTOTHESPIDER-VERSE_3840x2160_20THANNIVERSARYKeyArt.jpg/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 39900,
+    "previousPrice": null,
+    "featured": true,
+    "id": "movie:umc.cmc.4a2ypxddplsdsahwxrc5fkz4x",
+    "tags": [
+      "Animación",
+      "HD digital",
+      "2018"
+    ]
+  },
+  {
+    "slug": "spider-man-across-the-spider-verse",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "kind": "movie",
+    "summary": "Miles atraviesa el multiverso y enfrenta a una sociedad de héroes que discute cómo protegerlo.",
+    "description": "Miles atraviesa el multiverso y enfrenta a una sociedad de héroes que discute cómo protegerlo.",
+    "genres": [
+      "Animación"
+    ],
+    "director": "Joaquim Dos Santos, Kemp Powers y Justin K. Thompson",
+    "released": "2023",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 140,
+    "rating": "PG",
+    "source": "https://tv.apple.com/us/movie/spider-man-across-the-spider-verse/umc.cmc.2zphwshxw2ejh2znevhod0u01",
+    "cover": "/images/spider-man-across-the-spider-verse/cover.webp",
+    "banner": "/images/spider-man-across-the-spider-verse/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/5e/88/10/5e8810c1-9025-b950-8dae-cfdcb7dbd75f/DP_10232262_SPIDER-MANACROSSTHESPIDER-VERSE_2000x3000_PURPLEHUEKeyArt.jpg/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/76/7b/08/767b08d5-b65f-2537-9a97-2c642138a3b4/DP_10232694_SPIDER-MANACROSSTHESPIDER-VERSE_3840x2160_PURPLEHUEKeyArt.jpg/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 34900,
+    "previousPrice": 59900,
+    "featured": true,
+    "id": "movie:umc.cmc.2zphwshxw2ejh2znevhod0u01",
+    "tags": [
+      "Animación",
+      "HD digital",
+      "2023"
+    ]
+  },
+  {
+    "slug": "avengers-infinity-war",
+    "title": "Avengers: Infinity War",
+    "kind": "movie",
+    "summary": "Los héroes intentan detener a Thanos antes de que reúna las gemas capaces de cambiar el universo.",
+    "description": "Los héroes intentan detener a Thanos antes de que reúna las gemas capaces de cambiar el universo.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "Anthony Russo y Joe Russo",
+    "released": "2018",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 149,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/avengers-infinity-war/umc.cmc.2do0xuo1u4tjmqbfz1p42a0p9",
+    "cover": "/images/avengers-infinity-war/cover.webp",
+    "banner": "/images/avengers-infinity-war/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/4c/7c/ad/4c7cad06-3c2f-ba1f-cf66-fd41f69d9557/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/ec/46/7a/ec467a32-86da-3793-45b8-5e7b934cdc94/pr_source.jpg/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 29900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.2do0xuo1u4tjmqbfz1p42a0p9",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2018"
+    ]
+  },
+  {
+    "slug": "avengers-endgame",
+    "title": "Avengers: Endgame",
+    "kind": "movie",
+    "summary": "Tras la derrota ante Thanos, los Vengadores reúnen sus fuerzas para intentar revertir la desaparición de la mitad de la vida.",
+    "description": "Tras la derrota ante Thanos, los Vengadores reúnen sus fuerzas para intentar revertir la desaparición de la mitad de la vida.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "Anthony Russo y Joe Russo",
+    "released": "2019",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 181,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/avengers-endgame/umc.cmc.4ao9tm6b6rz4sy7yj5v13ltf8",
+    "cover": "/images/avengers-endgame/cover.webp",
+    "banner": "/images/avengers-endgame/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/87/39/5f/87395f0a-e166-9cb9-2a38-8dea65fadc3e/DIS_AVENGERS_ENDGAME_WW_ARTWORK_EN_2000x3000_2J03RI000000GU.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/93/f3/be/93f3bef4-2e94-cdda-db3c-c0a63df39853/DIS_AV_ENDGAME_FINAL_GERMANY_WW_ARTWORK_EN_3840x2160_1OWPBJ00000FNF.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 44900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.4ao9tm6b6rz4sy7yj5v13ltf8",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2019"
+    ]
+  },
+  {
+    "slug": "mad-max-fury-road",
+    "title": "Mad Max: Fury Road",
+    "kind": "movie",
+    "summary": "Furiosa y Max atraviesan un desierto controlado por un tirano en una persecución por la libertad.",
+    "description": "Furiosa y Max atraviesan un desierto controlado por un tirano en una persecución por la libertad.",
+    "genres": [
+      "Acción"
+    ],
+    "director": "George Miller",
+    "released": "2015",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 120,
+    "rating": "R",
+    "source": "https://tv.apple.com/us/movie/mad-max-fury-road/umc.cmc.6xerenwn1999cjd2y6421r2ex",
+    "cover": "/images/mad-max-fury-road/cover.webp",
+    "banner": "/images/mad-max-fury-road/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a8/ad/01/a8ad01b8-6c39-a527-f4b6-de42ee561eaa/6c6d8116-ed99-48cc-aa78-4b22f4f075ea_Mad_Max_Fury_Road_2024_V_DD_KA_TT_2000x3000_300dpi_EN-p3.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/c8/0f/d8/c80fd89f-14db-73be-c188-7bf4a1e409f4/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 49900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.6xerenwn1999cjd2y6421r2ex",
+    "tags": [
+      "Acción",
+      "HD digital",
+      "2015"
+    ]
+  },
+  {
+    "slug": "ready-player-one",
+    "title": "Ready Player One",
+    "kind": "movie",
+    "summary": "La búsqueda de una herencia virtual enfrenta a jóvenes jugadores con una empresa que quiere controlar el OASIS.",
+    "description": "La búsqueda de una herencia virtual enfrenta a jóvenes jugadores con una empresa que quiere controlar el OASIS.",
+    "genres": [
+      "Ciencia ficción"
+    ],
+    "director": "Steven Spielberg",
+    "released": "2018",
+    "edition": "HD digital · simulación",
+    "platforms": [
+      "Cine digital"
+    ],
+    "duration": 139,
+    "rating": "PG-13",
+    "source": "https://tv.apple.com/us/movie/ready-player-one/umc.cmc.295lpojxtonf6dqc4za2i97lr",
+    "cover": "/images/ready-player-one/cover.webp",
+    "banner": "/images/ready-player-one/banner.webp",
+    "artSources": {
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/e2/76/58/e2765818-c896-277b-f0a2-de1a00014737/pr_source.lsr/600x600bb.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/73/b5/ca/73b5caa9-cd00-cfcb-fe0d-a28f33ea33c4/pr_source.lsr/1200x675.jpg"
+    },
+    "gallery": [],
+    "price": 32900,
+    "previousPrice": null,
+    "featured": false,
+    "id": "movie:umc.cmc.295lpojxtonf6dqc4za2i97lr",
+    "tags": [
+      "Ciencia ficción",
+      "HD digital",
+      "2018"
+    ]
+  }
+]

@@ -1,0 +1,227 @@
+"use client";
+
+import useEmblaCarousel from "embla-carousel-react";
+import Link from "next/link";
+import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import type { Product } from "@/domain/catalog";
+import { Buy, Prices } from "@/presentation/commerce/components";
+import { Artwork } from "@/presentation/products/artwork";
+import { useCommerce } from "@/presentation/store";
+
+const interval = 6500;
+
+export function Carousel({
+  title,
+  slideLabels,
+  children,
+  single = false,
+  auto = false,
+}: {
+  title: string;
+  slideLabels: string[];
+  children: ReactNode[];
+  single?: boolean;
+  auto?: boolean;
+}) {
+  const [view, embla] = useEmblaCarousel({
+    align: "start",
+    loop: single,
+    containScroll: single ? false : "trimSnaps",
+  });
+  const [selected, select] = useState(0);
+  const [snaps, setSnaps] = useState(slideLabels.length);
+  const [paused, setPaused] = useState(false);
+  const [hover, setHover] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const [visible, setVisible] = useState(false);
+  const [reduced, setReduced] = useState(true);
+  const motion = useCommerce((state) => state.snapshot.profile.motion);
+  const container = useRef<HTMLElement>(null);
+  const autoplay =
+    auto &&
+    visible &&
+    !paused &&
+    !hover &&
+    !focused &&
+    !reduced &&
+    motion &&
+    snaps > 1;
+
+  useEffect(() => {
+    const current = container.current;
+    const observer = new IntersectionObserver(
+      ([entry]) => setVisible(entry.isIntersecting),
+      { threshold: 0.45 },
+    );
+    if (current) observer.observe(current);
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setReduced(preference.matches);
+    update();
+    preference.addEventListener("change", update);
+    return () => {
+      observer.disconnect();
+      preference.removeEventListener("change", update);
+    };
+  }, []);
+  useEffect(() => {
+    if (!embla) return;
+    const update = () => {
+      select(embla.selectedScrollSnap());
+      setSnaps(embla.scrollSnapList().length);
+    };
+    update();
+    embla.on("select", update).on("reInit", update);
+    return () => {
+      embla.off("select", update).off("reInit", update);
+    };
+  }, [embla]);
+  useEffect(() => {
+    if (!autoplay || !embla) return;
+    const timer = setTimeout(() => {
+      if (embla.canScrollNext()) embla.scrollNext();
+      else embla.scrollTo(0);
+    }, interval);
+    return () => clearTimeout(timer);
+  }, [autoplay, embla, selected]);
+
+  return (
+    <section
+      ref={container}
+      className={`carousel ${single ? "carousel-feature" : ""}`}
+      aria-roledescription="carrusel"
+      aria-label={title}
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
+      onFocusCapture={() => setFocused(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget))
+          setFocused(false);
+      }}
+      onPointerDown={(event) => {
+        if (!(event.target as HTMLElement).closest(".carousel-controls"))
+          setPaused(true);
+      }}
+      onKeyDown={(event) => {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        setPaused(true);
+        if (event.key === "ArrowLeft") embla?.scrollPrev(reduced);
+        else embla?.scrollNext(reduced);
+      }}
+    >
+      <div className="carousel-viewport" ref={view}>
+        <div className="carousel-track">
+          {children.map((child, index) => (
+            <div
+              key={slideLabels[index]}
+              className="carousel-slide"
+              role="group"
+              aria-roledescription="diapositiva"
+              aria-label={`${index + 1} de ${slideLabels.length}: ${slideLabels[index]}`}
+              inert={single && selected !== index}
+            >
+              {child}
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="carousel-controls">
+        {single ? (
+          <div className="carousel-dots">
+            {Array.from({ length: snaps }, (_, index) => (
+              <button
+                key={index}
+                type="button"
+                aria-label={`Ver ${slideLabels[index]}`}
+                aria-pressed={index === selected}
+                onClick={() => {
+                  setPaused(true);
+                  embla?.scrollTo(index, reduced);
+                }}
+              >
+                <span />
+              </button>
+            ))}
+          </div>
+        ) : (
+          <span className="caption">
+            {selected + 1} / {snaps}
+          </span>
+        )}
+        <div className="carousel-buttons">
+          {auto && !reduced && motion && (
+            <button
+              type="button"
+              className="icon-action"
+              aria-label={paused ? "Reanudar carrusel" : "Pausar carrusel"}
+              onClick={() => setPaused(!paused)}
+            >
+              {paused ? <Play size={16} /> : <Pause size={16} />}
+            </button>
+          )}
+          <button
+            type="button"
+            className="icon-action"
+            aria-label="Diapositiva anterior"
+            disabled={!single && selected === 0}
+            onClick={() => {
+              setPaused(true);
+              embla?.scrollPrev(reduced);
+            }}
+          >
+            <ArrowLeft size={19} />
+          </button>
+          <button
+            type="button"
+            className="icon-action"
+            aria-label="Diapositiva siguiente"
+            disabled={!single && selected === snaps - 1}
+            onClick={() => {
+              setPaused(true);
+              embla?.scrollNext(reduced);
+            }}
+          >
+            <ArrowRight size={19} />
+          </button>
+        </div>
+      </div>
+      {single && (
+        <div className="carousel-progress" aria-hidden="true">
+          {autoplay && <i key={selected} />}
+        </div>
+      )}
+    </section>
+  );
+}
+
+export function FeatureSlide({
+  product,
+  eager,
+}: {
+  product: Product;
+  eager?: boolean;
+}) {
+  return (
+    <article className="feature-slide">
+      <div className="feature-art">
+        <Artwork product={product} wide eager={eager} />
+      </div>
+      <div className="feature-copy">
+        <p className="eyebrow">{product.genres.join(" / ")}</p>
+        <h3>{product.title}</h3>
+        <p>{product.summary}</p>
+        <Prices product={product} />
+        <div className="field-row">
+          <Buy product={product} />
+          <Link
+            className="button secondary"
+            href={`/producto/${product.slug}/`}
+          >
+            Ver detalles
+          </Link>
+        </div>
+      </div>
+    </article>
+  );
+}
