@@ -385,8 +385,13 @@ legend {
   letter-spacing: -0.018em;
   margin: 18px 0 23px;
 }
-.hero h1 span {
-  color: #cf9aff;
+.hero-title-line {
+  --title-color: var(--text);
+  display: block;
+  color: var(--title-color);
+}
+.hero-title-accent {
+  --title-color: #cf9aff;
 }
 .hero-description {
   color: #ded8e8;
@@ -1939,6 +1944,23 @@ legend {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  @supports (background-clip: text) {
+    main[data-motion="true"] .hero-title-line {
+      color: transparent;
+      background-image: linear-gradient(
+        105deg,
+        var(--title-color) 40%,
+        #f0d4ff 47%,
+        #fff7dc 50%,
+        #f0d4ff 53%,
+        var(--title-color) 60%
+      );
+      background-size: 260% 100%;
+      background-clip: text;
+      animation: heroTitleShine 5s ease-in-out infinite;
+    }
+  }
+
   main[data-motion="true"]
     .payment-step
     form
@@ -1965,12 +1987,22 @@ legend {
       animation-range: entry 0% entry 38%;
     }
 
-    main[data-motion="true"]
-      :is(.home-stack .section-heading h2, .hero h1 span) {
+    main[data-motion="true"] .home-stack .section-heading h2 {
       animation: nexusTint 1ms ease-out both;
       animation-timeline: view();
       animation-range: entry 9% entry 85%;
     }
+  }
+}
+
+@keyframes heroTitleShine {
+  0%,
+  12% {
+    background-position: 100% 0;
+  }
+  54%,
+  100% {
+    background-position: 0% 0;
   }
 }
 

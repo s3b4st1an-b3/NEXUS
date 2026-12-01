@@ -123,9 +123,10 @@ export function Hero({ hasVideo }: { hasVideo: boolean }) {
             El futuro del entretenimiento digital
           </p>
           <h1>
-            DESBLOQUEA
-            <br />
-            <span>OTRO NIVEL.</span>
+            <span className="hero-title-line">DESBLOQUEA</span>{" "}
+            <span className="hero-title-line hero-title-accent">
+              OTRO NIVEL.
+            </span>
           </h1>
           <p className="hero-description">
             Descubre mundos increíbles, historias inolvidables y experiencias
