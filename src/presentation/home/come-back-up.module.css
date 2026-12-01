@@ -1,8 +1,22 @@
 .scene {
+  position: fixed;
+  z-index: 19;
+  inset-inline: 0;
+  bottom: max(12px, env(safe-area-inset-bottom));
   display: grid;
   place-items: center;
-  padding: clamp(36px, 6vw, 83px) 20px;
-  background: #000;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.scene[data-visible="true"],
+.scene:has(.button:focus-visible) {
+  opacity: 1;
+}
+
+.scene[data-visible="true"] .button,
+.button:focus-visible {
+  pointer-events: auto;
 }
 
 .button {
@@ -17,7 +31,6 @@
   outline-offset: 7px;
 }
 
-.artwork,
 .float {
   display: block;
 }
@@ -46,8 +59,14 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .scene[data-motion="true"][data-visible="true"] .float {
-    animation: float 2.5s ease-in-out infinite;
+  .scene[data-motion="true"] {
+    transform: translateY(20px);
+    transition: opacity 200ms ease, transform 280ms ease-out;
+  }
+
+  .scene[data-motion="true"][data-visible="true"],
+  .scene[data-motion="true"]:has(.button:focus-visible) {
+    transform: translateY(0);
   }
 
   .scene[data-motion="true"] img {
@@ -69,13 +88,6 @@
 
   .scene[data-motion="true"] .button[data-launching="true"] img {
     animation: launch 240ms ease-out both;
-  }
-}
-
-@keyframes float {
-  50% {
-    transform: translateY(-7px);
-    filter: drop-shadow(0 0 11px #9c24f75e);
   }
 }
 
