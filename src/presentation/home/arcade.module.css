@@ -1,72 +1,77 @@
 .finale {
-  position: relative;
   background: #07040c;
-  border-top: 1px solid var(--border);
 }
 
-.finale[data-scrub="true"] {
+.chapter {
+  position: relative;
+  --arcade-progress: 0;
+  background: #030107;
+}
+
+.chapter[data-scrub="true"] {
   min-height: 195svh;
 }
 
-.stage {
-  display: grid;
-  align-items: center;
-  padding-block: calc(var(--nav) + 20px) 28px;
-  background: radial-gradient(ellipse at 66% 48%, #220e38 0%, #07040c 68%);
+.intro[data-scrub="true"] {
+  min-height: 210svh;
 }
 
-.finale[data-scrub="true"] .stage {
+.stage {
+  position: relative;
+  min-height: 100svh;
+  isolation: isolate;
+  background: #030107;
+}
+
+.chapter[data-scrub="true"] .stage {
   position: sticky;
   top: 0;
-  min-height: 100svh;
 }
 
-.finaleGrid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
-  gap: clamp(20px, 5vw, 100px);
-  align-items: center;
-  max-width: 1120px;
+.stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(0deg, #0008, transparent 24%);
 }
 
-.finaleGrid h2 {
-  color: var(--text);
-  font: 400 clamp(4.4rem, 9vw, 8.4rem) / 0.82 var(--pixel);
-  margin-bottom: 18px;
+.intro[data-scrub="true"] .stage::after {
+  background: linear-gradient(0deg, #0009, transparent 35%), #08060d;
+  opacity: clamp(0, calc((var(--arcade-progress) - 0.81) * 5.27), 1);
 }
 
-.scrollHint {
-  color: #ddd1e8;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-bottom: 7px;
-}
-
-.screen {
-  width: 100%;
-  max-width: min(66svh, 560px);
-  margin-inline: auto;
-  overflow: hidden;
-  aspect-ratio: 1;
-  background: #030107;
-  border: 1px solid #4b3066;
-  border-radius: 6px;
-}
-
-.screen video {
+.sceneVideo {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+}
+
+.introActions {
+  position: absolute;
+  z-index: 2;
+  bottom: clamp(24px, 6svh, 72px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+}
+
+.introActions a {
+  background: #10091cec;
+  border-color: #b472e6;
 }
 
 .progress {
-  position: relative;
-  width: min(100%, 66svh, 560px);
+  z-index: 1;
+  position: absolute;
+  inset: auto 0 0;
   height: 2px;
-  margin: 8px auto 0;
-  background: #4b3066;
+  background: #fff2;
 }
 
 .progress::before {
@@ -74,22 +79,46 @@
   position: absolute;
   inset: 0;
   background: #c375ff;
-  transform: scaleX(var(--arcade-progress, 0));
+  transform: scaleX(var(--arcade-progress));
   transform-origin: left;
 }
 
-.clipCredit {
-  display: block;
-  width: min(100%, 66svh, 560px);
-  padding-block: 8px;
-  margin-inline: auto;
-  color: #c2b5cd;
-  font-size: 0.78rem;
+.endCard {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: clamp(24px, 6vw, 100px);
+  align-items: center;
+  max-width: 1310px;
+  min-height: 70svh;
+  padding-block: clamp(50px, 8vw, 120px);
 }
 
-.clipCredit:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.endCard h2 {
+  color: var(--text);
+  font: 400 clamp(4.2rem, 9vw, 9.2rem) / 0.82 var(--pixel);
+  margin-bottom: 22px;
+}
+
+.endCard img {
+  width: 100%;
+  height: auto;
+  mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+}
+
+.finale:has(.endCard) {
+  background: radial-gradient(ellipse at 72% 88%, #230e38, #07040c 58%);
+}
+
+.chapter[data-scrub="false"] .stage {
+  min-height: min(78svh, 780px);
+}
+
+.chapter[data-scrub="false"] .sceneVideo {
+  object-fit: contain;
+}
+
+.chapter[data-scrub="false"] .introActions {
+  bottom: 54px;
 }
 
 .mascot {
@@ -213,44 +242,14 @@
 }
 
 @media (max-width: 700px) {
-  .stage {
-    padding-block: calc(var(--nav) + 12px) 16px;
-  }
-
-  .finaleGrid {
+  .endCard {
     grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
+    gap: 18px;
+    min-height: auto;
   }
 
-  .finaleGrid h2 {
-    font-size: clamp(2.8rem, 10vw, 4.8rem);
-    margin-bottom: 8px;
-  }
-
-  .screen,
-  .progress,
-  .clipCredit {
-    max-width: min(49svh, 460px);
-  }
-}
-
-@media (max-height: 560px) {
-  .finale[data-scrub="true"] {
-    min-height: 205svh;
-  }
-  .stage {
-    padding-block: calc(var(--nav) + 8px) 10px;
-  }
-  .finaleGrid {
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
-  }
-  .finaleGrid h2 {
-    font-size: clamp(2rem, 7.5vw, 4rem);
-  }
-  .screen,
-  .progress,
-  .clipCredit {
-    max-width: 46svh;
+  .endCard h2 {
+    font-size: clamp(3.25rem, 13vw, 5.8rem);
   }
 }
 
@@ -258,11 +257,11 @@
   .mascot {
     display: none;
   }
-  .finale[data-scrub="true"] {
+  .chapter[data-scrub="true"] {
     min-height: auto;
   }
-  .finale[data-scrub="true"] .stage {
+  .chapter[data-scrub="true"] .stage {
     position: relative;
-    min-height: auto;
+    min-height: 78svh;
   }
 }

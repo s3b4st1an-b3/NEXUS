@@ -164,6 +164,20 @@ export function Payment() {
 
   return (
     <>
+      <div className="payment-merchant">
+        <div className="payment-brand">
+          <span className="brand-mark" aria-hidden="true">
+            N
+          </span>
+          <div>
+            <strong>NEXUS Pay</strong>
+            <span>NEXUS — Beyond Gaming</span>
+          </div>
+        </div>
+        <span className="payment-mode">
+          <LockKeyhole size={15} aria-hidden="true" /> Modo demostración
+        </span>
+      </div>
       <p className="payment-warning">
         <LockKeyhole size={19} aria-hidden="true" /> Esta es una pasarela de
         pago simulada. No ingreses información bancaria real. No se realizará
@@ -181,7 +195,7 @@ export function Payment() {
           </li>
         ))}
       </ol>
-      <div className="commerce-layout">
+      <div className="commerce-layout payment-layout">
         <section className="panel payment-step">
           <h2 ref={heading} tabIndex={-1}>
             {stages[stage]}
@@ -263,11 +277,21 @@ export function Payment() {
                     })}
                   </div>
                 </fieldset>
-                <p className="test-account">
-                  {selectedMethod === "Tarjeta"
-                    ? "Tarjeta de prueba predefinida •••• 4242"
-                    : `${selectedMethod} · Cuenta de prueba predefinida`}
-                </p>
+                <div className="payment-instrument">
+                  <CreditCard size={22} aria-hidden="true" />
+                  <div>
+                    <strong>
+                      {selectedMethod === "Tarjeta"
+                        ? "•••• 4242"
+                        : selectedMethod}
+                    </strong>
+                    <span>
+                      {selectedMethod === "Tarjeta"
+                        ? "Tarjeta de prueba predefinida"
+                        : "Cuenta de prueba predefinida"}
+                    </span>
+                  </div>
+                </div>
                 <label>
                   Resultado de prueba
                   <select {...form.register("status")}>
@@ -312,8 +336,9 @@ export function Payment() {
             )}
           </form>
         </section>
-        <aside className="panel">
+        <aside className="panel payment-summary">
           <h2>Resumen del pedido</h2>
+          {stage !== 2 && <CartItems compact readOnly />}
           <Totals />
         </aside>
       </div>

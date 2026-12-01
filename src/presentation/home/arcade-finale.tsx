@@ -1,11 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import { ArrowDown, ArrowUp } from "lucide-react";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useCommerce } from "@/presentation/store";
 import styles from "./arcade.module.css";
 
-const clip = "/videos/nexus-encore.mp4";
 const motionQuery = "(prefers-reduced-motion: reduce)";
 
 function subscribeToMotion(update: () => void) {
@@ -14,8 +14,16 @@ function subscribeToMotion(update: () => void) {
   return () => media.removeEventListener("change", update);
 }
 
-export function ArcadeFinale() {
-  const chapter = useRef<HTMLElement>(null);
+export function ScrollScene({ variant }: { variant: "intro" | "finale" }) {
+  const intro = variant === "intro";
+  const clip = intro
+    ? "/videos/nexus-controller.mp4"
+    : "/videos/nexus-encore.mp4";
+  const poster = intro
+    ? "/images/branding/nexus-controller.webp"
+    : "/images/branding/nexus-encore.webp";
+  const titleId = `arcade-${variant}-title`;
+  const chapter = useRef<HTMLDivElement>(null);
   const player = useRef<HTMLVideoElement>(null);
   const profileMotion = useCommerce((state) => state.snapshot.profile.motion);
   const reducedMotion = useSyncExternalStore(
@@ -59,117 +67,108 @@ export function ArcadeFinale() {
       request.abort();
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
-  }, []);
+  }, [clip]);
 
   useEffect(() => {
     const section = chapter.current;
     const video = player.current;
     if (!scrub || !section || !video || !source) return;
-    let cleanup: (() => void) | undefined;
-    let disposed = false;
-    void Promise.all([import("gsap"), import("gsap/ScrollTrigger")])
-      .then(([{ gsap }, { ScrollTrigger }]) => {
-        if (disposed) return;
-        gsap.registerPlugin(ScrollTrigger);
-        video.pause();
-        let frame = 0;
-        let progress = 0;
-        const seek = () => {
-          frame = 0;
-          if (video.seeking || !Number.isFinite(video.duration)) return;
-          const end = Math.max(0, video.duration - 0.04);
-          const time = progress * end;
-          if (Math.abs(video.currentTime - time) >= 0.018)
-            video.currentTime = time;
-        };
-        const requestSeek = () => {
-          if (!frame) frame = requestAnimationFrame(seek);
-        };
-        const trigger = ScrollTrigger.create({
-          trigger: section,
-          start: "top top",
-          end: "bottom bottom",
-          onUpdate: (self) => {
-            progress = self.progress;
-            section.style.setProperty("--arcade-progress", String(progress));
-            requestSeek();
-          },
-        });
-        progress = trigger.progress;
+    video.pause();
+    let frame = 0;
+    let lastProgress = -1;
+    const seek = () => {
+      frame = 0;
+      const { top, height } = section.getBoundingClientRect();
+      const progress = Math.max(
+        0,
+        Math.min(1, -top / Math.max(1, height - window.innerHeight)),
+      );
+      if (progress !== lastProgress) {
         section.style.setProperty("--arcade-progress", String(progress));
-        video.addEventListener("loadedmetadata", requestSeek);
-        video.addEventListener("seeked", requestSeek);
-        requestSeek();
-        cleanup = () => {
-          trigger.kill();
-          cancelAnimationFrame(frame);
-          video.removeEventListener("loadedmetadata", requestSeek);
-          video.removeEventListener("seeked", requestSeek);
-          section.style.removeProperty("--arcade-progress");
-        };
-      })
-      .catch(() => {
-        if (!disposed) setFailed(true);
-      });
+        lastProgress = progress;
+      }
+      if (video.seeking || !Number.isFinite(video.duration)) return;
+      const time = progress * Math.max(0, video.duration - 0.04);
+      if (Math.abs(video.currentTime - time) >= 0.018) video.currentTime = time;
+    };
+    const requestSeek = () => {
+      if (!frame) frame = requestAnimationFrame(seek);
+    };
+    window.addEventListener("scroll", requestSeek, { passive: true });
+    window.addEventListener("resize", requestSeek);
+    video.addEventListener("loadedmetadata", requestSeek);
+    video.addEventListener("seeked", requestSeek);
+    requestSeek();
     return () => {
-      disposed = true;
-      cleanup?.();
+      window.removeEventListener("scroll", requestSeek);
+      window.removeEventListener("resize", requestSeek);
+      video.removeEventListener("loadedmetadata", requestSeek);
+      video.removeEventListener("seeked", requestSeek);
+      cancelAnimationFrame(frame);
+      section.style.removeProperty("--arcade-progress");
     };
   }, [scrub, source]);
 
   return (
-    <section
-      ref={chapter}
-      className={styles.finale}
-      data-scrub={scrub}
-      aria-labelledby="arcade-finale-title"
-    >
-      <div className={styles.stage}>
-        <div className={`wrap ${styles.finaleGrid}`}>
+    <section className={styles.finale} aria-labelledby={titleId}>
+      <div
+        ref={chapter}
+        className={`${styles.chapter} ${intro ? styles.intro : ""}`}
+        data-scrub={scrub}
+      >
+        <div className={styles.stage}>
+          <video
+            ref={player}
+            className={styles.sceneVideo}
+            src={source}
+            poster={poster}
+            controls={!scrub && !failed}
+            aria-label={
+              intro
+                ? "Mando de videojuegos iluminado en violeta"
+                : "Recorrido animado por una sala de máquinas arcade"
+            }
+            tabIndex={scrub ? -1 : undefined}
+            onError={() => setFailed(true)}
+            preload="auto"
+            muted
+            playsInline
+          />
+          {intro && (
+            <div className={`wrap ${styles.introActions}`}>
+              <p id={titleId} className="sr-only">
+                Entrada a NEXUS
+              </p>
+              <a href="#inicio" className="button secondary">
+                Entrar a NEXUS <ArrowDown size={16} aria-hidden="true" />
+              </a>
+            </div>
+          )}
+          {scrub && <div className={styles.progress} aria-hidden="true" />}
+        </div>
+      </div>
+      {!intro && (
+        <div className={`wrap ${styles.endCard}`}>
           <div>
             <p className="eyebrow signal">Sala arcade</p>
-            <h2 id="arcade-finale-title">
+            <h2 id={titleId}>
               ÚLTIMA
               <br />
               PARTIDA.
             </h2>
-            {scrub && (
-              <p className={styles.scrollHint}>
-                <ArrowDown size={17} aria-hidden="true" />
-                Desplázate para recorrer la escena.
-              </p>
-            )}
             <a href="#main" className="arrow-link">
               Volver al inicio <ArrowUp size={16} aria-hidden="true" />
             </a>
           </div>
-          <div>
-            <div className={styles.screen}>
-              <video
-                ref={player}
-                src={source}
-                poster="/images/branding/nexus-encore.webp"
-                controls={!scrub && !failed}
-                aria-label="Recorrido animado por una sala de máquinas arcade"
-                tabIndex={scrub ? -1 : undefined}
-                onError={() => setFailed(true)}
-                preload="auto"
-                muted
-                playsInline
-              />
-            </div>
-            {scrub && <div className={styles.progress} aria-hidden="true" />}
-            <a
-              className={styles.clipCredit}
-              href="https://co.pinterest.com/pin/254946028904621061/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Video de referencia · Pinterest
-            </a>
-          </div>
+          <Image
+            src="/images/branding/nexus-game-over.webp"
+            alt="La pantalla de una máquina arcade dice Game Over"
+            width={720}
+            height={720}
+            sizes="(max-width: 700px) 90vw, 640px"
+          />
         </div>
-      </div>
+      )}
     </section>
   );
 }

@@ -9,7 +9,7 @@ import { Buy, Prices } from "@/presentation/commerce/components";
 import { Artwork } from "@/presentation/products/artwork";
 import { useCommerce } from "@/presentation/store";
 
-const interval = 6500;
+const interval = 3800;
 
 export function Carousel({
   title,
@@ -26,13 +26,13 @@ export function Carousel({
 }) {
   const [view, embla] = useEmblaCarousel({
     align: "start",
-    loop: single,
+    loop: auto,
     containScroll: single ? false : "trimSnaps",
   });
   const [selected, select] = useState(0);
   const [snaps, setSnaps] = useState(slideLabels.length);
   const [paused, setPaused] = useState(false);
-  const [hover, setHover] = useState(false);
+  const [dragging, setDragging] = useState(false);
   const [focused, setFocused] = useState(false);
   const [visible, setVisible] = useState(false);
   const [reduced, setReduced] = useState(true);
@@ -42,7 +42,7 @@ export function Carousel({
     auto &&
     visible &&
     !paused &&
-    !hover &&
+    !dragging &&
     !focused &&
     !reduced &&
     motion &&
@@ -52,7 +52,7 @@ export function Carousel({
     const current = container.current;
     const observer = new IntersectionObserver(
       ([entry]) => setVisible(entry.isIntersecting),
-      { threshold: 0.45 },
+      { threshold: 0.15 },
     );
     if (current) observer.observe(current);
     const preference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -71,9 +71,19 @@ export function Carousel({
       setSnaps(embla.scrollSnapList().length);
     };
     update();
-    embla.on("select", update).on("reInit", update);
+    const startDrag = () => setDragging(true);
+    const endDrag = () => setDragging(false);
+    embla
+      .on("select", update)
+      .on("reInit", update)
+      .on("pointerDown", startDrag)
+      .on("pointerUp", endDrag);
     return () => {
-      embla.off("select", update).off("reInit", update);
+      embla
+        .off("select", update)
+        .off("reInit", update)
+        .off("pointerDown", startDrag)
+        .off("pointerUp", endDrag);
     };
   }, [embla]);
   useEffect(() => {
@@ -91,21 +101,18 @@ export function Carousel({
       className={`carousel ${single ? "carousel-feature" : ""}`}
       aria-roledescription="carrusel"
       aria-label={title}
-      onMouseEnter={() => setHover(true)}
-      onMouseLeave={() => setHover(false)}
-      onFocusCapture={() => setFocused(true)}
+      onFocusCapture={(event) =>
+        setFocused(
+          !!(event.target as HTMLElement).closest(".carousel-viewport"),
+        )
+      }
       onBlurCapture={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget))
           setFocused(false);
       }}
-      onPointerDown={(event) => {
-        if (!(event.target as HTMLElement).closest(".carousel-controls"))
-          setPaused(true);
-      }}
       onKeyDown={(event) => {
         if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
         event.preventDefault();
-        setPaused(true);
         if (event.key === "ArrowLeft") embla?.scrollPrev(reduced);
         else embla?.scrollNext(reduced);
       }}
@@ -136,7 +143,6 @@ export function Carousel({
                 aria-label={`Ver ${slideLabels[index]}`}
                 aria-pressed={index === selected}
                 onClick={() => {
-                  setPaused(true);
                   embla?.scrollTo(index, reduced);
                 }}
               >
@@ -164,9 +170,8 @@ export function Carousel({
             type="button"
             className="icon-action"
             aria-label="Diapositiva anterior"
-            disabled={!single && selected === 0}
+            disabled={!auto && !single && selected === 0}
             onClick={() => {
-              setPaused(true);
               embla?.scrollPrev(reduced);
             }}
           >
@@ -176,9 +181,8 @@ export function Carousel({
             type="button"
             className="icon-action"
             aria-label="Diapositiva siguiente"
-            disabled={!single && selected === snaps - 1}
+            disabled={!auto && !single && selected === snaps - 1}
             onClick={() => {
-              setPaused(true);
               embla?.scrollNext(reduced);
             }}
           >

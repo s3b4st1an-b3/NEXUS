@@ -21,6 +21,7 @@ import { discount, type Product } from "@/domain/catalog";
 import { catalog } from "@/infrastructure/data/catalog-repository";
 import { Carousel, FeatureSlide } from "@/presentation/home/carousel";
 import { Hero } from "@/presentation/home/hero";
+import { ScrollScene } from "@/presentation/home/arcade-finale";
 import { Newsletter } from "@/presentation/home/newsletter";
 import { Artwork } from "@/presentation/products/artwork";
 import { ProductCard } from "@/presentation/products/product-card";
@@ -32,7 +33,13 @@ const highlights = [
   "cyberpunk-2077",
   "red-dead-redemption-2",
   "elden-ring",
+  "black-myth-wukong",
+  "ghost-of-tsushima-directors-cut",
+  "forza-horizon-5",
+  "alan-wake-2",
+  "baldurs-gate-3",
 ].flatMap((slug) => catalog.find(slug) ?? []);
+const popular = games.slice(3, 23);
 const offers = [
   games.find((product) => product.slug === "red-dead-redemption-2"),
   ...games.filter(
@@ -83,10 +90,13 @@ export default function Home() {
   );
   const promotion =
     catalog.find("ghost-of-tsushima-directors-cut") ?? games[10];
-  const cinema = movies.filter((product) => product.featured && product.cover);
+  const cinema = movies.filter((product) => product.cover);
   return (
     <>
-      <Hero hasVideo={hasVideo} />
+      <ScrollScene variant="intro" />
+      <div id="inicio">
+        <Hero hasVideo={hasVideo} />
+      </div>
       <div className="benefit-strip">
         <div className="wrap">
           <span>
@@ -131,10 +141,10 @@ export default function Home() {
           />
           <Carousel
             title="Videojuegos populares, selección editorial"
-            slideLabels={games.slice(3, 11).map((product) => product.title)}
+            slideLabels={popular.map((product) => product.title)}
             auto
           >
-            {games.slice(3, 11).map((product) => (
+            {popular.map((product) => (
               <ProductCard key={product.slug} product={product} />
             ))}
           </Carousel>
@@ -202,6 +212,7 @@ export default function Home() {
           <Carousel
             title="Películas destacadas"
             slideLabels={cinema.map((product) => product.title)}
+            auto
           >
             {cinema.map((product) => (
               <ProductCard key={product.slug} product={product} />
@@ -276,16 +287,6 @@ export default function Home() {
               sizes="(max-width: 570px) 88vw, 400px"
               alt="Póster de una máquina arcade iluminada en violeta con la frase «Life is a game and love is the name»"
             />
-            <figcaption>
-              <a
-                href="https://co.pinterest.com/pin/254946028904621135/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Arte arcade de abirgfx{" "}
-                <ArrowUpRight size={14} aria-hidden="true" />
-              </a>
-            </figcaption>
           </figure>
         </section>
         <section className="platform">

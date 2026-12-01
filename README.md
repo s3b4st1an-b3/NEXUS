@@ -65,7 +65,7 @@ El perfil local almacena el alias elegido, avatar y preferencias. La newsletter 
 
 `inspiracion.png` se incorporó como imagen de referencia y poster optimizado. El personaje de esa imagen se usa en el contexto de la demostración. Antes de un lanzamiento comercial, se debe contar con los derechos para el personaje, el arte de productos y el video.
 
-El archivo local `video header.htm` corresponde a una página de Pinterest guardada con URLs `blob:` temporales. Los archivos del proyecto no incluían el video de NEXUS. La exportación usa el poster hasta que el archivo real esté en `public/videos/nexus.mp4` y se ejecute un nuevo build. El componente independiente del hero emplea GSAP y ScrollTrigger con desplazamiento reversible y limita actualizaciones a fotogramas del navegador. En móviles y con movimiento reducido se muestra la imagen estática. Para una edición orientada a scrubbing, usa un MP4 H.264 con faststart y fotogramas clave frecuentes.
+El bloque de bienvenida usa el póster de NEXUS y admite un clip de marca opcional en `public/videos/nexus.mp4`. Si se añade el clip, un nuevo build habilita el desplazamiento reversible con GSAP y ScrollTrigger en escritorios que permiten animaciones. Para una edición orientada a scrubbing, usa un MP4 H.264 con faststart y fotogramas clave frecuentes.
 
 Cada entrada de `src/infrastructure/data/catalog.json` registra la ficha oficial y la procedencia de portadas, banners y capturas disponibles. El arte principal de videojuegos procede de Steam, Xbox, Remedy y Minecraft. Las fichas de películas se obtuvieron de Apple TV y las portadas de Apple Lookup, 20th Century Studios y Sony Pictures. Cuando el distribuidor solo ofrece arte apaisado, NEXUS lo presenta recortado en la tarjeta. La compatibilidad de los juegos de Steam describe la edición de PC de la ficha. Precios, descuentos y orden editorial son demostrativos.
 
@@ -73,9 +73,9 @@ El catálogo queda incluido en el build. Para regenerarlo, ejecuta `python -m pi
 
 ## Referencias de diseño
 
-La sección «Sobre NEXUS» incorpora [el póster arcade de abirgfx](https://co.pinterest.com/pin/254946028904621135/). El cierre «Última partida» de la portada usa [este video de una sala arcade](https://co.pinterest.com/pin/254946028904621061/). GSAP controla el tiempo del video mediante scroll y permite recorrerlo en ambas direcciones. Si se pide movimiento reducido o se desactivan las animaciones desde Cuenta, el cierre ofrece controles de video convencionales. La misma preferencia oculta la mascota pixelada que recorre los bordes.
+La portada abre con el video del mando a pantalla completa. Al final de la página, la sala arcade ocupa toda la pantalla y desemboca en un panel con «Game Over». El desplazamiento controla ambos videos en ambas direcciones. Si se pide movimiento reducido o se desactivan las animaciones desde Cuenta, ambos ofrecen controles de video convencionales. La misma preferencia oculta la mascota pixelada que recorre los bordes. La sección «Sobre NEXUS» conserva el póster arcade de abirgfx.
 
-Los archivos originales descargados se guardan en `referencias/` como material de consulta. La demo enlaza las fuentes de los dos recursos integrados.
+Los originales se guardan en `referencias/`. El sitio sirve los tres recursos directamente desde `public/`.
 
 | Referencia                                                   | Principio aplicado                                   |
 | ------------------------------------------------------------ | ---------------------------------------------------- |

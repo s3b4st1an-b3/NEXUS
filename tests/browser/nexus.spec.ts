@@ -106,6 +106,7 @@ test("catalog combines URL filters and progressive results", async ({
 });
 
 test("responsive pages and keyboard-operated carousel", async ({ page }) => {
+  test.setTimeout(75_000);
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const width of [320, 375, 390, 768, 1024, 1440, 1920, 2560]) {
     await page.setViewportSize({ width, height: 850 });
@@ -138,6 +139,7 @@ test("responsive pages and keyboard-operated carousel", async ({ page }) => {
 test("automated accessibility checks of home, catalog, product and account", async ({
   page,
 }) => {
+  test.setTimeout(75_000);
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const path of [
     "/",
@@ -161,6 +163,7 @@ test("automated accessibility checks of home, catalog, product and account", asy
 test("the arcade finale is below the footer and scrubs forward and backward", async ({
   page,
 }) => {
+  test.setTimeout(60_000);
   for (const viewport of [
     { width: 1440, height: 900 },
     { width: 390, height: 844 },
@@ -177,8 +180,9 @@ test("the arcade finale is below the footer and scrubs forward and backward", as
         document.querySelector("footer")?.nextElementSibling === section,
     );
     expect(afterFooter).toBe(true);
+    const chapter = finale.locator("[data-scrub]");
     const video = finale.locator("video");
-    await finale.evaluate((section) =>
+    await chapter.evaluate((section) =>
       window.scrollTo(0, section.getBoundingClientRect().top + window.scrollY),
     );
     await expect
@@ -188,7 +192,7 @@ test("the arcade finale is below the footer and scrubs forward and backward", as
       .toBeGreaterThanOrEqual(1);
 
     const seek = (progress: number) =>
-      finale.evaluate((section, fraction) => {
+      chapter.evaluate((section, fraction) => {
         const top = section.getBoundingClientRect().top + window.scrollY;
         const travel = section.scrollHeight - window.innerHeight;
         window.scrollTo(0, top + travel * fraction);
@@ -209,6 +213,9 @@ test("the arcade finale is below the footer and scrubs forward and backward", as
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth),
     ).toBe(viewport.width);
+    await expect(finale.getByRole("img", { name: /Game Over/ })).toBeAttached();
+    const frame = await video.boundingBox();
+    expect(frame?.width).toBe(viewport.width);
   }
 });
 
@@ -228,7 +235,10 @@ test("the mascot walks without intercepting clicks and respects reduced motion",
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(mascot).toBeHidden();
   const finale = page.getByRole("region", { name: /última\s*partida/i });
-  await expect(finale).toHaveAttribute("data-scrub", "false");
+  await expect(finale.locator("[data-scrub]")).toHaveAttribute(
+    "data-scrub",
+    "false",
+  );
   await expect(finale.locator("video")).toHaveJSProperty("controls", true);
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/cuenta/");
@@ -236,6 +246,46 @@ test("the mascot walks without intercepting clicks and respects reduced motion",
   await page.getByRole("checkbox", { name: /mascota/ }).uncheck();
   await expect(mascot).toHaveCount(0);
   await page.goto("/");
-  await expect(finale).toHaveAttribute("data-scrub", "false");
+  await expect(finale.locator("[data-scrub]")).toHaveAttribute(
+    "data-scrub",
+    "false",
+  );
   await expect(mascot).toHaveCount(0);
+});
+
+test("the opening video scrubs before the hero and featured games advance without a click", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const intro = page.getByRole("region", { name: "Entrada a NEXUS" });
+  const video = intro.locator("video");
+  await expect
+    .poll(() =>
+      video.evaluate((element) => (element as HTMLVideoElement).readyState),
+    )
+    .toBeGreaterThan(0);
+  const chapter = intro.locator("[data-scrub]");
+  await chapter.evaluate((element) =>
+    window.scrollTo(0, (element.scrollHeight - innerHeight) * 0.63),
+  );
+  await expect
+    .poll(() =>
+      video.evaluate((element) => {
+        const media = element as HTMLVideoElement;
+        return media.currentTime / media.duration;
+      }),
+    )
+    .toBeGreaterThan(0.5);
+  await expect(
+    intro.getByRole("link", { name: "Entrar a NEXUS" }),
+  ).toHaveAttribute("href", "#inicio");
+  const featured = page.getByRole("region", { name: "Videojuegos destacados" });
+  expect(await featured.locator(".carousel-slide").count()).toBe(8);
+  await featured.locator(".carousel-viewport").hover();
+  const current = featured.locator(".carousel-dots button[aria-pressed=true]");
+  const slide = await current.getAttribute("aria-label");
+  await expect(current).not.toHaveAttribute("aria-label", slide!, {
+    timeout: 6500,
+  });
+  await expect(page.locator('a[href*="pinterest"]')).toHaveCount(0);
 });

@@ -23,7 +23,7 @@ import {
 } from "@/infrastructure/persistence/local-commerce";
 import { useCommerce } from "./store";
 import { CartItems, Totals } from "./commerce/components";
-import { ArcadeFinale } from "./home/arcade-finale";
+import { ScrollScene } from "./home/arcade-finale";
 import { PixelMascot } from "./home/pixel-mascot";
 
 const navigation = [
@@ -207,7 +207,11 @@ export function Shell({
           </div>
         </div>
       </header>
-      <main id="main" data-video={hasVideo ? "available" : undefined}>
+      <main
+        id="main"
+        data-video={hasVideo ? "available" : undefined}
+        data-motion={snapshot.profile.motion}
+      >
         {children}
       </main>
       <footer className="site-footer">
@@ -240,7 +244,7 @@ export function Shell({
           <span>Tienda de demostración · Precios simulados en COP</span>
         </div>
       </footer>
-      {path === "/" && <ArcadeFinale />}
+      {path === "/" && <ScrollScene variant="finale" />}
       <PixelMascot />
       {notice && (
         <div className="toast" role="status">

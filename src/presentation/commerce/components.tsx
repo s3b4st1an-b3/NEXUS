@@ -101,7 +101,13 @@ export function Prices({ product }: { product: Product }) {
   );
 }
 
-export function CartItems({ compact = false }: { compact?: boolean }) {
+export function CartItems({
+  compact = false,
+  readOnly = false,
+}: {
+  compact?: boolean;
+  readOnly?: boolean;
+}) {
   const slugs = useCommerce((state) => state.snapshot.cart);
   const remove = useCommerce((state) => state.remove);
   const products = slugs.flatMap((slug) => catalog.find(slug) ?? []);
@@ -122,14 +128,16 @@ export function CartItems({ compact = false }: { compact?: boolean }) {
             <Link href={`/producto/${product.slug}/`}>{product.title}</Link>
             <Prices product={product} />
           </div>
-          <button
-            type="button"
-            className="icon-action"
-            aria-label={`Quitar ${product.title}`}
-            onClick={() => remove(product.slug)}
-          >
-            <Trash2 size={17} aria-hidden="true" />
-          </button>
+          {!readOnly && (
+            <button
+              type="button"
+              className="icon-action"
+              aria-label={`Quitar ${product.title}`}
+              onClick={() => remove(product.slug)}
+            >
+              <Trash2 size={17} aria-hidden="true" />
+            </button>
+          )}
         </li>
       ))}
     </ul>

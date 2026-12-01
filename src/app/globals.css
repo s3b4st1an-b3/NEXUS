@@ -528,6 +528,10 @@ legend {
 }
 .carousel-dots {
   gap: 2px;
+  flex-wrap: wrap;
+}
+.carousel-buttons {
+  flex-shrink: 0;
 }
 .carousel-dots button {
   min-width: 44px;
@@ -554,7 +558,7 @@ legend {
   height: 100%;
   background: var(--electric);
   transform-origin: left;
-  animation: progress 6.5s linear forwards;
+  animation: progress 3.8s linear forwards;
 }
 @keyframes progress {
   from {
@@ -717,21 +721,6 @@ legend {
   width: min(100%, 320px);
   height: auto;
   border: 1px solid #412652;
-}
-.identity-art figcaption {
-  width: min(100%, 320px);
-  color: #c2b5cd;
-  font-size: 0.78rem;
-}
-.identity-art figcaption a {
-  display: inline-flex;
-  gap: 6px;
-  align-items: center;
-  min-height: 30px;
-}
-.identity-art figcaption a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 .platform {
   display: grid;
@@ -1329,10 +1318,6 @@ legend {
 .payment-step form > label + .field-row {
   margin-block: 5px;
 }
-.test-account {
-  color: var(--lavender);
-  margin: 10px 0;
-}
 .payment-result {
   max-width: 800px;
 }
@@ -1763,5 +1748,261 @@ legend {
   .product-card:hover,
   .product-card:hover .card-art img {
     transform: none;
+  }
+}
+
+/* Shared interactive focus and hover states */
+:where(
+  .panel,
+  .payment-options label,
+  .payment-instrument,
+  .payment-merchant,
+  .cart-list li,
+  .editorial-tile,
+  .wide-promo,
+  .faq details,
+  .platform article,
+  .newsletter,
+  .filter-panel,
+  .identity
+) {
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :where(
+    .panel,
+    .payment-options label,
+    .payment-instrument,
+    .payment-merchant,
+    .cart-list li,
+    .editorial-tile,
+    .wide-promo,
+    .faq details,
+    .platform article,
+    .newsletter,
+    .filter-panel,
+    .identity
+  ):hover {
+    border-color: #8351aa;
+  }
+
+  :where(
+    input:not([type="radio"], [type="checkbox"]),
+    select,
+    .button.secondary,
+    .carousel-controls .icon-action
+  ):hover {
+    border-color: #ba7feb;
+  }
+
+  .payment-options label:hover,
+  .payment-instrument:hover {
+    border-color: #ba7feb;
+    background-color: #211431;
+  }
+
+  .nav-links a,
+  .footer-grid a,
+  .breadcrumbs a,
+  .section-heading h2,
+  .card-copy h3,
+  .site-header .brand {
+    transition:
+      color 180ms ease,
+      text-shadow 180ms ease;
+  }
+
+  .nav-links a:hover,
+  .footer-grid a:hover,
+  .breadcrumbs a:hover,
+  .card-copy a:hover,
+  .site-header .brand:hover,
+  .section-heading h2:hover {
+    color: var(--lavender);
+    text-shadow: 0 0 12px #a855f74f;
+  }
+}
+
+.payment-merchant {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: clamp(14px, 3vw, 27px);
+  margin-bottom: 12px;
+  border: 1px solid #50376c;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #1b102a, #100d19 60%);
+}
+
+.payment-brand,
+.payment-mode,
+.payment-instrument {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.payment-brand strong,
+.payment-instrument strong {
+  display: block;
+  font-weight: 730;
+  font-size: 1.08rem;
+}
+
+.payment-brand div > span,
+.payment-instrument div > span {
+  display: block;
+  color: #b9abc7;
+  font-size: 0.78rem;
+}
+
+.payment-mode {
+  border: 1px solid #654882;
+  border-radius: 20px;
+  padding: 5px 10px;
+  color: #e8c9ff;
+  font-size: 0.77rem;
+}
+
+.payment-layout {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+}
+
+.payment-layout .panel,
+.payment-result {
+  border-radius: 10px;
+}
+
+.payment-layout .panel > h2 {
+  font: 690 clamp(1.18rem, 2vw, 1.55rem)/1.25 var(--body);
+}
+
+.payment-options label {
+  min-height: 62px;
+  cursor: pointer;
+  border-color: #4b3859;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.payment-options label:has(:focus-visible) {
+  outline: 2px solid var(--lavender);
+  outline-offset: 2px;
+}
+
+.payment-instrument {
+  margin-block: 15px;
+  padding: 12px 16px;
+  border: 1px solid #4c365d;
+  border-radius: 8px;
+  background: #160e21;
+}
+
+.payment-instrument svg {
+  color: var(--lavender);
+}
+.payment-summary .totals {
+  margin: 14px 0 0;
+}
+.payment-summary .total {
+  font-size: 1.04rem;
+  padding-top: 12px;
+}
+
+@media (min-width: 769px) {
+  .payment-summary {
+    position: sticky;
+    top: calc(var(--nav) + 18px);
+  }
+}
+
+@media (max-width: 768px) {
+  .payment-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 570px) {
+  .carousel-feature .carousel-controls {
+    flex-wrap: wrap;
+  }
+  .carousel-dots {
+    flex: 1 0 100%;
+    justify-content: center;
+  }
+  .carousel-dots button {
+    min-width: 32px;
+  }
+  .carousel-feature .carousel-buttons {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .payment-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main[data-motion="true"]
+    .payment-step
+    form
+    > :where(div, fieldset, label, p) {
+    animation: nexusEnter 280ms ease-out both;
+  }
+
+  @supports (animation-timeline: view()) {
+    main[data-motion="true"]
+      .home-stack
+      > section
+      > :where(
+        .section-heading,
+        .editorial-grid,
+        .genres,
+        .collection-grid,
+        .product-grid
+      ),
+    main[data-motion="true"]
+      .home-stack
+      > :where(.wide-promo, .identity, .platform, .newsletter) {
+      animation: nexusEnter 1ms ease-out both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 38%;
+    }
+
+    main[data-motion="true"]
+      :is(.home-stack .section-heading h2, .hero h1 span) {
+      animation: nexusTint 1ms ease-out both;
+      animation-timeline: view();
+      animation-range: entry 9% entry 85%;
+    }
+  }
+}
+
+@keyframes nexusEnter {
+  from {
+    opacity: 0.35;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nexusTint {
+  45% {
+    color: #e6bbff;
+    text-shadow: 0 0 15px #af48f07a;
+  }
+  100% {
+    text-shadow: 0 0 0 transparent;
   }
 }
