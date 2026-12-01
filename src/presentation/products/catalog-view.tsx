@@ -7,6 +7,7 @@ import { filterProducts } from "@/application/storefront";
 import { discount } from "@/domain/catalog";
 import { catalog } from "@/infrastructure/data/catalog-repository";
 import { ProductCard } from "./product-card";
+import { CatalogGrid } from "./catalog-grid";
 
 export function CatalogView({ section }: { section: string }) {
   const path = usePathname();
@@ -152,11 +153,11 @@ export function CatalogView({ section }: { section: string }) {
         de demostración en COP
       </p>
       {results.length ? (
-        <div className="product-grid">
+        <CatalogGrid arcade={section === "videojuegos"}>
           {results.slice(0, limit).map((product) => (
             <ProductCard key={product.slug} product={product} />
           ))}
-        </div>
+        </CatalogGrid>
       ) : (
         <div className="empty-state">
           <h2>Sin coincidencias.</h2>

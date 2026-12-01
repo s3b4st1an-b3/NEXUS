@@ -11,6 +11,7 @@ import {
 import { Payment } from "@/presentation/commerce/payment";
 import { CatalogView } from "@/presentation/products/catalog-view";
 import { OffersHeading } from "@/presentation/products/offers-heading";
+import { CinemaHeading } from "@/presentation/products/cinema-heading";
 
 const sections = {
   videojuegos: [
@@ -70,13 +71,30 @@ export default async function SectionPage({ params }: PageProps) {
     checkout: Payment,
   };
   const View = views[section as keyof typeof views];
+  const breadcrumbs = (
+    <nav className="breadcrumbs" aria-label="Ruta de navegación">
+      <Link href="/">Inicio</Link>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{title.slice(0, -1)}</span>
+    </nav>
+  );
+  if (section === "peliculas") {
+    return (
+      <section aria-labelledby="page-title">
+        <CinemaHeading title={title} description={description}>
+          {breadcrumbs}
+        </CinemaHeading>
+        <div className="wrap" style={{ paddingBottom: 80 }}>
+          <Suspense fallback={<p aria-live="polite">Cargando catálogo…</p>}>
+            <CatalogView section={section} />
+          </Suspense>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="wrap inner-page" aria-labelledby="page-title">
-      <nav className="breadcrumbs" aria-label="Ruta de navegación">
-        <Link href="/">Inicio</Link>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">{title.slice(0, -1)}</span>
-      </nav>
+      {breadcrumbs}
       {section === "ofertas" ? (
         <OffersHeading title={title} description={description} />
       ) : (
