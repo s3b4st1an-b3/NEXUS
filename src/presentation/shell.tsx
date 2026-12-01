@@ -100,7 +100,6 @@ export function Shell({
   hasVideo: boolean;
 }) {
   const path = usePathname();
-  const [scrolled, setScrolled] = useState(false);
   const [search, setSearch] = useState(false);
   const [text, setText] = useState("");
   const [menu, setMenu] = useState(false);
@@ -124,13 +123,9 @@ export function Shell({
       )
         hydrate();
     };
-    const scroll = () => setScrolled(window.scrollY > 24);
-    scroll();
     window.addEventListener("storage", storage);
-    window.addEventListener("scroll", scroll, { passive: true });
     return () => {
       window.removeEventListener("storage", storage);
-      window.removeEventListener("scroll", scroll);
     };
   }, [hydrate]);
   useEffect(() => {
@@ -144,9 +139,7 @@ export function Shell({
       <a className="skip-link" href="#main">
         Ir al contenido
       </a>
-      <header
-        className={`site-header ${path === "/" && !scrolled ? "transparent" : ""}`}
-      >
+      <header className="site-header">
         <div className="nav-inner">
           <Brand />
           <nav aria-label="Navegación principal" className="nav-links">

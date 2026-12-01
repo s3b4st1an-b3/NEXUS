@@ -249,6 +249,7 @@ test("capture galleries open an in-page viewer with keyboard zoom", async ({
   context,
 }) => {
   test.setTimeout(65_000);
+  await page.emulateMedia({ reducedMotion: "reduce" });
   for (const path of ["/", "/producto/cyberpunk-2077/"]) {
     await page.goto(path);
     const thumbnail = page.getByRole("button", {

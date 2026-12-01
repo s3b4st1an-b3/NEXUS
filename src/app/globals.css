@@ -270,13 +270,6 @@ legend {
   z-index: 20;
   background: #09070d;
   border-bottom: 1px solid #271a35;
-  transition:
-    background 0.22s,
-    border-color 0.22s;
-}
-.site-header.transparent {
-  background: #0000;
-  border-color: #b7a2d226;
 }
 .nav-inner {
   width: min(calc(100% - 2 * var(--gutter)), 1536px);
@@ -339,10 +332,13 @@ legend {
 .menu-toggle {
   display: none;
 }
+#inicio {
+  padding-top: var(--nav);
+}
 .hero {
   position: relative;
   isolation: isolate;
-  min-height: max(620px, min(820px, 84svh));
+  min-height: calc(clamp(620px, 84svh, 820px) - var(--nav));
   overflow: hidden;
   background: var(--black);
 }
@@ -359,8 +355,8 @@ legend {
 }
 .hero-media img,
 .hero-media video {
-  object-fit: cover;
-  object-position: center;
+  object-fit: contain;
+  object-position: right bottom;
 }
 .hero-media video {
   opacity: 0;
@@ -372,17 +368,17 @@ legend {
   content: "";
   background:
     linear-gradient(90deg, #000 0%, #000c 28%, #0003 52%, transparent 69%),
-    linear-gradient(0deg, #000 0%, transparent 20%, transparent 82%, #0006);
+    linear-gradient(0deg, #0009, transparent 12%);
 }
 .hero-inner {
   min-height: inherit;
   display: grid;
   align-content: center;
-  padding-top: var(--nav);
+  padding-top: 28px;
   padding-bottom: 70px;
 }
 .hero-copy {
-  max-width: 720px;
+  max-width: min(50%, 720px);
 }
 .hero h1 {
   font: 400 clamp(4.65rem, 8.25vw, 9rem)/0.78 var(--pixel);
@@ -1487,10 +1483,6 @@ legend {
   .hero h1 {
     font-size: clamp(4.25rem, 10vw, 7rem);
   }
-  .hero-media img,
-  .hero-media video {
-    object-position: 55% center;
-  }
   .carousel-slide {
     flex-basis: calc((100% - 32px) / 3);
   }
@@ -1505,17 +1497,17 @@ legend {
   }
   .hero {
     min-height: 0;
-    padding-top: var(--nav);
   }
   .hero-media {
     position: relative;
     width: 100%;
     height: auto;
-    aspect-ratio: 2.12/1;
+    aspect-ratio: 16 / 9;
   }
-  .hero-media img {
+  .hero-media img,
+  .hero-media video {
     object-fit: cover;
-    object-position: center;
+    object-position: right bottom;
   }
   .hero-media::after {
     background: linear-gradient(0deg, #000 0%, transparent 35%);
@@ -1527,7 +1519,8 @@ legend {
   }
   .hero-copy {
     position: relative;
-    margin: -8px var(--gutter) 22px;
+    max-width: none;
+    margin: 12px var(--gutter) 22px;
   }
   .hero h1 {
     font-size: clamp(3.6rem, 11.1vw, 6.4rem);
@@ -1607,8 +1600,8 @@ legend {
   .brand {
     font-size: 1.9rem;
   }
-  .hero-copy {
-    margin-top: -4px;
+  .hero-media {
+    aspect-ratio: 1.54;
   }
   .hero h1 {
     font-size: clamp(3.1rem, 13.5vw, 4.8rem);
