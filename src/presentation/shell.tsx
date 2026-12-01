@@ -30,7 +30,6 @@ const navigation = [
   ["Videojuegos", "/videojuegos/"],
   ["Películas", "/peliculas/"],
   ["Ofertas", "/ofertas/"],
-  ["Explorar", "/#explorar"],
 ];
 
 export function Brand() {

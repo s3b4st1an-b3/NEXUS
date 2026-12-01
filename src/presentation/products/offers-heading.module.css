@@ -1,0 +1,119 @@
+.heading {
+  padding-top: 12px;
+}
+
+.scene {
+  --strike: 56.4%;
+  --art-start: clamp(132px, 27%, 390px);
+  position: relative;
+  isolation: isolate;
+  height: clamp(190px, 28vw, 345px);
+}
+
+.art {
+  position: absolute;
+  inset: 0 0 0 var(--art-start);
+  mask-image:
+    linear-gradient(90deg, transparent, black 18%),
+    linear-gradient(0deg, transparent, black 18%, black 83%, transparent);
+  mask-composite: intersect;
+}
+
+.art img {
+  object-fit: cover;
+  object-position: left var(--strike);
+}
+
+.beam {
+  position: absolute;
+  top: var(--strike);
+  left: clamp(76px, 13%, 220px);
+  width: calc(
+    var(--art-start) + (100% - var(--art-start)) * 0.19 -
+      clamp(76px, 13%, 220px)
+  );
+  height: 4px;
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, #fff, #f3b1ff 60%, #f9d5ff00);
+  filter: drop-shadow(0 0 5px #e81fff) drop-shadow(0 0 12px #9f29ff);
+}
+
+.heading .title {
+  position: absolute;
+  top: var(--strike);
+  z-index: 1;
+  margin: 0;
+  transform: translateY(-50%);
+  font-size: clamp(3.45rem, 9vw, 8.4rem);
+}
+
+.fracture {
+  display: grid;
+  filter: drop-shadow(0 0 10px #a32ded90);
+}
+
+.fracture > span {
+  grid-area: 1 / 1;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 43%,
+    80% 53%,
+    66% 48%,
+    52% 59%,
+    40% 50%,
+    26% 56%,
+    16% 47%,
+    0 57%
+  );
+  transform: translate(3px, -3px);
+  color: #fff3ff;
+}
+
+.fracture > span + span {
+  clip-path: polygon(
+    0 57%,
+    16% 47%,
+    26% 56%,
+    40% 50%,
+    52% 59%,
+    66% 48%,
+    80% 53%,
+    100% 43%,
+    100% 100%,
+    0 100%
+  );
+  transform: translate(-3px, 3px);
+  color: #e7c2ff;
+}
+
+.impact {
+  position: absolute;
+  top: 50%;
+  left: 67%;
+  width: 0.06em;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 24% 66% 45% 30%;
+  background: #fff6ff;
+  box-shadow:
+    0 0 0.18em 0.05em #ee49ff,
+    -0.21em -0.2em #d355f9,
+    -0.44em 0.13em #aa2aee,
+    0.27em -0.29em 0 -0.013em #f07fff,
+    0.37em 0.17em #8b35de,
+    -0.13em 0.31em 0 -0.008em #e470ff,
+    0.5em -0.13em 0 -0.015em #a440ed,
+    -0.62em -0.09em 0 -0.021em #ef9bff,
+    0.13em 0.38em 0 -0.015em #9833f5;
+}
+
+@media (max-width: 540px) {
+  .scene {
+    --art-start: 97px;
+  }
+
+  .heading .title {
+    font-size: clamp(2.7rem, 11vw, 3.7rem);
+  }
+}

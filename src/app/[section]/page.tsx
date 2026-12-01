@@ -10,6 +10,7 @@ import {
 } from "@/presentation/commerce/account";
 import { Payment } from "@/presentation/commerce/payment";
 import { CatalogView } from "@/presentation/products/catalog-view";
+import { OffersHeading } from "@/presentation/products/offers-heading";
 
 const sections = {
   videojuegos: [
@@ -76,10 +77,14 @@ export default async function SectionPage({ params }: PageProps) {
         <span aria-hidden="true">/</span>
         <span aria-current="page">{title.slice(0, -1)}</span>
       </nav>
-      <header className="page-heading">
-        <h1 id="page-title">{title}</h1>
-        <p>{description}</p>
-      </header>
+      {section === "ofertas" ? (
+        <OffersHeading title={title} description={description} />
+      ) : (
+        <header className="page-heading">
+          <h1 id="page-title">{title}</h1>
+          <p>{description}</p>
+        </header>
+      )}
       {View ? (
         <View />
       ) : (
