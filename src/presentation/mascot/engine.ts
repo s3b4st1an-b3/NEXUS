@@ -36,13 +36,18 @@ export function startMascot(root: HTMLDivElement, sprite: HTMLSpanElement) {
   let active: { pose: Reaction; remaining: number; priority: number } | null =
     null;
   let hoverTarget: Element | null = null;
+  let pendingContext: Reaction | null = null;
   let previousIndex = -1;
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
   const react = (next: Reaction) => {
     const [remaining, priority] = reactions[next];
-    if (active && (active.priority > priority || active.pose === next)) return;
-    active = { pose: next, remaining, priority };
+    if (active && active.priority > priority) return false;
+    if (active?.pose !== next) active = { pose: next, remaining, priority };
+    return true;
+  };
+  const reactToContext = (next: Reaction) => {
+    pendingContext = react(next) ? null : next;
   };
   const play = () =>
     react(directReactions[Math.floor(Math.random() * directReactions.length)]);
@@ -56,15 +61,17 @@ export function startMascot(root: HTMLDivElement, sprite: HTMLSpanElement) {
       (event.target as Element | null)?.closest("[data-mascot-react]") ?? null;
     if (target === hoverTarget) return;
     hoverTarget = target;
+    pendingContext = null;
     const interaction = target?.getAttribute(
       "data-mascot-react",
     ) as Reaction | null;
     if (interaction && Object.hasOwn(reactions, interaction))
-      react(interaction);
+      reactToContext(interaction);
   };
   const onFocus = (event: FocusEvent) => {
     const target = event.target as Element | null;
-    if (target?.closest('[data-mascot-react="thinking"]')) react("thinking");
+    if (target?.closest('[data-mascot-react="thinking"]'))
+      reactToContext("thinking");
   };
   const hit = (clientX: number, clientY: number) =>
     Math.hypot(clientX - x, clientY - y) < 31;
@@ -81,6 +88,7 @@ export function startMascot(root: HTMLDivElement, sprite: HTMLSpanElement) {
   const leave = () => {
     cursor = null;
     hoverTarget = null;
+    pendingContext = null;
   };
 
   const footer = document.querySelector('[aria-label="Come Back Up"]');
@@ -108,6 +116,7 @@ export function startMascot(root: HTMLDivElement, sprite: HTMLSpanElement) {
         active.remaining -= seconds * 1000;
         if (active.remaining <= 0) active = null;
       }
+      if (pendingContext && react(pendingContext)) pendingContext = null;
       const maxX = Math.max(34, innerWidth - 34);
       const maxY = Math.max(64, innerHeight - 36);
       if (x < 34) x = 34;
@@ -119,7 +128,10 @@ export function startMascot(root: HTMLDivElement, sprite: HTMLSpanElement) {
       }
       let targetX = checkout
         ? maxX
-        : Math.min(maxX, 58 + (Math.sin((now - lastInput) / 1500) + 1) * 25);
+        : Math.min(
+            maxX,
+            waiting ? 58 : 58 + (Math.sin((now - lastInput) / 1500) + 1) * 25,
+          );
       let targetY = checkout || waiting ? maxY : Math.min(maxY, 99);
       if (cursor && !waiting && !checkout) {
         const followX = cursor.x > innerWidth - 112 ? -1 : 1;
@@ -203,7 +215,7 @@ export function startMascot(root: HTMLDivElement, sprite: HTMLSpanElement) {
 
   return {
     play,
-    react,
+    react: reactToContext,
     stop() {
       cancelAnimationFrame(frame);
       observer.disconnect();
