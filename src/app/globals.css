@@ -706,13 +706,32 @@ legend {
   margin: 18px 0 8px;
 }
 .identity-art {
-  position: relative;
-  overflow: hidden;
-  min-height: 270px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  margin: 0;
+  padding: clamp(18px, 3vw, 44px);
+  background: radial-gradient(ellipse at center, #250e36 0%, #08050f 70%);
 }
 .identity-art img {
-  object-fit: cover;
-  object-position: right center;
+  width: min(100%, 320px);
+  height: auto;
+  border: 1px solid #412652;
+}
+.identity-art figcaption {
+  width: min(100%, 320px);
+  color: #c2b5cd;
+  font-size: 0.78rem;
+}
+.identity-art figcaption a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 30px;
+}
+.identity-art figcaption a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .platform {
   display: grid;
@@ -1577,12 +1596,6 @@ legend {
   .identity {
     grid-template-columns: 1fr 1fr;
   }
-  .identity-art {
-    min-height: 180px;
-  }
-  .identity-art img {
-    object-position: right;
-  }
   .newsletter > .button {
     justify-self: start;
   }
@@ -1693,10 +1706,6 @@ legend {
   }
   .identity {
     grid-template-columns: 1fr;
-  }
-  .identity-art {
-    min-height: 0;
-    aspect-ratio: 2.1/1;
   }
   .filter-panel {
     padding: 10px;

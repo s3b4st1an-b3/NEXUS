@@ -73,6 +73,10 @@ El catálogo queda incluido en el build. Para regenerarlo, ejecuta `python -m pi
 
 ## Referencias de diseño
 
+La sección «Sobre NEXUS» incorpora [el póster arcade de abirgfx](https://co.pinterest.com/pin/254946028904621135/). El cierre «Última partida» de la portada usa [este video de una sala arcade](https://co.pinterest.com/pin/254946028904621061/). GSAP controla el tiempo del video mediante scroll y permite recorrerlo en ambas direcciones. Si se pide movimiento reducido o se desactivan las animaciones desde Cuenta, el cierre ofrece controles de video convencionales. La misma preferencia oculta la mascota pixelada que recorre los bordes.
+
+Los archivos originales descargados se guardan en `referencias/` como material de consulta. La demo enlaza las fuentes de los dos recursos integrados.
+
 | Referencia                                                   | Principio aplicado                                   |
 | ------------------------------------------------------------ | ---------------------------------------------------- |
 | [NVIDIA](https://www.nvidia.com/es-la/)                      | Composición cinematográfica y jerarquía del hero     |

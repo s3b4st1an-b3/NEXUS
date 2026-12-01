@@ -282,7 +282,7 @@ export function Account() {
               checked={profile.motion}
               onChange={(event) => update({ motion: event.target.checked })}
             />{" "}
-            Animaciones y reproducción automática
+            Animaciones, mascota y reproducción automática
           </label>
           <label className="check-row">
             <input

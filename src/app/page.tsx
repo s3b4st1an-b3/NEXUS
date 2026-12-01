@@ -268,14 +268,25 @@ export default function Home() {
               Explorar NEXUS <ArrowUpRight size={17} />
             </Link>
           </div>
-          <div className="identity-art">
+          <figure className="identity-art">
             <Image
-              src="/images/branding/nexus-poster.webp"
-              fill
-              sizes="(max-width: 800px) 100vw, 650px"
-              alt="Arte pixelado de demostración de NEXUS con iluminación violeta"
+              src="/images/branding/arcade-neon.webp"
+              width={960}
+              height={1200}
+              sizes="(max-width: 570px) 88vw, 400px"
+              alt="Póster de una máquina arcade iluminada en violeta con la frase «Life is a game and love is the name»"
             />
-          </div>
+            <figcaption>
+              <a
+                href="https://co.pinterest.com/pin/254946028904621135/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Arte arcade de abirgfx{" "}
+                <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
+            </figcaption>
+          </figure>
         </section>
         <section className="platform">
           {[

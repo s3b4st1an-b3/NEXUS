@@ -158,3 +158,84 @@ test("automated accessibility checks of home, catalog, product and account", asy
     ).toEqual([]);
   }
 });
+test("the arcade finale is below the footer and scrubs forward and backward", async ({
+  page,
+}) => {
+  for (const viewport of [
+    { width: 1440, height: 900 },
+    { width: 390, height: 844 },
+  ]) {
+    await page.setViewportSize(viewport);
+    await page.goto("/");
+    await expect(page.locator("#nexus img")).toHaveAttribute(
+      "src",
+      "/images/branding/arcade-neon.webp",
+    );
+    const finale = page.getByRole("region", { name: /última\s*partida/i });
+    const afterFooter = await finale.evaluate(
+      (section) =>
+        document.querySelector("footer")?.nextElementSibling === section,
+    );
+    expect(afterFooter).toBe(true);
+    const video = finale.locator("video");
+    await finale.evaluate((section) =>
+      window.scrollTo(0, section.getBoundingClientRect().top + window.scrollY),
+    );
+    await expect
+      .poll(() =>
+        video.evaluate((element) => (element as HTMLVideoElement).readyState),
+      )
+      .toBeGreaterThanOrEqual(1);
+
+    const seek = (progress: number) =>
+      finale.evaluate((section, fraction) => {
+        const top = section.getBoundingClientRect().top + window.scrollY;
+        const travel = section.scrollHeight - window.innerHeight;
+        window.scrollTo(0, top + travel * fraction);
+      }, progress);
+    const readProgress = () =>
+      video.evaluate((element) => {
+        const media = element as HTMLVideoElement;
+        return media.currentTime / media.duration;
+      });
+    await seek(0.78);
+    await expect.poll(readProgress).toBeGreaterThan(0.7);
+    await seek(0.23);
+    await expect.poll(readProgress).toBeLessThan(0.3);
+    await expect.poll(readProgress).toBeGreaterThan(0.15);
+    expect(
+      await video.evaluate((element) => (element as HTMLVideoElement).paused),
+    ).toBe(true);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+    ).toBe(viewport.width);
+  }
+});
+
+test("the mascot walks without intercepting clicks and respects reduced motion", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const mascot = page.locator("[data-nexus-mascot]");
+  await expect(mascot).toBeVisible();
+  await expect(mascot).toHaveCSS("pointer-events", "none");
+  const start = await mascot.evaluate(
+    (element) => element.getBoundingClientRect().x,
+  );
+  await expect
+    .poll(() => mascot.evaluate((element) => element.getBoundingClientRect().x))
+    .toBeGreaterThan(start + 5);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(mascot).toBeHidden();
+  const finale = page.getByRole("region", { name: /última\s*partida/i });
+  await expect(finale).toHaveAttribute("data-scrub", "false");
+  await expect(finale.locator("video")).toHaveJSProperty("controls", true);
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/cuenta/");
+  await expect(mascot).toBeVisible();
+  await page.getByRole("checkbox", { name: /mascota/ }).uncheck();
+  await expect(mascot).toHaveCount(0);
+  await page.goto("/");
+  await expect(finale).toHaveAttribute("data-scrub", "false");
+  await expect(mascot).toHaveCount(0);
+});
