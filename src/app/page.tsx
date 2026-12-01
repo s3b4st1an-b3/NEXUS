@@ -1,5 +1,3 @@
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -21,7 +19,7 @@ import { discount, type Product } from "@/domain/catalog";
 import { catalog } from "@/infrastructure/data/catalog-repository";
 import { Carousel, FeatureSlide } from "@/presentation/home/carousel";
 import { Hero } from "@/presentation/home/hero";
-import { ScrollScene } from "@/presentation/home/arcade-finale";
+import { NexusSpotlight } from "@/presentation/home/spotlight/spotlight";
 import { Newsletter } from "@/presentation/home/newsletter";
 import { Artwork } from "@/presentation/products/artwork";
 import { ProductCard } from "@/presentation/products/product-card";
@@ -85,18 +83,15 @@ function Heading({
 }
 
 export default function Home() {
-  const hasVideo = existsSync(
-    join(process.cwd(), "public", "videos", "nexus.mp4"),
-  );
   const promotion =
     catalog.find("ghost-of-tsushima-directors-cut") ?? games[10];
   const cinema = movies.filter((product) => product.cover);
   return (
     <>
-      <ScrollScene variant="intro" />
       <div id="inicio">
-        <Hero hasVideo={hasVideo} />
+        <Hero hasVideo={false} />
       </div>
+      <NexusSpotlight />
       <div className="benefit-strip">
         <div className="wrap">
           <span>

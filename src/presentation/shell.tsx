@@ -23,7 +23,6 @@ import {
 } from "@/infrastructure/persistence/local-commerce";
 import { useCommerce } from "./store";
 import { CartItems, Totals } from "./commerce/components";
-import { ScrollScene } from "./home/arcade-finale";
 import { PixelMascot } from "./home/pixel-mascot";
 
 const navigation = [
@@ -244,7 +243,6 @@ export function Shell({
           <span>Tienda de demostración · Precios simulados en COP</span>
         </div>
       </footer>
-      {path === "/" && <ScrollScene variant="finale" />}
       <PixelMascot />
       {notice && (
         <div className="toast" role="status">

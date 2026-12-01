@@ -73,9 +73,15 @@ El catálogo queda incluido en el build. Para regenerarlo, ejecuta `python -m pi
 
 ## Referencias de diseño
 
-La portada abre con el video del mando a pantalla completa. Al final de la página, la sala arcade ocupa toda la pantalla y desemboca en un panel con «Game Over». El desplazamiento controla ambos videos en ambas direcciones. Si se pide movimiento reducido o se desactivan las animaciones desde Cuenta, ambos ofrecen controles de video convencionales. La misma preferencia oculta la mascota pixelada que recorre los bordes. La sección «Sobre NEXUS» conserva el póster arcade de abirgfx.
+La portada abre con la bienvenida de NEXUS y su imagen de marca. Los clips del mando y de la sala arcade permanecen como recursos para reutilizar más adelante. La sección «Sobre NEXUS» conserva el póster arcade de abirgfx.
 
-Los originales se guardan en `referencias/`. El sitio sirve los tres recursos directamente desde `public/`.
+### NEXUS Spotlight
+
+La sección situada debajo del hero presenta doce ediciones de PC del catálogo verificadas en sus fichas oficiales de Steam. Usa las portadas, banners y capturas registradas en `src/infrastructure/data/catalog.json`. Los logotipos disponibles en el CDN de Steam se conservan en `public/images/spotlight/`, con el identificador Steam que figura en el catálogo. Se evaluaron títulos de Nintendo y Rockstar y la primera selección se centró en las ediciones de PC que ya estaban integradas en NEXUS.
+
+Una única escena de Three.js modela la carcasa y la plataforma, cambia las texturas y suspende la animación fuera del viewport. El lomo y el reverso son composiciones propias de NEXUS que reutilizan una captura real y datos del catálogo. Las carcasas representan licencias digitales de demostración. El arte original permanece bajo los derechos de sus titulares. Consulta las condiciones de los recursos antes de un lanzamiento comercial.
+
+El modelo se puede arrastrar o girar con las flechas al enfocarlo. Con movimiento reducido se conserva el control manual. El giro y el avance también se pueden pausar. Si WebGL falla, se muestra la portada real y siguen disponibles los controles y las acciones de tienda.
 
 | Referencia                                                   | Principio aplicado                                   |
 | ------------------------------------------------------------ | ---------------------------------------------------- |
@@ -97,4 +103,4 @@ Se usaron UI UX Pro Max para jerarquía, contraste, controles táctiles y formul
 
 Las pruebas unitarias cubren precios, cupones, pedidos idempotentes, entrega y validación de persistencia. Playwright cubre navegación, filtros, carruseles, compra, favoritos, carrito, historial y biblioteca. La suite revisa desbordamiento horizontal de 320 a 2560 px y usa axe en páginas representativas. La comprobación manual del scrubbing con el video real depende de recibir ese archivo.
 
-Fase futura: integración de una experiencia inmersiva 3D mediante Three.js, pendiente de autorización.
+Fase futura: el mando 3D y el diorama arcade se contemplan como experiencias independientes de Spotlight.

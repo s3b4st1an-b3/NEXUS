@@ -160,65 +160,6 @@ test("automated accessibility checks of home, catalog, product and account", asy
     ).toEqual([]);
   }
 });
-test("the arcade finale is below the footer and scrubs forward and backward", async ({
-  page,
-}) => {
-  test.setTimeout(60_000);
-  for (const viewport of [
-    { width: 1440, height: 900 },
-    { width: 390, height: 844 },
-  ]) {
-    await page.setViewportSize(viewport);
-    await page.goto("/");
-    await expect(page.locator("#nexus img")).toHaveAttribute(
-      "src",
-      "/images/branding/arcade-neon.webp",
-    );
-    const finale = page.getByRole("region", { name: /última\s*partida/i });
-    const afterFooter = await finale.evaluate(
-      (section) =>
-        document.querySelector("footer")?.nextElementSibling === section,
-    );
-    expect(afterFooter).toBe(true);
-    const chapter = finale.locator("[data-scrub]");
-    const video = finale.locator("video");
-    await chapter.evaluate((section) =>
-      window.scrollTo(0, section.getBoundingClientRect().top + window.scrollY),
-    );
-    await expect
-      .poll(() =>
-        video.evaluate((element) => (element as HTMLVideoElement).readyState),
-      )
-      .toBeGreaterThanOrEqual(1);
-
-    const seek = (progress: number) =>
-      chapter.evaluate((section, fraction) => {
-        const top = section.getBoundingClientRect().top + window.scrollY;
-        const travel = section.scrollHeight - window.innerHeight;
-        window.scrollTo(0, top + travel * fraction);
-      }, progress);
-    const readProgress = () =>
-      video.evaluate((element) => {
-        const media = element as HTMLVideoElement;
-        return media.currentTime / media.duration;
-      });
-    await seek(0.78);
-    await expect.poll(readProgress).toBeGreaterThan(0.7);
-    await seek(0.23);
-    await expect.poll(readProgress).toBeLessThan(0.3);
-    await expect.poll(readProgress).toBeGreaterThan(0.15);
-    expect(
-      await video.evaluate((element) => (element as HTMLVideoElement).paused),
-    ).toBe(true);
-    expect(
-      await page.evaluate(() => document.documentElement.scrollWidth),
-    ).toBe(viewport.width);
-    await expect(finale.getByRole("img", { name: /Game Over/ })).toBeAttached();
-    const frame = await video.boundingBox();
-    expect(frame?.width).toBe(viewport.width);
-  }
-});
-
 test("the mascot walks without intercepting clicks and respects reduced motion", async ({
   page,
 }) => {
@@ -234,58 +175,72 @@ test("the mascot walks without intercepting clicks and respects reduced motion",
     .toBeGreaterThan(start + 5);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(mascot).toBeHidden();
-  const finale = page.getByRole("region", { name: /última\s*partida/i });
-  await expect(finale.locator("[data-scrub]")).toHaveAttribute(
-    "data-scrub",
-    "false",
-  );
-  await expect(finale.locator("video")).toHaveJSProperty("controls", true);
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/cuenta/");
   await expect(mascot).toBeVisible();
   await page.getByRole("checkbox", { name: /mascota/ }).uncheck();
   await expect(mascot).toHaveCount(0);
   await page.goto("/");
-  await expect(finale.locator("[data-scrub]")).toHaveAttribute(
-    "data-scrub",
-    "false",
-  );
   await expect(mascot).toHaveCount(0);
 });
 
-test("the opening video scrubs before the hero and featured games advance without a click", async ({
+test("Spotlight follows the welcome and connects its selection to the cart", async ({
   page,
 }) => {
+  test.setTimeout(65_000);
   await page.goto("/");
-  const intro = page.getByRole("region", { name: "Entrada a NEXUS" });
-  const video = intro.locator("video");
-  await expect
-    .poll(() =>
-      video.evaluate((element) => (element as HTMLVideoElement).readyState),
-    )
-    .toBeGreaterThan(0);
-  const chapter = intro.locator("[data-scrub]");
-  await chapter.evaluate((element) =>
-    window.scrollTo(0, (element.scrollHeight - innerHeight) * 0.63),
-  );
-  await expect
-    .poll(() =>
-      video.evaluate((element) => {
-        const media = element as HTMLVideoElement;
-        return media.currentTime / media.duration;
-      }),
-    )
-    .toBeGreaterThan(0.5);
+  await expect(page.locator("video")).toHaveCount(0);
+  const spot = page.getByRole("region", { name: "MUNDOS DESTACADOS." });
+  expect(
+    await spot.evaluate((section) => section.previousElementSibling?.id),
+  ).toBe("inicio");
   await expect(
-    intro.getByRole("link", { name: "Entrar a NEXUS" }),
-  ).toHaveAttribute("href", "#inicio");
-  const featured = page.getByRole("region", { name: "Videojuegos destacados" });
-  expect(await featured.locator(".carousel-slide").count()).toBe(8);
-  await featured.locator(".carousel-viewport").hover();
-  const current = featured.locator(".carousel-dots button[aria-pressed=true]");
-  const slide = await current.getAttribute("aria-label");
-  await expect(current).not.toHaveAttribute("aria-label", slide!, {
-    timeout: 6500,
+    spot.getByRole("heading", { name: "Cyberpunk 2077" }),
+  ).toBeVisible();
+  await expect(spot.getByRole("button", { name: /^Mostrar / })).toHaveCount(12);
+  await spot.getByRole("button", { name: "Videojuego siguiente" }).click();
+  await expect(spot.getByRole("heading", { name: "Elden Ring" })).toBeVisible();
+  await page.keyboard.press("ArrowLeft");
+  await expect(
+    spot.getByRole("heading", { name: "Cyberpunk 2077" }),
+  ).toBeVisible();
+  await expect(spot.getByRole("link", { name: /Ampliar captura/ })).toHaveCount(
+    3,
+  );
+  await spot.getByRole("button", { name: "Favorito: Cyberpunk 2077" }).click();
+  await expect(
+    spot.getByRole("button", { name: "Favorito: Cyberpunk 2077" }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await spot
+    .getByRole("button", { name: "Agregar Cyberpunk 2077 al carrito" })
+    .click();
+  await expect(
+    page.getByRole("dialog").getByText("Cyberpunk 2077"),
+  ).toBeVisible();
+});
+
+test("Spotlight retains images and controls without WebGL", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.addInitScript(() => {
+    const getContext = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (
+      this: HTMLCanvasElement,
+      mode: string,
+      options?: object,
+    ) {
+      if (mode.startsWith("webgl")) return null;
+      return Reflect.apply(getContext, this, [mode, options]);
+    } as typeof getContext;
   });
-  await expect(page.locator('a[href*="pinterest"]')).toHaveCount(0);
+  await page.goto("/");
+  const spot = page.getByRole("region", { name: "MUNDOS DESTACADOS." });
+  await spot.getByRole("button", { name: "Mostrar Elden Ring" }).click();
+  await expect(spot.getByRole("heading", { name: "Elden Ring" })).toBeVisible();
+  await expect(spot.locator("[data-spot-stage] img")).toBeVisible();
+  await expect(
+    spot.getByRole("button", { name: "Pausar Spotlight" }),
+  ).toHaveCount(0);
+  await expect(spot.locator("canvas")).toHaveCount(0);
 });
