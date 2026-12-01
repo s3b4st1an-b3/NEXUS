@@ -1,0 +1,96 @@
+.scene {
+  display: grid;
+  place-items: center;
+  padding: clamp(36px, 6vw, 83px) 20px;
+  background: #000;
+}
+
+.button {
+  display: block;
+  width: clamp(230px, 25vw, 300px);
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.button:focus-visible {
+  outline-offset: 7px;
+}
+
+.artwork,
+.float {
+  display: block;
+}
+
+.float img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 8px #9026ea60);
+}
+
+.button:focus-visible img,
+.button[data-launching="true"] img {
+  filter: drop-shadow(0 0 16px #bd40ffc2);
+}
+
+@media (hover: hover) {
+  .button:hover img {
+    filter: drop-shadow(0 0 16px #bd40ffc2);
+  }
+}
+
+@media (max-width: 640px) {
+  .button {
+    width: clamp(160px, 52vw, 220px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scene[data-motion="true"][data-visible="true"] .float {
+    animation: float 2.5s ease-in-out infinite;
+  }
+
+  .scene[data-motion="true"] img {
+    transition:
+      transform 210ms ease,
+      filter 210ms ease;
+  }
+
+  .scene[data-motion="true"] .button:focus-visible img {
+    transform: translateY(-4px) scale(1.04);
+  }
+
+  @media (hover: hover) {
+    .scene[data-motion="true"] .button:hover img {
+      transform: translateY(-4px) scale(1.04);
+      animation: bounce 320ms ease-out;
+    }
+  }
+
+  .scene[data-motion="true"] .button[data-launching="true"] img {
+    animation: launch 240ms ease-out both;
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-7px);
+    filter: drop-shadow(0 0 11px #9c24f75e);
+  }
+}
+
+@keyframes bounce {
+  65% {
+    transform: translateY(-8px) scale(1.05);
+  }
+}
+
+@keyframes launch {
+  30% {
+    transform: translateY(3px) scale(0.98);
+  }
+  100% {
+    transform: translateY(-12px) scale(1.05);
+    filter: drop-shadow(0 0 24px #c35dff);
+  }
+}

@@ -24,6 +24,7 @@ import {
 import { useCommerce } from "./store";
 import { CartItems, Totals } from "./commerce/components";
 import { PixelMascot } from "./home/pixel-mascot";
+import { ComeBackUp } from "./home/come-back-up";
 
 const navigation = [
   ["Inicio", "/"],
@@ -200,6 +201,7 @@ export function Shell({
       </header>
       <main
         id="main"
+        tabIndex={-1}
         data-video={hasVideo ? "available" : undefined}
         data-motion={snapshot.profile.motion}
       >
@@ -334,6 +336,7 @@ export function Shell({
           ))}
         </nav>
       </Overlay>
+      <ComeBackUp path={path} motion={snapshot.profile.motion} />
     </>
   );
 }
