@@ -160,7 +160,7 @@ test("automated accessibility checks of home, catalog, product and account", asy
     ).toEqual([]);
   }
 });
-test("the mascot walks without intercepting clicks and respects reduced motion", async ({
+test("the mascot follows the pointer without intercepting clicks and respects reduced motion", async ({
   page,
 }) => {
   await page.goto("/");
@@ -170,6 +170,7 @@ test("the mascot walks without intercepting clicks and respects reduced motion",
   const start = await mascot.evaluate(
     (element) => element.getBoundingClientRect().x,
   );
+  await page.mouse.move(600, 350, { steps: 8 });
   await expect
     .poll(() => mascot.evaluate((element) => element.getBoundingClientRect().x))
     .toBeGreaterThan(start + 5);
