@@ -125,6 +125,7 @@ export function NexusSpotlight() {
       ref={root}
       className={styles.spotlight}
       id="spotlight"
+      data-mascot-react="surprised"
       aria-labelledby="spotlight-title"
       data-motion={animated}
       style={{ "--spot-accent": accent } as CSSProperties}

@@ -53,7 +53,7 @@ export function CatalogView({ section }: { section: string }) {
   };
   return (
     <>
-      <div className="filter-panel">
+      <div className="filter-panel" data-mascot-react="thinking">
         <label className="search-field">
           <span>Buscar título</span>
           <div>

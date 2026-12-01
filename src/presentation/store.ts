@@ -10,6 +10,7 @@ import {
 } from "@/domain/commerce";
 import { catalog } from "@/infrastructure/data/catalog-repository";
 import { localCommerce } from "@/infrastructure/persistence/local-commerce";
+import { mascotOutcome } from "@/presentation/mascot/reactions";
 
 type CommerceUI = {
   snapshot: CommerceState;
@@ -62,6 +63,7 @@ export const useCommerce = create<CommerceUI>((set, get) => {
         return true;
       }
       save({ ...data, cart: [...data.cart, slug] });
+      mascotOutcome("cart");
       set({ notice: "Producto agregado al carrito." });
       return true;
     },
@@ -80,6 +82,7 @@ export const useCommerce = create<CommerceUI>((set, get) => {
           ? data.favorites.filter((item) => item !== slug)
           : [...data.favorites, slug],
       });
+      if (!selected) mascotOutcome("love");
       set({
         notice: selected ? "Eliminado de favoritos." : "Guardado en favoritos.",
       });
@@ -96,8 +99,15 @@ export const useCommerce = create<CommerceUI>((set, get) => {
     },
     async purchase(attempt) {
       const finish = () => {
-        const result = checkout(current(), catalog, attempt);
-        if (result) save(result.state);
+        const data = current();
+        const result = checkout(data, catalog, attempt);
+        if (result) {
+          save(result.state);
+          if (result.state !== data) {
+            if (result.order.status === "Aprobado") mascotOutcome("approved");
+            if (result.order.status === "Rechazado") mascotOutcome("rejected");
+          }
+        }
         return result;
       };
       return navigator.locks

@@ -23,7 +23,7 @@ import {
 } from "@/infrastructure/persistence/local-commerce";
 import { useCommerce } from "./store";
 import { CartItems, Totals } from "./commerce/components";
-import { PixelMascot } from "./home/pixel-mascot";
+import { NexusMascot } from "./mascot/nexus-mascot";
 import { ComeBackUp } from "./home/come-back-up";
 
 const navigation = [
@@ -237,7 +237,7 @@ export function Shell({
           <span>Tienda de demostración · Precios simulados en COP</span>
         </div>
       </footer>
-      <PixelMascot />
+      <NexusMascot path={path} />
       {notice && (
         <div className="toast" role="status">
           {notice}
@@ -261,6 +261,7 @@ export function Shell({
           <div className="field-row">
             <input
               id="global-search"
+              data-mascot-react="thinking"
               name="q"
               type="search"
               value={text}

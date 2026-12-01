@@ -284,6 +284,37 @@ export function Account() {
             />{" "}
             Animaciones, mascota y reproducción automática
           </label>
+          <fieldset>
+            <legend>Mascota de NEXUS</legend>
+            <label className="check-row">
+              <input
+                type="checkbox"
+                checked={profile.mascot !== false}
+                onChange={(event) => update({ mascot: event.target.checked })}
+              />
+              Mostrar a Gengar
+            </label>
+            <label className="check-row">
+              <input
+                type="checkbox"
+                checked={Boolean(profile.mascotPaused)}
+                onChange={(event) =>
+                  update({ mascotPaused: event.target.checked })
+                }
+              />
+              Pausar los movimientos de Gengar
+            </label>
+            <label className="check-row">
+              <input
+                type="checkbox"
+                checked={profile.mascotDialogue !== false}
+                onChange={(event) =>
+                  update({ mascotDialogue: event.target.checked })
+                }
+              />
+              Mostrar los diálogos de Gengar
+            </label>
+          </fieldset>
           <label className="check-row">
             <input
               type="checkbox"

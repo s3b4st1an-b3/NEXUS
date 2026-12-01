@@ -104,3 +104,11 @@ Se usaron UI UX Pro Max para jerarquía, contraste, controles táctiles y formul
 Las pruebas unitarias cubren precios, cupones, pedidos idempotentes, entrega y validación de persistencia. Playwright cubre navegación, filtros, carruseles, compra, favoritos, carrito, historial y biblioteca. La suite revisa desbordamiento horizontal de 320 a 2560 px y usa axe en páginas representativas. La comprobación manual del scrubbing con el video real depende de recibir ese archivo.
 
 Fase futura: el mando 3D y el diorama arcade se contemplan como experiencias independientes de Spotlight.
+
+## Gengar en NEXUS
+
+La lámina transparente adjunta al proyecto contiene nueve poses en una cuadrícula de 3 × 3. La copia web vive en `public/images/branding/gengar-sprites.webp`. Las poses se combinan con partículas y movimiento para gestos que no tienen fotogramas propios, como comer palomitas o celebrar un pago.
+
+Las opciones para mostrar, pausar y silenciar los diálogos de la mascota están en Cuenta. El sitio conserva esas preferencias en el navegador. Con la preferencia del sistema de movimiento reducido, la mascota se oculta. En pantallas táctiles se mueve de forma autónoma.
+
+La licencia del personaje y de la ilustración adjunta no está documentada en el repositorio. Para un lanzamiento comercial, verifica los derechos con los titulares antes de publicar la imagen.

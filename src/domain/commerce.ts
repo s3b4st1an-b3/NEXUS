@@ -34,6 +34,9 @@ export interface CommerceState {
     name: string;
     avatar: string;
     motion: boolean;
+    mascot?: boolean;
+    mascotPaused?: boolean;
+    mascotDialogue?: boolean;
     newsletter: boolean;
   };
 }

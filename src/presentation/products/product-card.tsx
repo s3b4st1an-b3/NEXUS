@@ -1,11 +1,20 @@
 import Link from "next/link";
 import { Actions, Prices } from "@/presentation/commerce/components";
-import { category, type Product } from "@/domain/catalog";
+import { category, discount, type Product } from "@/domain/catalog";
 import { Artwork } from "./artwork";
 
 export function ProductCard({ product }: { product: Product }) {
   return (
-    <article className="product-card">
+    <article
+      className="product-card"
+      data-mascot-react={
+        discount(product)
+          ? "happy"
+          : product.kind === "movie"
+            ? "popcorn"
+            : "surprised"
+      }
+    >
       <Link
         href={`/producto/${product.slug}/`}
         className="card-art"

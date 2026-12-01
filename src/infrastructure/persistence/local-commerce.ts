@@ -23,6 +23,9 @@ const schema = z.object({
     name: z.string().max(24),
     avatar: z.string().max(4),
     motion: z.boolean(),
+    mascot: z.boolean().optional(),
+    mascotPaused: z.boolean().optional(),
+    mascotDialogue: z.boolean().optional(),
     newsletter: z.boolean(),
   }),
 });

@@ -121,126 +121,6 @@
   bottom: 54px;
 }
 
-.mascot {
-  --mascot-top: calc(var(--nav) + 15px);
-  --mascot-side: max(
-    8px,
-    env(safe-area-inset-left),
-    env(safe-area-inset-right)
-  );
-  --mascot-travel-x: max(0px, calc(100vw - 26px - 2 * var(--mascot-side)));
-  --mascot-travel-y: max(
-    0px,
-    calc(100dvh - var(--mascot-top) - 49px - env(safe-area-inset-bottom))
-  );
-  position: fixed;
-  top: var(--mascot-top);
-  left: var(--mascot-side);
-  width: 26px;
-  height: 26px;
-  z-index: 12;
-  pointer-events: none;
-  animation: patrol 39s linear infinite;
-}
-
-.sprite {
-  position: relative;
-  width: 26px;
-  height: 26px;
-  filter: drop-shadow(0 0 8px #a100ff9e);
-  animation: stride 440ms steps(2, jump-none) infinite;
-}
-
-.sprite::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 4px;
-  background: linear-gradient(#e4b0ff 24%, #a855f7 24% 69%, #6324ab 69%);
-  clip-path: polygon(
-    0 50%,
-    12% 50%,
-    12% 27%,
-    24% 27%,
-    24% 13%,
-    38% 13%,
-    38% 0,
-    63% 0,
-    63% 13%,
-    77% 13%,
-    77% 27%,
-    89% 27%,
-    89% 50%,
-    100% 50%,
-    100% 82%,
-    89% 82%,
-    89% 100%,
-    12% 100%,
-    12% 82%,
-    0 82%
-  );
-}
-
-.visor {
-  position: absolute;
-  inset: 8px 4px 8px;
-  background: #1b0b2f;
-  border: 1px solid #552784;
-}
-
-.visor::before,
-.visor::after {
-  content: "";
-  position: absolute;
-  top: 2px;
-  width: 3px;
-  height: 4px;
-  background: #e5fbff;
-}
-
-.visor::before {
-  left: 3px;
-}
-.visor::after {
-  right: 3px;
-}
-
-.feet {
-  position: absolute;
-  bottom: 0;
-  left: 5px;
-  width: 5px;
-  height: 5px;
-  color: #a855f7;
-  background: currentColor;
-  box-shadow: 11px 0 currentColor;
-}
-
-@keyframes patrol {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  34% {
-    transform: translate(var(--mascot-travel-x), 0);
-  }
-  50% {
-    transform: translate(var(--mascot-travel-x), var(--mascot-travel-y));
-  }
-  84% {
-    transform: translate(0, var(--mascot-travel-y));
-  }
-}
-
-@keyframes stride {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-3px);
-  }
-}
-
 @media (max-width: 700px) {
   .endCard {
     grid-template-columns: minmax(0, 1fr);
@@ -254,9 +134,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .mascot {
-    display: none;
-  }
   .chapter[data-scrub="true"] {
     min-height: auto;
   }
