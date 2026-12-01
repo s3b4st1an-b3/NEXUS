@@ -381,6 +381,8 @@ legend {
   max-width: min(50%, 720px);
 }
 .hero h1 {
+  width: fit-content;
+  max-width: 100%;
   font: 400 clamp(4.65rem, 8.25vw, 9rem)/0.78 var(--pixel);
   letter-spacing: -0.018em;
   margin: 18px 0 23px;
@@ -1949,15 +1951,18 @@ legend {
       color: transparent;
       background-image: linear-gradient(
         105deg,
-        var(--title-color) 40%,
-        #f0d4ff 47%,
-        #fff7dc 50%,
-        #f0d4ff 53%,
-        var(--title-color) 60%
+        var(--title-color) 39%,
+        #a951ff 44%,
+        #edbeff 47%,
+        #fff7c4 49%,
+        #ffffff 51%,
+        #edbeff 53%,
+        #a951ff 56%,
+        var(--title-color) 61%
       );
       background-size: 260% 100%;
       background-clip: text;
-      animation: heroTitleShine 5s ease-in-out infinite;
+      animation: heroTitleShine 4.5s linear infinite;
     }
   }
 
@@ -1996,11 +2001,10 @@ legend {
 }
 
 @keyframes heroTitleShine {
-  0%,
-  12% {
+  0% {
     background-position: 100% 0;
   }
-  54%,
+  88%,
   100% {
     background-position: 0% 0;
   }
