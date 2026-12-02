@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { HardwareView } from "@/presentation/home/hardware/hardware-view";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -275,13 +275,7 @@ export default function Home() {
             </Link>
           </div>
           <figure className="identity-art">
-            <Image
-              src="/images/branding/arcade-neon.webp"
-              width={960}
-              height={1200}
-              sizes="(max-width: 570px) 88vw, 400px"
-              alt="Póster de una máquina arcade iluminada en violeta con la frase «Life is a game and love is the name»"
-            />
+            <HardwareView kind="arcade" />
           </figure>
         </section>
         <section className="platform">

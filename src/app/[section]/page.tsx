@@ -1,3 +1,5 @@
+import { HardwareView } from "@/presentation/home/hardware/hardware-view";
+import hardware from "@/presentation/home/hardware/hardware.module.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -113,9 +115,12 @@ export default async function SectionPage({ params }: PageProps) {
       {section === "ofertas" ? (
         <OffersHeading title={title} description={description} />
       ) : (
-        <header className="page-heading">
+        <header className={section === "videojuegos" ? `page-heading ${hardware.feature}` : "page-heading"}>
+          <div>
           <h1 id="page-title">{title}</h1>
           <p>{description}</p>
+          </div>
+          {section === "videojuegos" && <HardwareView kind="controller" />}
         </header>
       )}
       {View ? (
