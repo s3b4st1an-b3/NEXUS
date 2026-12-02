@@ -23,6 +23,7 @@ import { NexusSpotlight } from "@/presentation/home/spotlight/spotlight";
 import { Newsletter } from "@/presentation/home/newsletter";
 import { Artwork } from "@/presentation/products/artwork";
 import { ProductCard } from "@/presentation/products/product-card";
+import { SpecialOffersGrid } from "@/presentation/home/special-offers/grid";
 
 const products = catalog.all();
 const games = products.filter((product) => product.kind === "game");
@@ -193,11 +194,7 @@ export default function Home() {
             link="/ofertas/"
             action="Ver ofertas"
           />
-          <div className="product-grid">
-            {offers.map((product) => (
-              <ProductCard key={product.slug} product={product} />
-            ))}
-          </div>
+          <SpecialOffersGrid products={offers} />
         </section>
         <section>
           <Heading
