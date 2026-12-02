@@ -13,6 +13,7 @@ import { CatalogView } from "@/presentation/products/catalog-view";
 import { OffersHeading } from "@/presentation/products/offers-heading";
 import { CinemaHeading } from "@/presentation/products/cinema-heading";
 import { ScrollScene } from "@/presentation/home/arcade-finale";
+import sky from "@/presentation/products/cinema-sky.module.css";
 
 const sections = {
   videojuegos: [
@@ -86,15 +87,22 @@ export default async function SectionPage({ params }: PageProps) {
           {breadcrumbs}
         </CinemaHeading>
         <ScrollScene variant="cinema" />
-        <div
-          id="catalogo-peliculas"
-          tabIndex={-1}
-          className="wrap"
-          style={{ paddingBlock: "clamp(32px, 5vw, 72px) 80px" }}
-        >
-          <Suspense fallback={<p aria-live="polite">Cargando catálogo…</p>}>
-            <CatalogView section={section} />
-          </Suspense>
+        <div id="catalogo-peliculas" tabIndex={-1} className={sky.catalog}>
+          <div className={sky.backdrop} aria-hidden="true">
+            <div className={sky.window}>
+              <div className={sky.plate}>
+                <i />
+                <i />
+                <i />
+                <i />
+              </div>
+            </div>
+          </div>
+          <div className="wrap">
+            <Suspense fallback={<p aria-live="polite">Cargando catálogo…</p>}>
+              <CatalogView section={section} />
+            </Suspense>
+          </div>
         </div>
       </section>
     );

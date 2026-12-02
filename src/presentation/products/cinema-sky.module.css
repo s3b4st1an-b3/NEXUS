@@ -1,0 +1,104 @@
+.catalog {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(32px, 5vw, 72px) 80px;
+  background: var(--bg);
+}
+
+.backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 55px,
+    black calc(100% - 82px),
+    transparent
+  );
+}
+
+.window {
+  position: sticky;
+  top: var(--nav);
+  height: min(100%, calc(100svh - var(--nav)));
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 87% 35%, #140d26, transparent 65%), #080710;
+}
+
+.plate {
+  position: absolute;
+  width: max(100%, calc(100svh - var(--nav)));
+  aspect-ratio: 1;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Infrared Pleiades, NASA/JPL-Caltech, Spitzer PIA09263.
+   https://science.nasa.gov/photojournal/the-seven-sisters-pose-for-spitzer/ */
+.plate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #79619c url("/images/branding/pleyades-cine.webp") center / cover;
+  background-blend-mode: multiply;
+  filter: contrast(1.29) grayscale(1) sepia(0.8) saturate(2.9) hue-rotate(218deg);
+  opacity: 0.65;
+  mix-blend-mode: screen;
+}
+
+/* The four glints sit on stars in the photographic plate. */
+.plate i {
+  --period: 9s;
+  --phase: -3s;
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: #e9ddff;
+  box-shadow: 0 0 5px 1px #aa9cec8c;
+  opacity: 0.48;
+}
+
+.plate i:nth-child(1) {
+  left: 11.4%;
+  top: 16.1%;
+}
+.plate i:nth-child(2) {
+  left: 44%;
+  top: 34%;
+  --period: 13s;
+  --phase: -8s;
+}
+.plate i:nth-child(3) {
+  left: 59.1%;
+  top: 61.1%;
+  --period: 11s;
+  --phase: -1s;
+}
+.plate i:nth-child(4) {
+  left: 96.6%;
+  top: 48.4%;
+  --period: 16s;
+  --phase: -5s;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main[data-motion="true"] .plate i {
+    animation: glimmer var(--period) var(--phase) ease-in-out infinite alternate;
+  }
+}
+
+@keyframes glimmer {
+  from {
+    opacity: 0.24;
+  }
+  to {
+    opacity: 0.75;
+  }
+}
