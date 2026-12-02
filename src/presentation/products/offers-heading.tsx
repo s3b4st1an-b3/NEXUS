@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { OffersCelebration } from "./celebration/offers-celebration";
 import styles from "./offers-heading.module.css";
 
 export function OffersHeading({
@@ -10,6 +11,7 @@ export function OffersHeading({
 }) {
   return (
     <header className={`page-heading ${styles.heading}`}>
+      <OffersCelebration />
       <div className={styles.scene}>
         <div className={styles.art} aria-hidden="true">
           <Image

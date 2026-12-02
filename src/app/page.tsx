@@ -38,6 +38,7 @@ const highlights = [
   "baldurs-gate-3",
 ].flatMap((slug) => catalog.find(slug) ?? []);
 const popular = games.slice(3, 23);
+const featuredAutoplayDelay = 1900;
 const offers = [
   games.find((product) => product.slug === "red-dead-redemption-2"),
   ...games.filter(
@@ -138,7 +139,7 @@ export default function Home() {
             title="Videojuegos populares, selección editorial"
             slideLabels={popular.map((product) => product.title)}
             auto
-            autoplayDelay={1900}
+            autoplayDelay={featuredAutoplayDelay}
           >
             {popular.map((product) => (
               <ProductCard key={product.slug} product={product} />
@@ -209,6 +210,7 @@ export default function Home() {
             title="Películas destacadas"
             slideLabels={cinema.map((product) => product.title)}
             auto
+            autoplayDelay={featuredAutoplayDelay}
           >
             {cinema.map((product) => (
               <ProductCard key={product.slug} product={product} />

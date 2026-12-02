@@ -2,6 +2,21 @@
   padding-top: 12px;
 }
 
+.celebration {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 60;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration {
+    display: none;
+  }
+}
+
 .scene {
   --strike: 56.4%;
   --art-start: clamp(132px, 27%, 390px);
