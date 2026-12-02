@@ -14,17 +14,33 @@ function subscribeToMotion(update: () => void) {
   return () => media.removeEventListener("change", update);
 }
 
-export function ScrollScene({ variant }: { variant: "intro" | "finale" }) {
+const scenes = {
+  intro: {
+    clip: "/videos/nexus-controller.mp4",
+    poster: "/images/branding/nexus-controller.webp",
+    label: "Mando de videojuegos iluminado en violeta",
+  },
+  finale: {
+    clip: "/videos/nexus-encore.mp4",
+    poster: "/images/branding/nexus-encore.webp",
+    label: "Recorrido animado por una sala de máquinas arcade",
+  },
+  cinema: {
+    clip: "/videos/spiderman-11s.mp4",
+    poster: "/images/branding/spiderman-scroll.webp",
+    label: "Escena de Spider-Man",
+  },
+};
+
+export function ScrollScene({ variant }: { variant: keyof typeof scenes }) {
   const intro = variant === "intro";
-  const clip = intro
-    ? "/videos/nexus-controller.mp4"
-    : "/videos/nexus-encore.mp4";
-  const poster = intro
-    ? "/images/branding/nexus-controller.webp"
-    : "/images/branding/nexus-encore.webp";
+  const cinema = variant === "cinema";
+  const { clip, poster, label } = scenes[variant];
   const titleId = `arcade-${variant}-title`;
   const chapter = useRef<HTMLDivElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const player = useRef<HTMLVideoElement>(null);
+  const ambience = useRef<HTMLCanvasElement>(null);
   const profileMotion = useCommerce((state) => state.snapshot.profile.motion);
   const reducedMotion = useSyncExternalStore(
     subscribeToMotion,
@@ -71,69 +87,122 @@ export function ScrollScene({ variant }: { variant: "intro" | "finale" }) {
 
   useEffect(() => {
     const section = chapter.current;
+    const pinned = stage.current;
     const video = player.current;
-    if (!scrub || !section || !video || !source) return;
+    if (!scrub || !section || !pinned || !video || !source) return;
     video.pause();
     let frame = 0;
     let lastProgress = -1;
+    let lastSeek = -1;
+    let stickyTop = 0;
+    const portrait = matchMedia("(orientation: portrait)");
+    const paintAmbience = () => {
+      const canvas = ambience.current;
+      if (!canvas || !portrait.matches || video.readyState < 2) return;
+      canvas
+        .getContext("2d")
+        ?.drawImage(video, 0, 0, canvas.width, canvas.height);
+    };
     const seek = () => {
       frame = 0;
       const { top, height } = section.getBoundingClientRect();
       const progress = Math.max(
         0,
-        Math.min(1, -top / Math.max(1, height - window.innerHeight)),
+        Math.min(
+          1,
+          (stickyTop - top) / Math.max(1, height - pinned.offsetHeight),
+        ),
       );
       if (progress !== lastProgress) {
         section.style.setProperty("--arcade-progress", String(progress));
         lastProgress = progress;
       }
       if (video.seeking || !Number.isFinite(video.duration)) return;
-      const time = progress * Math.max(0, video.duration - 0.04);
-      if (Math.abs(video.currentTime - time) >= 0.018) video.currentTime = time;
+      const duration = cinema ? Math.min(11, video.duration) : video.duration;
+      const time = Math.min(
+        progress * duration,
+        Math.max(0, duration - 1 / 60),
+      );
+      if (Math.abs(lastSeek - time) >= 0.018) {
+        lastSeek = time;
+        if (Math.abs(video.currentTime - time) >= 0.018)
+          video.currentTime = time;
+      }
     };
     const requestSeek = () => {
       if (!frame) frame = requestAnimationFrame(seek);
     };
+    const updateGeometry = () => {
+      stickyTop = parseFloat(getComputedStyle(pinned).top) || 0;
+      paintAmbience();
+      requestSeek();
+    };
+    const sizes = new ResizeObserver(updateGeometry);
+    sizes.observe(pinned);
+    sizes.observe(section);
     window.addEventListener("scroll", requestSeek, { passive: true });
-    window.addEventListener("resize", requestSeek);
+    window.addEventListener("resize", updateGeometry);
     video.addEventListener("loadedmetadata", requestSeek);
+    video.addEventListener("loadeddata", paintAmbience);
+    video.addEventListener("seeked", paintAmbience);
     video.addEventListener("seeked", requestSeek);
-    requestSeek();
+    updateGeometry();
     return () => {
       window.removeEventListener("scroll", requestSeek);
-      window.removeEventListener("resize", requestSeek);
+      window.removeEventListener("resize", updateGeometry);
+      sizes.disconnect();
       video.removeEventListener("loadedmetadata", requestSeek);
+      video.removeEventListener("loadeddata", paintAmbience);
+      video.removeEventListener("seeked", paintAmbience);
       video.removeEventListener("seeked", requestSeek);
       cancelAnimationFrame(frame);
       section.style.removeProperty("--arcade-progress");
     };
-  }, [scrub, source]);
+  }, [cinema, scrub, source]);
 
   return (
-    <section className={styles.finale} aria-labelledby={titleId}>
+    <section
+      className={styles.finale}
+      aria-labelledby={cinema ? undefined : titleId}
+      aria-label={cinema ? label : undefined}
+    >
       <div
         ref={chapter}
-        className={`${styles.chapter} ${intro ? styles.intro : ""}`}
+        className={`${styles.chapter} ${styles[variant]}`}
         data-scrub={scrub}
       >
-        <div className={styles.stage}>
+        <div ref={stage} className={styles.stage}>
+          {cinema && scrub && (
+            <canvas
+              ref={ambience}
+              className={styles.ambience}
+              width={48}
+              height={27}
+              aria-hidden="true"
+            />
+          )}
           <video
             ref={player}
             className={styles.sceneVideo}
             src={source}
             poster={poster}
             controls={!scrub && !failed}
-            aria-label={
-              intro
-                ? "Mando de videojuegos iluminado en violeta"
-                : "Recorrido animado por una sala de máquinas arcade"
-            }
+            aria-label={label}
             tabIndex={scrub ? -1 : undefined}
             onError={() => setFailed(true)}
             preload="auto"
             muted
             playsInline
           />
+          {cinema && scrub && (
+            <div className={styles.cinemaTools}>
+              <span>
+                <ArrowDown size={15} aria-hidden="true" /> Desplázate por la
+                escena
+              </span>
+              <a href="#catalogo-peliculas">Saltar al catálogo</a>
+            </div>
+          )}
           {intro && (
             <div className={`wrap ${styles.introActions}`}>
               <p id={titleId} className="sr-only">
@@ -147,7 +216,7 @@ export function ScrollScene({ variant }: { variant: "intro" | "finale" }) {
           {scrub && <div className={styles.progress} aria-hidden="true" />}
         </div>
       </div>
-      {!intro && (
+      {variant === "finale" && (
         <div className={`wrap ${styles.endCard}`}>
           <div>
             <p className="eyebrow signal">Sala arcade</p>

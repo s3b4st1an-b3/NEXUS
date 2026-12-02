@@ -121,6 +121,104 @@
   bottom: 54px;
 }
 
+.cinema[data-scrub="true"] {
+  min-height: calc(100svh - var(--nav) + clamp(1000px, 165svh, 1960px));
+}
+
+.cinema[data-scrub="true"] .stage {
+  top: var(--nav);
+  height: calc(100svh - var(--nav));
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cinema .sceneVideo {
+  object-fit: contain;
+  background: #050409;
+}
+
+.cinema .stage::after {
+  background: linear-gradient(0deg, #050309ac, transparent 16%);
+}
+
+.cinema[data-scrub="false"] .stage {
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  max-height: calc(100svh - var(--nav));
+}
+
+.cinema[data-scrub="false"] .stage::after {
+  display: none;
+}
+
+.cinemaTools {
+  position: absolute;
+  z-index: 1;
+  inset: auto max(5vw, 16px) clamp(14px, 3svh, 32px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 0.875rem;
+  text-shadow: 0 1px 5px #000;
+}
+
+.cinemaTools span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.cinemaTools a {
+  color: inherit;
+  padding: 0.65em 0.9em;
+  border: 1px solid #ffffff59;
+  border-radius: 5px;
+  background: #0e0a17bd;
+}
+
+.cinemaTools a:is(:hover, :focus-visible) {
+  border-color: #d49cff;
+  background: #281438;
+}
+
+.ambience {
+  display: none;
+}
+
+@media (orientation: portrait) {
+  .cinema[data-scrub="true"] .stage {
+    background: #090612;
+  }
+
+  .ambience {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: center / cover url("/images/branding/spiderman-scroll.webp");
+    filter: blur(32px) brightness(0.36) saturate(0.75);
+    transform: scale(1.12);
+  }
+
+  .cinema[data-scrub="true"] .sceneVideo {
+    inset: 50% 0 auto;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    transform: translateY(-50%);
+  }
+
+  .cinemaTools {
+    flex-wrap: wrap;
+    top: calc(50% + 28.125vw + 12px);
+    bottom: auto;
+    font-size: 0.8125rem;
+  }
+}
+
 @media (max-width: 700px) {
   .endCard {
     grid-template-columns: minmax(0, 1fr);

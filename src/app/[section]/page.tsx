@@ -12,6 +12,7 @@ import { Payment } from "@/presentation/commerce/payment";
 import { CatalogView } from "@/presentation/products/catalog-view";
 import { OffersHeading } from "@/presentation/products/offers-heading";
 import { CinemaHeading } from "@/presentation/products/cinema-heading";
+import { ScrollScene } from "@/presentation/home/arcade-finale";
 
 const sections = {
   videojuegos: [
@@ -84,7 +85,13 @@ export default async function SectionPage({ params }: PageProps) {
         <CinemaHeading title={title} description={description}>
           {breadcrumbs}
         </CinemaHeading>
-        <div className="wrap" style={{ paddingBottom: 80 }}>
+        <ScrollScene variant="cinema" />
+        <div
+          id="catalogo-peliculas"
+          tabIndex={-1}
+          className="wrap"
+          style={{ paddingBlock: "clamp(32px, 5vw, 72px) 80px" }}
+        >
           <Suspense fallback={<p aria-live="polite">Cargando catálogo…</p>}>
             <CatalogView section={section} />
           </Suspense>
