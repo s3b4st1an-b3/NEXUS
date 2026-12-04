@@ -93,8 +93,10 @@ export function ScrollScene({ variant }: { variant: keyof typeof scenes }) {
     video.pause();
     let frame = 0;
     let lastProgress = -1;
-    let lastSeek = -1;
     let stickyTop = 0;
+    let travel = 1;
+    let visible = false;
+    let targetFrame = -1;
     const portrait = matchMedia("(orientation: portrait)");
     const paintAmbience = () => {
       const canvas = ambience.current;
@@ -104,57 +106,70 @@ export function ScrollScene({ variant }: { variant: keyof typeof scenes }) {
         ?.drawImage(video, 0, 0, canvas.width, canvas.height);
     };
     const seek = () => {
-      frame = 0;
-      const { top, height } = section.getBoundingClientRect();
-      const progress = Math.max(
-        0,
-        Math.min(
-          1,
-          (stickyTop - top) / Math.max(1, height - pinned.offsetHeight),
-        ),
+      if (lastProgress < 0 || video.seeking || !Number.isFinite(video.duration))
+        return;
+      const fps = cinema ? 60 : 30;
+      const duration = cinema ? Math.min(11, video.duration) : video.duration;
+      const target = Math.min(
+        Math.round(lastProgress * duration * fps),
+        Math.ceil(duration * fps) - 1,
       );
+      if (target === targetFrame) return;
+      targetFrame = target;
+      const time = target / fps;
+      if (Math.abs(video.currentTime - time) >= 0.5 / fps)
+        video.currentTime = time;
+    };
+    const update = () => {
+      frame = 0;
+      const { top } = section.getBoundingClientRect();
+      const progress = Math.max(0, Math.min(1, (stickyTop - top) / travel));
       if (progress !== lastProgress) {
         section.style.setProperty("--arcade-progress", String(progress));
         lastProgress = progress;
       }
-      if (video.seeking || !Number.isFinite(video.duration)) return;
-      const duration = cinema ? Math.min(11, video.duration) : video.duration;
-      const time = Math.min(
-        progress * duration,
-        Math.max(0, duration - 1 / 60),
-      );
-      if (Math.abs(lastSeek - time) >= 0.018) {
-        lastSeek = time;
-        if (Math.abs(video.currentTime - time) >= 0.018)
-          video.currentTime = time;
-      }
+      seek();
     };
     const requestSeek = () => {
-      if (!frame) frame = requestAnimationFrame(seek);
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    const onScroll = () => {
+      if (visible) requestSeek();
+    };
+    const onSeeked = () => {
+      paintAmbience();
+      // If the scroll moved while the decoder was busy, seek to the latest
+      // position immediately rather than adding another frame of delay.
+      seek();
     };
     const updateGeometry = () => {
       stickyTop = parseFloat(getComputedStyle(pinned).top) || 0;
+      travel = Math.max(1, section.offsetHeight - pinned.offsetHeight);
       paintAmbience();
       requestSeek();
     };
     const sizes = new ResizeObserver(updateGeometry);
     sizes.observe(pinned);
     sizes.observe(section);
-    window.addEventListener("scroll", requestSeek, { passive: true });
+    const viewport = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      requestSeek();
+    });
+    viewport.observe(section);
+    window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", updateGeometry);
     video.addEventListener("loadedmetadata", requestSeek);
     video.addEventListener("loadeddata", paintAmbience);
-    video.addEventListener("seeked", paintAmbience);
-    video.addEventListener("seeked", requestSeek);
+    video.addEventListener("seeked", onSeeked);
     updateGeometry();
     return () => {
-      window.removeEventListener("scroll", requestSeek);
+      window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", updateGeometry);
       sizes.disconnect();
+      viewport.disconnect();
       video.removeEventListener("loadedmetadata", requestSeek);
       video.removeEventListener("loadeddata", paintAmbience);
-      video.removeEventListener("seeked", paintAmbience);
-      video.removeEventListener("seeked", requestSeek);
+      video.removeEventListener("seeked", onSeeked);
       cancelAnimationFrame(frame);
       section.style.removeProperty("--arcade-progress");
     };

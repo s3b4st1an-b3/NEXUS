@@ -13,3 +13,9 @@ video header.htm
 video header_files/
 inspiracion.png
 /referencias/
+/NexusMobile/releases/
+*.keystore
+*.jks
+*.p12
+*.pfx
+key.properties

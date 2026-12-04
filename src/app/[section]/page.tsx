@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { GengarLoader } from "@/presentation/gengar-loader";
 import {
   Account,
   Cart,
@@ -101,7 +102,7 @@ export default async function SectionPage({ params }: PageProps) {
             </div>
           </div>
           <div className="wrap">
-            <Suspense fallback={<p aria-live="polite">Cargando catálogo…</p>}>
+            <Suspense fallback={<GengarLoader label="Cargando catálogo…" />}>
               <CatalogView section={section} />
             </Suspense>
           </div>
@@ -115,10 +116,16 @@ export default async function SectionPage({ params }: PageProps) {
       {section === "ofertas" ? (
         <OffersHeading title={title} description={description} />
       ) : (
-        <header className={section === "videojuegos" ? `page-heading ${hardware.feature}` : "page-heading"}>
+        <header
+          className={
+            section === "videojuegos"
+              ? `page-heading ${hardware.feature}`
+              : "page-heading"
+          }
+        >
           <div>
-          <h1 id="page-title">{title}</h1>
-          <p>{description}</p>
+            <h1 id="page-title">{title}</h1>
+            <p>{description}</p>
           </div>
           {section === "videojuegos" && <HardwareView kind="controller" />}
         </header>
@@ -126,7 +133,7 @@ export default async function SectionPage({ params }: PageProps) {
       {View ? (
         <View />
       ) : (
-        <Suspense fallback={<p aria-live="polite">Cargando catálogo…</p>}>
+        <Suspense fallback={<GengarLoader label="Cargando catálogo…" />}>
           <CatalogView section={section} />
         </Suspense>
       )}

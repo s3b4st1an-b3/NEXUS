@@ -2,11 +2,11 @@ import * as THREE from "three";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { TrackballControls } from "three/addons/controls/TrackballControls.js";
+import { useCommerce } from "@/presentation/store";
 
 export function hardwareStage(
   host: HTMLDivElement,
   kind: "controller" | "arcade",
-  motionAllowed: () => boolean,
 ) {
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("webgl2", {
@@ -114,21 +114,33 @@ export function hardwareStage(
     host.dataset.ready = "true";
   };
   const step = (now: number) => {
+    frame = 0;
     if (!visible || lost || document.hidden || disposed) return;
     controls.update();
-    if (!inspecting && motionAllowed() && !preference.matches) {
-      model.position.y = Math.sin(now / 1700) * (isArcade ? 0 : 0.042);
+    if (
+      !isArcade &&
+      loaded &&
+      !inspecting &&
+      useCommerce.getState().snapshot.profile.motion &&
+      !preference.matches
+    ) {
+      model.position.y = Math.sin(now / 1700) * 0.042;
       paint();
+      schedule();
     }
-    frame = requestAnimationFrame(step);
+  };
+  const schedule = () => {
+    if (!frame && visible && !lost && !document.hidden && !disposed)
+      frame = requestAnimationFrame(step);
   };
   const sync = () => {
     cancelAnimationFrame(frame);
-    if (visible && !lost && !document.hidden && !disposed)
-      frame = requestAnimationFrame(step);
+    frame = 0;
+    schedule();
   };
   const inspect = () => {
     inspecting = true;
+    schedule();
   };
   controls.addEventListener("start", inspect);
   controls.addEventListener("change", paint);
@@ -153,6 +165,7 @@ export function hardwareStage(
       model.add(asset);
       loaded = true;
       paint();
+      schedule();
     })
     .catch(() => {});
   const keyboard = (event: KeyboardEvent) => {
@@ -197,6 +210,12 @@ export function hardwareStage(
   resize.observe(host);
   viewport.observe(host);
 
+  canvas.addEventListener("pointermove", schedule, { passive: true });
+  canvas.addEventListener("pointerup", schedule, { passive: true });
+  const unsubscribe = useCommerce.subscribe((next, previous) => {
+    if (next.snapshot.profile.motion !== previous.snapshot.profile.motion)
+      schedule();
+  });
   canvas.addEventListener("webglcontextlost", onLost);
   document.addEventListener("visibilitychange", sync);
   preference.addEventListener("change", sync);
@@ -207,6 +226,9 @@ export function hardwareStage(
     disposed = true;
     request.abort();
     controls.dispose();
+    unsubscribe();
+    canvas.removeEventListener("pointermove", schedule);
+    canvas.removeEventListener("pointerup", schedule);
     host.removeEventListener("keydown", keyboard);
     canvas.removeEventListener("webglcontextlost", onLost);
     document.removeEventListener("visibilitychange", sync);

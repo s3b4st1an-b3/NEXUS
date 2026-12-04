@@ -1,0 +1,2 @@
+import {ScrollView,Text} from "react-native";
+export default function Guide(){return <ScrollView contentContainerStyle={{padding:26,gap:18}}>{["Movimiento · Joystick, WASD o flechas","Bola Sombra · Ataca automáticamente","Espacio · Dash con invulnerabilidad breve","Q · Poder equipado en el Arsenal","E · Pulso de área","R · Furia con la barra cargada","Escape · Pausar","Los cristales dan experiencia. Los cofres recuperan vida. El progreso permanece en la instalación donde juegues."].map(s=><Text key={s} style={{color:"#eadff8",fontSize:17}}>{s}</Text>)}</ScrollView>}

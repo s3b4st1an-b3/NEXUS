@@ -1,0 +1,2982 @@
+{
+  "powers/bola_sombra.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "right"
+  },
+  "icons/bola_sombra.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/bola_sombra_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "right"
+  },
+  "icons/bola_sombra_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/bola_sombra_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "right"
+  },
+  "icons/bola_sombra_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/garra_umbria.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 60,
+    "loop": false,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "right"
+  },
+  "icons/garra_umbria.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/garra_umbria_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 60,
+    "loop": false,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "right"
+  },
+  "icons/garra_umbria_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/garra_umbria_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 60,
+    "loop": false,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "right"
+  },
+  "icons/garra_umbria_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/hipnosis.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "none"
+  },
+  "icons/hipnosis.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/hipnosis_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "none"
+  },
+  "icons/hipnosis_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/hipnosis_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "none"
+  },
+  "icons/hipnosis_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/agujero_dimensional.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "none"
+  },
+  "icons/agujero_dimensional.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/agujero_dimensional_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "none"
+  },
+  "icons/agujero_dimensional_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/agujero_dimensional_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "none"
+  },
+  "icons/agujero_dimensional_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/pulso_umbrio.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "none"
+  },
+  "icons/pulso_umbrio.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/pulso_umbrio_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "none"
+  },
+  "icons/pulso_umbrio_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/pulso_umbrio_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "none"
+  },
+  "icons/pulso_umbrio_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/dash_fantasmal.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 60,
+    "loop": false,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "right"
+  },
+  "icons/dash_fantasmal.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/dash_fantasmal_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 60,
+    "loop": false,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "right"
+  },
+  "icons/dash_fantasmal_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/dash_fantasmal_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 60,
+    "loop": false,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "right"
+  },
+  "icons/dash_fantasmal_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/nexus_rage.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 0,
+    "forward": "none"
+  },
+  "icons/nexus_rage.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/nexus_rage_avanzado.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 1,
+    "forward": "none"
+  },
+  "icons/nexus_rage_avanzado.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powers/nexus_rage_evolucion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": true,
+    "anchor": "center",
+    "variant": 2,
+    "forward": "none"
+  },
+  "icons/nexus_rage_evolucion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "effects/impacto.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/implosion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/curacion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/escudo.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": true,
+    "anchor": "center"
+  },
+  "effects/bomba_dimensional.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/level_up.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/congelacion.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/telegraph.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": true,
+    "anchor": "center"
+  },
+  "effects/portal.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": true,
+    "anchor": "center"
+  },
+  "effects/cofre_apertura.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/aturdimiento.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": true,
+    "anchor": "center"
+  },
+  "effects/muerte.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center"
+  },
+  "effects/fuego.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": true,
+    "anchor": "center"
+  },
+  "powerups/corazon.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/corazon.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/escudo.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/escudo.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/botas.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/botas.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/cristal_furia.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/cristal_furia.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/iman.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/iman.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/reloj.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/reloj.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/bomba.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/bomba.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/rayo.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/rayo.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/doble_xp.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/doble_xp.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/cofre.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/cofre.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/moneda.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/moneda.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/cristal_xp.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/cristal_xp.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/bendicion.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/bendicion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "powerups/congelacion.png": {
+    "width": 576,
+    "height": 48,
+    "frame_width": 48,
+    "frame_height": 48,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 85,
+    "loop": true,
+    "anchor": "center"
+  },
+  "icons/congelacion.png": {
+    "width": 64,
+    "height": 64
+  },
+  "enemies/fantasma_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/fantasma_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/fantasma_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/fantasma_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/fantasma_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/murcielago_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/murcielago_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/murcielago_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/murcielago_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/murcielago_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/esqueleto_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/esqueleto_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/esqueleto_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/esqueleto_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/esqueleto_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/hechicero_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/hechicero_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/hechicero_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/hechicero_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/hechicero_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/slime_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/slime_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/slime_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/slime_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/slime_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/golem_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/golem_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/golem_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/golem_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/golem_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/armadura_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/armadura_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/armadura_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/armadura_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/armadura_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/demonio_idle.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/demonio_move.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 100,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/demonio_attack.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/demonio_hurt.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "enemies/demonio_death.png": {
+    "width": 768,
+    "height": 64,
+    "frame_width": 64,
+    "frame_height": 64,
+    "frames": 12,
+    "columns": 12,
+    "rows": 1,
+    "frame_ms": 75,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front/right stylized; mirror for left"
+  },
+  "bosses/guardian_bosque_idle.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 90,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/guardian_bosque_attack.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/guardian_bosque_hurt.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/guardian_bosque_death.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "icons/guardian_bosque.png": {
+    "width": 64,
+    "height": 64
+  },
+  "bosses/rey_muertos_idle.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 90,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/rey_muertos_attack.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/rey_muertos_hurt.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/rey_muertos_death.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "icons/rey_muertos.png": {
+    "width": 64,
+    "height": 64
+  },
+  "bosses/caballero_sombras_idle.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 90,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/caballero_sombras_attack.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/caballero_sombras_hurt.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/caballero_sombras_death.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "icons/caballero_sombras.png": {
+    "width": 64,
+    "height": 64
+  },
+  "bosses/coloso_cristal_idle.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 90,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/coloso_cristal_attack.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/coloso_cristal_hurt.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/coloso_cristal_death.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "icons/coloso_cristal.png": {
+    "width": 64,
+    "height": 64
+  },
+  "bosses/senor_abismo_idle.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 90,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/senor_abismo_attack.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/senor_abismo_hurt.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/senor_abismo_death.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "icons/senor_abismo.png": {
+    "width": 64,
+    "height": 64
+  },
+  "bosses/emperador_vacio_idle.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 90,
+    "loop": true,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/emperador_vacio_attack.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/emperador_vacio_hurt.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "bosses/emperador_vacio_death.png": {
+    "width": 2048,
+    "height": 128,
+    "frame_width": 128,
+    "frame_height": 128,
+    "frames": 16,
+    "columns": 16,
+    "rows": 1,
+    "frame_ms": 65,
+    "loop": false,
+    "anchor": "center",
+    "direction": "front"
+  },
+  "icons/emperador_vacio.png": {
+    "width": 64,
+    "height": 64
+  },
+  "tilesets/bosque_suelo.png": {
+    "width": 256,
+    "height": 128,
+    "tile_width": 32,
+    "tile_height": 32,
+    "columns": 8,
+    "rows": 4,
+    "tiles": [
+      "ground_00",
+      "ground_01",
+      "ground_02",
+      "ground_03",
+      "ground_04",
+      "ground_05",
+      "ground_06",
+      "ground_07",
+      "ground_08",
+      "ground_09",
+      "ground_10",
+      "ground_11",
+      "ground_12",
+      "ground_13",
+      "ground_14",
+      "ground_15",
+      "ground_16",
+      "ground_17",
+      "ground_18",
+      "ground_19",
+      "ground_20",
+      "ground_21",
+      "ground_22",
+      "ground_23",
+      "ground_24",
+      "ground_25",
+      "ground_26",
+      "ground_27",
+      "ground_28",
+      "ground_29",
+      "ground_30",
+      "ground_31"
+    ]
+  },
+  "props/bosque_arbol_roble.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_pino.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_arbusto.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_hongos.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_ruina.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_roca.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_farol.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_portal.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_flores.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_tocón.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_lago.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/bosque_cofre.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "tilesets/bosque_objetos.png": {
+    "width": 256,
+    "height": 192,
+    "tile_width": 64,
+    "tile_height": 64,
+    "columns": 4,
+    "rows": 3,
+    "tiles": [
+      "arbol_roble",
+      "pino",
+      "arbusto",
+      "hongos",
+      "ruina",
+      "roca",
+      "farol",
+      "portal",
+      "flores",
+      "tocón",
+      "lago",
+      "cofre"
+    ]
+  },
+  "previews/bosque_escenario.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "tilesets/cementerio_suelo.png": {
+    "width": 256,
+    "height": 128,
+    "tile_width": 32,
+    "tile_height": 32,
+    "columns": 8,
+    "rows": 4,
+    "tiles": [
+      "ground_00",
+      "ground_01",
+      "ground_02",
+      "ground_03",
+      "ground_04",
+      "ground_05",
+      "ground_06",
+      "ground_07",
+      "ground_08",
+      "ground_09",
+      "ground_10",
+      "ground_11",
+      "ground_12",
+      "ground_13",
+      "ground_14",
+      "ground_15",
+      "ground_16",
+      "ground_17",
+      "ground_18",
+      "ground_19",
+      "ground_20",
+      "ground_21",
+      "ground_22",
+      "ground_23",
+      "ground_24",
+      "ground_25",
+      "ground_26",
+      "ground_27",
+      "ground_28",
+      "ground_29",
+      "ground_30",
+      "ground_31"
+    ]
+  },
+  "props/cementerio_tumba.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_cripta.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_arbol_seco.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_estatua.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_ruina.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_roca.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_farol.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_portal.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_huesos.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_obelisco.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_lago.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cementerio_cofre.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "tilesets/cementerio_objetos.png": {
+    "width": 256,
+    "height": 192,
+    "tile_width": 64,
+    "tile_height": 64,
+    "columns": 4,
+    "rows": 3,
+    "tiles": [
+      "tumba",
+      "cripta",
+      "arbol_seco",
+      "estatua",
+      "ruina",
+      "roca",
+      "farol",
+      "portal",
+      "huesos",
+      "obelisco",
+      "lago",
+      "cofre"
+    ]
+  },
+  "previews/cementerio_escenario.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "tilesets/castillo_suelo.png": {
+    "width": 256,
+    "height": 128,
+    "tile_width": 32,
+    "tile_height": 32,
+    "columns": 8,
+    "rows": 4,
+    "tiles": [
+      "ground_00",
+      "ground_01",
+      "ground_02",
+      "ground_03",
+      "ground_04",
+      "ground_05",
+      "ground_06",
+      "ground_07",
+      "ground_08",
+      "ground_09",
+      "ground_10",
+      "ground_11",
+      "ground_12",
+      "ground_13",
+      "ground_14",
+      "ground_15",
+      "ground_16",
+      "ground_17",
+      "ground_18",
+      "ground_19",
+      "ground_20",
+      "ground_21",
+      "ground_22",
+      "ground_23",
+      "ground_24",
+      "ground_25",
+      "ground_26",
+      "ground_27",
+      "ground_28",
+      "ground_29",
+      "ground_30",
+      "ground_31"
+    ]
+  },
+  "props/castillo_columna.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_estanteria.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_armadura.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_vitrales.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_ruina.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_roca.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_antorcha.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_portal.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_alfombra.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_trono.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_trampa.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/castillo_cofre.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "tilesets/castillo_objetos.png": {
+    "width": 256,
+    "height": 192,
+    "tile_width": 64,
+    "tile_height": 64,
+    "columns": 4,
+    "rows": 3,
+    "tiles": [
+      "columna",
+      "estanteria",
+      "armadura",
+      "vitrales",
+      "ruina",
+      "roca",
+      "antorcha",
+      "portal",
+      "alfombra",
+      "trono",
+      "trampa",
+      "cofre"
+    ]
+  },
+  "previews/castillo_escenario.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "tilesets/cavernas_suelo.png": {
+    "width": 256,
+    "height": 128,
+    "tile_width": 32,
+    "tile_height": 32,
+    "columns": 8,
+    "rows": 4,
+    "tiles": [
+      "ground_00",
+      "ground_01",
+      "ground_02",
+      "ground_03",
+      "ground_04",
+      "ground_05",
+      "ground_06",
+      "ground_07",
+      "ground_08",
+      "ground_09",
+      "ground_10",
+      "ground_11",
+      "ground_12",
+      "ground_13",
+      "ground_14",
+      "ground_15",
+      "ground_16",
+      "ground_17",
+      "ground_18",
+      "ground_19",
+      "ground_20",
+      "ground_21",
+      "ground_22",
+      "ground_23",
+      "ground_24",
+      "ground_25",
+      "ground_26",
+      "ground_27",
+      "ground_28",
+      "ground_29",
+      "ground_30",
+      "ground_31"
+    ]
+  },
+  "props/cavernas_cristales.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_estalagmita.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_mineral.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_hongos.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_ruina.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_roca.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_farol.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_portal.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_cristal_pequeno.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_obelisco.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_lago.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/cavernas_cofre.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "tilesets/cavernas_objetos.png": {
+    "width": 256,
+    "height": 192,
+    "tile_width": 64,
+    "tile_height": 64,
+    "columns": 4,
+    "rows": 3,
+    "tiles": [
+      "cristales",
+      "estalagmita",
+      "mineral",
+      "hongos",
+      "ruina",
+      "roca",
+      "farol",
+      "portal",
+      "cristal_pequeno",
+      "obelisco",
+      "lago",
+      "cofre"
+    ]
+  },
+  "previews/cavernas_escenario.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "tilesets/infernal_suelo.png": {
+    "width": 256,
+    "height": 128,
+    "tile_width": 32,
+    "tile_height": 32,
+    "columns": 8,
+    "rows": 4,
+    "tiles": [
+      "ground_00",
+      "ground_01",
+      "ground_02",
+      "ground_03",
+      "ground_04",
+      "ground_05",
+      "ground_06",
+      "ground_07",
+      "ground_08",
+      "ground_09",
+      "ground_10",
+      "ground_11",
+      "ground_12",
+      "ground_13",
+      "ground_14",
+      "ground_15",
+      "ground_16",
+      "ground_17",
+      "ground_18",
+      "ground_19",
+      "ground_20",
+      "ground_21",
+      "ground_22",
+      "ground_23",
+      "ground_24",
+      "ground_25",
+      "ground_26",
+      "ground_27",
+      "ground_28",
+      "ground_29",
+      "ground_30",
+      "ground_31"
+    ]
+  },
+  "props/infernal_pilar_volcanico.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_estalagmita.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_llamas.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_calavera.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_ruina.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_roca.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_antorcha.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_portal.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_cenizas.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_obelisco.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_lava.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/infernal_cofre.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "tilesets/infernal_objetos.png": {
+    "width": 256,
+    "height": 192,
+    "tile_width": 64,
+    "tile_height": 64,
+    "columns": 4,
+    "rows": 3,
+    "tiles": [
+      "pilar_volcanico",
+      "estalagmita",
+      "llamas",
+      "calavera",
+      "ruina",
+      "roca",
+      "antorcha",
+      "portal",
+      "cenizas",
+      "obelisco",
+      "lava",
+      "cofre"
+    ]
+  },
+  "previews/infernal_escenario.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "tilesets/dimension_suelo.png": {
+    "width": 256,
+    "height": 128,
+    "tile_width": 32,
+    "tile_height": 32,
+    "columns": 8,
+    "rows": 4,
+    "tiles": [
+      "ground_00",
+      "ground_01",
+      "ground_02",
+      "ground_03",
+      "ground_04",
+      "ground_05",
+      "ground_06",
+      "ground_07",
+      "ground_08",
+      "ground_09",
+      "ground_10",
+      "ground_11",
+      "ground_12",
+      "ground_13",
+      "ground_14",
+      "ground_15",
+      "ground_16",
+      "ground_17",
+      "ground_18",
+      "ground_19",
+      "ground_20",
+      "ground_21",
+      "ground_22",
+      "ground_23",
+      "ground_24",
+      "ground_25",
+      "ground_26",
+      "ground_27",
+      "ground_28",
+      "ground_29",
+      "ground_30",
+      "ground_31"
+    ]
+  },
+  "props/dimension_cristales.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_obelisco.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_isla.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_estatua.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_ruina.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_roca.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_farol.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_portal.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_estrellas.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_columna.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_vacio.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "props/dimension_cofre.png": {
+    "width": 64,
+    "height": 64,
+    "anchor": "bottomCenter"
+  },
+  "tilesets/dimension_objetos.png": {
+    "width": 256,
+    "height": 192,
+    "tile_width": 64,
+    "tile_height": 64,
+    "columns": 4,
+    "rows": 3,
+    "tiles": [
+      "cristales",
+      "obelisco",
+      "isla",
+      "estatua",
+      "ruina",
+      "roca",
+      "farol",
+      "portal",
+      "estrellas",
+      "columna",
+      "vacio",
+      "cofre"
+    ]
+  },
+  "previews/dimension_escenario.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "backgrounds/menu_cielo.png": {
+    "width": 640,
+    "height": 360,
+    "parallax": 0.04
+  },
+  "backgrounds/menu_montanas_1.png": {
+    "width": 640,
+    "height": 360,
+    "parallax": 0.26
+  },
+  "backgrounds/menu_montanas_2.png": {
+    "width": 640,
+    "height": 360,
+    "parallax": 0.38
+  },
+  "backgrounds/menu_bosque_1.png": {
+    "width": 640,
+    "height": 360,
+    "parallax": 0.46
+  },
+  "backgrounds/menu_bosque_2.png": {
+    "width": 640,
+    "height": 360,
+    "parallax": 0.72
+  },
+  "backgrounds/menu_ruinas.png": {
+    "width": 640,
+    "height": 360,
+    "parallax": 0.55
+  },
+  "previews/menu_fondo.png": {
+    "width": 640,
+    "height": 360,
+    "reference_only": true
+  },
+  "ui/panel_comun_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/panel_comun_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/panel_comun_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/panel_poco_comun_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/panel_poco_comun_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/panel_poco_comun_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/panel_rara_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/panel_rara_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/panel_rara_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/panel_epica_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/panel_epica_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/panel_epica_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/panel_legendaria_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/panel_legendaria_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/panel_legendaria_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/panel_mitica_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/panel_mitica_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/panel_mitica_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/boton_principal_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/boton_principal_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/boton_principal_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/boton_secundario_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/boton_secundario_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/boton_secundario_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/boton_peligro_normal.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "normal"
+  },
+  "ui/boton_peligro_selected.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "selected"
+  },
+  "ui/boton_peligro_disabled.png": {
+    "width": 96,
+    "height": 96,
+    "nine_slice_inset": 23,
+    "state": "disabled"
+  },
+  "ui/barra_vida_base.png": {
+    "width": 192,
+    "height": 24,
+    "fill_rect": [
+      8,
+      5,
+      176,
+      14
+    ]
+  },
+  "ui/barra_vida_relleno.png": {
+    "width": 176,
+    "height": 14
+  },
+  "ui/barra_exp_base.png": {
+    "width": 192,
+    "height": 24,
+    "fill_rect": [
+      8,
+      5,
+      176,
+      14
+    ]
+  },
+  "ui/barra_exp_relleno.png": {
+    "width": 176,
+    "height": 14
+  },
+  "ui/barra_rage_base.png": {
+    "width": 192,
+    "height": 24,
+    "fill_rect": [
+      8,
+      5,
+      176,
+      14
+    ]
+  },
+  "ui/barra_rage_relleno.png": {
+    "width": 176,
+    "height": 14
+  },
+  "ui/barra_boss_base.png": {
+    "width": 192,
+    "height": 24,
+    "fill_rect": [
+      8,
+      5,
+      176,
+      14
+    ]
+  },
+  "ui/barra_boss_relleno.png": {
+    "width": 176,
+    "height": 14
+  },
+  "ui/control_joystick.png": {
+    "width": 96,
+    "height": 96
+  },
+  "ui/control_poder.png": {
+    "width": 96,
+    "height": 96
+  },
+  "ui/control_ultimate.png": {
+    "width": 96,
+    "height": 96
+  },
+  "ui/joystick_thumb.png": {
+    "width": 48,
+    "height": 48
+  },
+  "audio/sfx/bola_sombra_cast.wav": {
+    "duration_s": 0.37,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/bola_sombra_impact.wav": {
+    "duration_s": 0.27,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/garra_umbria_cast.wav": {
+    "duration_s": 0.32,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/garra_umbria_impact.wav": {
+    "duration_s": 0.2,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/hipnosis_cast.wav": {
+    "duration_s": 0.88,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/hipnosis_impact.wav": {
+    "duration_s": 0.47,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/agujero_dimensional_cast.wav": {
+    "duration_s": 1.15,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/agujero_dimensional_implosion.wav": {
+    "duration_s": 0.64,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/pulso_umbrio_cast.wav": {
+    "duration_s": 0.54,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/pulso_umbrio_impact.wav": {
+    "duration_s": 0.35,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/dash_cast.wav": {
+    "duration_s": 0.28,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/dash_reappear.wav": {
+    "duration_s": 0.21,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/rage_activate.wav": {
+    "duration_s": 1.25,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/rage_end.wav": {
+    "duration_s": 0.7,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/ui_hover.wav": {
+    "duration_s": 0.085,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/ui_select.wav": {
+    "duration_s": 0.22,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/ui_back.wav": {
+    "duration_s": 0.13,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/ui_error.wav": {
+    "duration_s": 0.27,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/coin.wav": {
+    "duration_s": 0.23,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/xp.wav": {
+    "duration_s": 0.18,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/powerup_spawn.wav": {
+    "duration_s": 0.45,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/powerup_collect.wav": {
+    "duration_s": 0.48,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/chest_open.wav": {
+    "duration_s": 0.75,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/level_up.wav": {
+    "duration_s": 0.95,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/evolution.wav": {
+    "duration_s": 1.2,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/boss_spawn.wav": {
+    "duration_s": 1.4,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/boss_attack.wav": {
+    "duration_s": 0.5,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/player_hurt.wav": {
+    "duration_s": 0.24,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/critical.wav": {
+    "duration_s": 0.22,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/enemy_death.wav": {
+    "duration_s": 0.35,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/victory.wav": {
+    "duration_s": 1.6,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/defeat.wav": {
+    "duration_s": 1.3,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/heal.wav": {
+    "duration_s": 0.52,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/shield.wav": {
+    "duration_s": 0.49,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/freeze.wav": {
+    "duration_s": 0.5,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/telegraph.wav": {
+    "duration_s": 0.2,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "audio/sfx/purchase.wav": {
+    "duration_s": 0.38,
+    "sample_rate": 44100,
+    "channels": 1,
+    "format": "wav",
+    "loop": false
+  },
+  "music/menu.mp3": {
+    "duration_s": 23.415,
+    "bpm": 82,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/bosque.mp3": {
+    "duration_s": 20.0,
+    "bpm": 96,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/cementerio.mp3": {
+    "duration_s": 22.857,
+    "bpm": 84,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/castillo.mp3": {
+    "duration_s": 17.143,
+    "bpm": 112,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/cavernas.mp3": {
+    "duration_s": 19.2,
+    "bpm": 100,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/infernal.mp3": {
+    "duration_s": 14.545,
+    "bpm": 132,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/dimension.mp3": {
+    "duration_s": 17.778,
+    "bpm": 108,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  },
+  "music/jefe.mp3": {
+    "duration_s": 13.333,
+    "bpm": 144,
+    "format": "mp3",
+    "channels": 2,
+    "loop_suggested": true,
+    "note": "MP3 padding may require loop handling"
+  }
+}

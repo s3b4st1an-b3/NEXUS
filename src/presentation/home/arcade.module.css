@@ -122,7 +122,7 @@
 }
 
 .cinema[data-scrub="true"] {
-  min-height: calc(100svh - var(--nav) + clamp(1000px, 165svh, 1960px));
+  min-height: calc(100svh - var(--nav) + clamp(800px, 132svh, 1570px));
 }
 
 .cinema[data-scrub="true"] .stage {

@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import styles from "./cinema-heading.module.css";
+import { CinemaVolume } from "./cinema-volume";
 
 const lamps = ["left", "center", "right"] as const;
 
@@ -18,9 +19,12 @@ export function CinemaHeading({
         {lamps.map((lamp) => (
           <div className={`${styles.lamp} ${styles[lamp]}`} key={lamp}>
             <span className={styles.beam} />
-            <span className={styles.fixture} />
+            <span className={styles.fixture}>
+              <i data-light-source />
+            </span>
           </div>
         ))}
+        <CinemaVolume className={styles.volume} />
         <div className={styles.dust}>
           {Array.from({ length: 24 }, (_, index) => (
             <i
@@ -39,8 +43,10 @@ export function CinemaHeading({
       </div>
       <div className={`wrap ${styles.copy}`}>
         {children}
-        <h1 id="page-title">{title}</h1>
-        <p>{description}</p>
+        <div className="page-heading">
+          <h1 id="page-title">{title}</h1>
+          <p>{description}</p>
+        </div>
       </div>
     </header>
   );

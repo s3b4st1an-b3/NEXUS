@@ -1,3 +1,4 @@
+import { ArcadeInvite } from "@/presentation/arcade/arcade-invite";
 import { HardwareView } from "@/presentation/home/hardware/hardware-view";
 import Link from "next/link";
 import {
@@ -278,6 +279,7 @@ export default function Home() {
             <HardwareView kind="arcade" />
           </figure>
         </section>
+        <ArcadeInvite />
         <section className="platform">
           {[
             [

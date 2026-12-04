@@ -1,0 +1,31 @@
+name: nexus_ghost_survivor
+description: NEXUS arcade de supervivencia dimensional
+publish_to: none
+version: 3.0.6+9
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.30.0
+  flame_audio: ^2.11.0
+  shared_preferences: ^2.5.3
+  material_ui: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/images/ascension/
+    - assets/images/ascension/backgrounds/
+    - assets/images/ascension/icons/
+    - assets/images/ascension/powers/
+    - assets/images/ascension/ui/
+  fonts:
+    - family: Jersey 10
+      fonts:
+        - asset: assets/fonts/Jersey10.ttf

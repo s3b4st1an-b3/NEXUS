@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
-import { useCommerce } from "@/presentation/store";
 import styles from "./hardware.module.css";
 
 const assets = {
@@ -18,11 +17,6 @@ const assets = {
 
 export function HardwareView({ kind }: { kind: keyof typeof assets }) {
   const host = useRef<HTMLDivElement>(null);
-  const motion = useCommerce((state) => state.snapshot.profile.motion);
-  const allowed = useRef(motion);
-  useEffect(() => {
-    allowed.current = motion;
-  }, [motion]);
   useEffect(() => {
     const element = host.current;
     if (!element) return;
@@ -34,8 +28,7 @@ export function HardwareView({ kind }: { kind: keyof typeof assets }) {
         observer.disconnect();
         void import("./stage")
           .then(({ hardwareStage }) => {
-            if (!cancelled)
-              stop = hardwareStage(element, kind, () => allowed.current);
+            if (!cancelled) stop = hardwareStage(element, kind);
           })
           .catch(() => undefined);
       },

@@ -1,0 +1,6 @@
+import {Link} from "expo-router";
+import {Linking,Pressable,Text,View,StyleSheet} from "react-native";
+import {useState} from "react";
+const url=process.env.EXPO_PUBLIC_NEXUS_PLAY_URL || "https://nexus-beyond-gaming-sbv.carefreerobin5.chatgpt.site/play/";
+export default function Launcher(){const [error,setError]=useState(false);return <View style={s.page}><Text style={s.label}>NEXUS   /   ARCADE</Text><Text style={s.title}>GHOST{'\n'}SURVIVOR</Text><Text style={s.body}>Seis dimensiones, seis guardianes. Reúne cristales para evolucionar tus poderes.</Text><Pressable accessibilityRole="button" style={s.button} onPress={()=>{setError(false);Linking.openURL(url).catch(()=>setError(true))}}><Text style={s.link}>Entrar al juego ↗</Text></Pressable><Link href="/guide" style={s.link}>Consultar controles</Link>{error&&<Text style={s.body}>No se pudo abrir el navegador. {url}</Text>}</View>}
+const s=StyleSheet.create({page:{flex:1,justifyContent:"center",padding:28,gap:18},label:{color:"#75d6b2",letterSpacing:3},title:{fontSize:47,fontWeight:"900",color:"white",lineHeight:48},body:{color:"#d7cde3",fontSize:17},button:{backgroundColor:"#573284",padding:15,borderRadius:8},link:{color:"#f2dcff",fontWeight:"700",fontSize:18}});

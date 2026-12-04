@@ -30,6 +30,7 @@ export function CatalogGrid({
     let runners = route.length ? placeRunners(route, actors.length) : [];
     let viewport = false;
     let frame = 0;
+    let layoutFrame = 0;
     let previous = 0;
 
     const draw = (now: number) => {
@@ -54,9 +55,13 @@ export function CatalogGrid({
       if (active) frame = requestAnimationFrame(draw);
     };
     const resize = new ResizeObserver(() => {
-      route = corridors(board);
-      runners = route.length ? placeRunners(route, actors.length) : [];
-      sync();
+      if (layoutFrame) return;
+      layoutFrame = requestAnimationFrame(() => {
+        layoutFrame = 0;
+        route = corridors(board);
+        runners = route.length ? placeRunners(route, actors.length) : [];
+        sync();
+      });
     });
     resize.observe(board);
     for (const item of board.querySelectorAll(":scope > article"))
@@ -70,6 +75,7 @@ export function CatalogGrid({
     document.addEventListener("visibilitychange", sync);
     return () => {
       cancelAnimationFrame(frame);
+      cancelAnimationFrame(layoutFrame);
       resize.disconnect();
       intersection.disconnect();
       preference.removeEventListener("change", sync);
